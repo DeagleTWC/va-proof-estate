@@ -18,6 +18,11 @@
   <a href="proofs/sources/The_Shift_Public_Category_Packet_v1%285%29.pdf"><strong>DOWNLOAD THE SHIFT PUBLIC PACKET (PDF)</strong></a>
 </p>
 
+<p align="center">
+  <a href="publications/natural-order/NATURAL-ORDER-ONE-GOVERNING-RELATION.md"><strong>READ: NATURAL ORDER — ONE GOVERNING RELATION</strong></a> ·
+  <a href="publications/natural-order/NATURAL-ORDER-MACHINE-SEMANTIC-CONTRACT.json">Machine semantic contract (JSON)</a>
+</p>
+
 V.A. is presented here through its **True-Zero foundation, corrected NEW K / URK mathematics, native consequence formation, and evidence-based examination**. This repository is the **public proof and review surface**, not a release of the protected native kernel or the entirety of the historical pilot record.
 
 ## Start here
