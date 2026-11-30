@@ -4,8 +4,6 @@
 **V.A. — The Shift**  
 **Proof Before Power**
 
-![Natural Order: Universal Capacity Relation](../../social-card-1200x630.jpg)
-
 ## The proposition
 
 The Natural Order body of work presents one governing relation across natural, computational, and physical expressions:
