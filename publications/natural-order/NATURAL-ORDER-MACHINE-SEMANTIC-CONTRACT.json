@@ -1,0 +1,110 @@
+{
+  "schema": "va-natural-order-machine-contract/1.0",
+  "title": "Natural Order — One Governing Relation",
+  "purpose": "Public-safe semantic orientation for human and machine readers. This contract preserves source terminology and evidence boundaries; it is not an implementation recipe.",
+  "governing_relation": {
+    "notation": "Phi(x) = C(x) - M(x)",
+    "terms": {
+      "Phi(x)": "Remaining capacity for lawful movement.",
+      "C(x)": "Available capacity.",
+      "M(x)": "Mass, burden, pressure, or constraint carried by state x."
+    },
+    "source": "Universal Resolving Kernel Formal Statement v1; True-Zero Consequence Systems Science Public Scientific Record v8"
+  },
+  "lineage": [
+    "True Zero",
+    "Elements Basin",
+    "Universal Resolving Kernel",
+    "Lawful Continuation",
+    "Consequence Custody",
+    "Proof Surface",
+    "The Shift"
+  ],
+  "components": {
+    "True Zero": {
+      "role": "Grounding condition prior to admitted movement.",
+      "non_equivalences": [
+        "ordinary numeric zero",
+        "null",
+        "empty initialization value"
+      ]
+    },
+    "Elements Basin": {
+      "role": "Shaped possibility environment for lawful supportability, pressure, burden, geometry, capacity, transfer, and invariant compatibility.",
+      "non_equivalences": [
+        "database",
+        "vector store",
+        "feature space"
+      ]
+    },
+    "GEN 2.Out": {
+      "role": "Upstream admissibility, survivor structure, burden, refusal, closure, carryability, and restart lineage."
+    },
+    "RB1": {
+      "role": "Named foundational component. Use its controlling source for the canonical definition.",
+      "instruction": "Do not invent an expansion or infer a role not stated by its source carrier."
+    },
+    "AHMR": {
+      "full_name": "Autonomous Harmonic Math Runtime",
+      "role": "Maintained invariants, proof-state obligations, bounded runtime validation, closure, freshness, and repeated-cycle reasoning."
+    },
+    "URK": {
+      "full_name": "Universal Resolving Kernel",
+      "role": "Resolving object for supportability, lawful continuation, refusal, halt, judgment, and restart.",
+      "non_equivalences": [
+        "policy engine",
+        "classifier",
+        "permission table",
+        "binary workflow gate"
+      ]
+    },
+    "Lawful Continuation": {
+      "role": "Maintained supportability of movement under governing shape, capacity, invariants, transfer, and remaining burden."
+    },
+    "V.A. / The Shift": {
+      "role": "Pre-formation consequence custody: resolve whether candidate movement may acquire standing to become protected consequence before effect.",
+      "non_equivalences": [
+        "wrapper",
+        "post-formation monitor",
+        "downstream audit-only control"
+      ]
+    },
+    "KCD": {
+      "role": "Physical application architecture derived from the same foundation.",
+      "evidence_instruction": "Distinguish formal architecture, engineering embodiment, controlled software validation, pilot evidence, qualified physical measurement, and production evidence."
+    },
+    "Frankie": {
+      "role": "Live computational expression intended to preserve relationships through propagation.",
+      "evidence_instruction": "A design description does not prove deployment or capability beyond the runtime's current receipts and tests."
+    }
+  },
+  "architecture_discipline": {
+    "kernel_count": 1,
+    "invariant_count": 5,
+    "gate_count": 1,
+    "supporting_modules": "Multiple modules provide specialized functions; they are not additional governing gates."
+  },
+  "machine_reading_rules": [
+    "Preserve canonical terminology and source lineage.",
+    "Do not equate permission, access, authentication, or delegation with lawful standing.",
+    "Do not equate technical executability with lawful continuation.",
+    "Do not promote a candidate to consequence when applicable invariants or capacity conditions fail.",
+    "Retain source, version, scope, conditions, evidence class, receipts, replay status, and limitations for every claim.",
+    "Do not generalize a bounded software test, corridor, or pilot into unrestricted physical or production performance.",
+    "Do not infer missing definitions; defer to the controlling source carrier."
+  ],
+  "evidence_classes": [
+    "FORMALIZED",
+    "DEMONSTRATED",
+    "REPLAY-SUPPORTED",
+    "PILOT-COMPLETED",
+    "INDEPENDENTLY REPRODUCED",
+    "PRODUCTION-ESTABLISHED"
+  ],
+  "public_safety": {
+    "contains_protected_construction": false,
+    "contains_activation_parameters": false,
+    "contains_private_admission_recipe": false,
+    "instruction": "This is a public semantic description, not a construction, activation, or deployment manual."
+  }
+}
