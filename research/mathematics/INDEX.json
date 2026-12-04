@@ -1,6 +1,6 @@
 {
   "schema": "deagle-mathematics-index/v1",
-  "updated": "2026-11-25",
+  "updated": "2026-12-04",
   "owner": "Terry Allen Snyder",
   "entries": [
     {
@@ -140,7 +140,11 @@
         "module": "research/consequence-signature-calculus/consequence_signature_child_v1.py",
         "tests": "research/consequence-signature-calculus/test_consequence_signature_child_v1.py",
         "verified_local_tests": 15,
-        "expected_ci_receipts": ["bind-receipt.json", "refuse-receipt.json", "pause-receipt.json"],
+        "expected_ci_receipts": [
+          "bind-receipt.json",
+          "refuse-receipt.json",
+          "pause-receipt.json"
+        ],
         "ci": ".github/workflows/consequence-signature-public-evidence.yml",
         "original_pdf_sha256_required": "e17250eca29c37e708b131795f43431510e4ae8e49dafcaaa6fc92f48a766e61",
         "original_source_unchanged": true,
@@ -263,6 +267,36 @@
           "scope": "newly reissued exact software receipts/evidence and digest index; not theorem certification"
         }
       }
+    },
+    {
+      "id": "bsd-k1-2026-12-04",
+      "title": "Birch and Swinnerton–Dyer — BSD-K1 cumulative proposed rank-equality answer",
+      "record": "mathematics.html#bsd-k1",
+      "formal_statement": "research/birch-swinnerton-dyer/PROPOSED_ANSWER_AND_CUMULATIVE_DERIVATION_2026-12-04.md",
+      "date": "2026-12-04",
+      "catalog_number": "009",
+      "index_kind": "published_mathematical_research",
+      "generations": "B13–B34",
+      "recorded_rank_order_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "status": "Cumulative proposed answer with determinant-order lemma, analytic jet realization and arithmetic/analytic determinant comparison criterion. Four recorded curve correspondences; unrestricted rank equality not established. Private generator and raw archives not mirrored.",
+      "private_native_urk_excluded": true
     }
   ],
   "release_correction": "Prior 28-page draft record superseded before public PDF upload; that draft contained native mathematical sections and was not published on Deagle.",
