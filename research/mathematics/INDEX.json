@@ -276,7 +276,7 @@
       "date": "2026-12-04",
       "catalog_number": "009",
       "index_kind": "published_mathematical_research",
-      "generations": "B13–B34",
+      "generations": "B13–B38",
       "recorded_rank_order_pairs": [
         [
           0,
@@ -295,8 +295,15 @@
           2
         ]
       ],
-      "status": "Cumulative proposed answer with determinant-order lemma, analytic jet realization and arithmetic/analytic determinant comparison criterion. Four recorded curve correspondences; unrestricted rank equality not established. Private generator and raw archives not mirrored.",
-      "private_native_urk_excluded": true
+      "status": "Cumulative proposed answer; four exact recorded curve pairs, determinant comparison criterion, isogeny transport, Mellin sign-change bound, conditional equality and exact abstract sign-count limitation. Examination complete through B38; unrestricted rank equality not established. Private generator and raw archives not mirrored.",
+      "private_native_urk_excluded": true,
+      "continuation": "research/birch-swinnerton-dyer/B35_B38_CONTINUATION_2026-12-04.md",
+      "recorded_local_continuation_tests": {
+        "B35": 18,
+        "B36": 12,
+        "B37": 11,
+        "B38": 12
+      }
     }
   ],
   "release_correction": "Prior 28-page draft record superseded before public PDF upload; that draft contained native mathematical sections and was not published on Deagle.",
