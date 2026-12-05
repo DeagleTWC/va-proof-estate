@@ -21,6 +21,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Congruent Numbers & Euler Bricks](../../congruent-number-correspondence.html), 2026-12-05 | Exact classical triangle-to-curve correspondence; six square conditions equivalent to rational Euler-brick area compatibility, seventh for space diagonal. | [Proof](../congruent-number-correspondence/PROOF.md), [manifest](../congruent-number-correspondence/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../congruent-number-correspondence/verify.mjs) and [receipt](../congruent-number-correspondence/receipt.json): 19/19 exact checks. | No independent referee report or priority claim; no protected NEW K authentication. |
 
+| [Euler Brick Reciprocity](../../euler-brick-reciprocity.html), 2026-12-05 | Classical face-preserving reciprocal, ordered scale-class involution, primitive gcd normalization and separate body-square criterion. | [Proof](../euler-brick-reciprocity/PROOF.md), [manifest](../euler-brick-reciprocity/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../euler-brick-reciprocity/verify.mjs), [receipt](../euler-brick-reciprocity/receipt.json): 23 exact checks including 6745 primitive triples. | No independent referee report, priority claim or protected NEW K authentication. |
+
 
 ## What an examiner can verify
 

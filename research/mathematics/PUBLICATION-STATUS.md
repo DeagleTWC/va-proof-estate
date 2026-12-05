@@ -22,6 +22,8 @@ This file tracks **what has been indexed for public reading in this repository**
 
 | Congruent Numbers & Euler Bricks (Record 011) | [Research page](../../congruent-number-correspondence.html) | [Proof](../congruent-number-correspondence/PROOF.md), [verifier](../congruent-number-correspondence/verify.mjs), [receipt](../congruent-number-correspondence/receipt.json), [manifest](../congruent-number-correspondence/PUBLIC_RELEASE_MANIFEST.json) | Classical face correspondence and exact rational area compatibility; 19/19 example checks; no unrestricted theorem claim. |
 
+| Euler Brick Reciprocity (Record 012) | [Research page](../../euler-brick-reciprocity.html) | [Proof](../euler-brick-reciprocity/PROOF.md), [verifier](../euler-brick-reciprocity/verify.mjs), [receipt](../euler-brick-reciprocity/receipt.json), [manifest](../euler-brick-reciprocity/PUBLIC_RELEASE_MANIFEST.json) | Classical reciprocal involution and primitive gcd/body-square criteria; 23 exact checks; no unrestricted conjecture claim. |
+
 ## Additional research lines: published examination status or pending original carriers
 
 These names identify research **publication/indexing tracks**, not claims of unrestricted theorem resolution. Private archives, connected accounts, completed historical cycles, and preserved source custody are **not** invalidated or downgraded by absence from this public repository. An authorized public-safe *status record* may be available even where an original nested mathematical archive remains private.
