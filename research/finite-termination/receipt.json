@@ -1,0 +1,51 @@
+{
+  "schema": "va-finite-termination/v1",
+  "checks_passed": 10,
+  "checks": [
+    "branching graph has exact least ranks",
+    "longest path saturates initial rank",
+    "all admitted paths terminate at accepted sink",
+    "unaccepted deadlock refused",
+    "cycle refused despite finite graph",
+    "self loop refused despite invariant preservation",
+    "rank zero with outgoing edge is invalid",
+    "all 512 three-vertex directed graphs classified by independent closure",
+    "exact maximal path lengths and edge descent for every DAG",
+    "all 4096 terminal-label assignments examined"
+  ],
+  "example": {
+    "adjacency": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      []
+    ],
+    "least_rank": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "accepted_terminal": [
+      3
+    ],
+    "maximum_steps": 3
+  },
+  "exhaustive_finite_regression": {
+    "vertices": 3,
+    "graphs": 512,
+    "dags": 25,
+    "cyclic": 487,
+    "terminal_label_assignments": 4096,
+    "accepted": 79
+  },
+  "scope": "Exact finite graph model checks; universal conditional proofs are in PROOF.md. No general halting or cuboid result."
+}
