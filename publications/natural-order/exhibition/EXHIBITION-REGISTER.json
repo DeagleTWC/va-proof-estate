@@ -1,0 +1,91 @@
+{
+  "schema": "natural-order-discovery-exhibition/v1",
+  "date": "2026-12-05",
+  "title": "One governing relation, many expressions",
+  "foundation": "True Zero → Elements Basin → URK → Lawful Continuation",
+  "central_relation": "Phi(x) = C(x) - M(x)",
+  "qualification": "Central capacity relation is not a standalone quantitative law for all physical phenomena.",
+  "semantic_contract": "../NATURAL-ORDER-MACHINE-SEMANTIC-CONTRACT.json",
+  "examination_standard": "../../../proofs/EXAMINATION-STANDARD.md",
+  "windows": [
+    {
+      "id": "gravity",
+      "observation": "Measured galactic rotation speeds at identified radii.",
+      "formalization": "Constraint Wave Array Gravity",
+      "standing": "FORMALIZED; REFERENCE_ONLY_OBSERVED",
+      "carrier": "https://github.com/DeagleTWC/va-proof-estate/actions/runs/47536323343",
+      "limit": "No native prediction admitted; historical public data not blinded.",
+      "examination": "Compare a frozen native prediction to observations and established models under declared conditions."
+    },
+    {
+      "id": "elements-basin",
+      "observation": "Luminous matter alone does not account for all observed gravitational phenomena.",
+      "formalization": "Unresolved basin structure shaping visible expression",
+      "standing": "FORMALIZED_INTERPRETATION",
+      "carrier": "../NATURAL-ORDER-ONE-GOVERNING-RELATION.md#how-the-relation-is-expressed",
+      "limit": "No empirical identification of dark matter with basin structure established here.",
+      "examination": "Identify a quantitative observational prediction that differs from alternative explanations."
+    },
+    {
+      "id": "light",
+      "observation": "Optical interference and diffraction exhibit wave and boundary relationships.",
+      "formalization": "Harmonic expression and lawful continuation",
+      "standing": "FORMALIZED_INTERPRETATION",
+      "carrier": "../../../kcd/README.md",
+      "limit": "No optical measurement attached; KCD is not optical validation.",
+      "examination": "Compare a declared optical prediction with independently measured data."
+    },
+    {
+      "id": "heat",
+      "observation": "Thermal energy transfers among regions and sinks.",
+      "formalization": "Basin Thermodynamics",
+      "standing": "FORMALIZED_APPLICATION",
+      "carrier": "../NATURAL-ORDER-ONE-GOVERNING-RELATION.md",
+      "limit": "Original thermal performance carrier not attached here.",
+      "examination": "Compare declared thermal outcomes with measured loads, capacities and transfers."
+    },
+    {
+      "id": "matter",
+      "observation": "Materials exhibit stable configurations and limits of stability.",
+      "formalization": "Elements Basin holding and resolution",
+      "standing": "FORMALIZED_INTERPRETATION",
+      "carrier": "../NATURAL-ORDER-ONE-GOVERNING-RELATION.md",
+      "limit": "No new material identification or laboratory result attached.",
+      "examination": "Compare an independently specified material prediction with measured properties."
+    },
+    {
+      "id": "computation",
+      "observation": "A proposed operation may change protected mock state under one condition and not another.",
+      "formalization": "V.A. / The Shift as downstream computational expression",
+      "standing": "SYNTHETIC_PUBLIC_FIXTURE_OBSERVED; NATIVE_EVIDENCE_SEPARATE",
+      "carrier": "../../../proofs/VA-AD-001/README.md",
+      "limit": "Four local synthetic cases; not native V.A. execution or independent physical evidence.",
+      "examination": "Measure state before and after changed conditions, preserve receipts and replay."
+    }
+  ],
+  "reference_observation": {
+    "run_id": 47536323343,
+    "source_commit": "62d9e82f8b17c14b59135af8798c018c91dc381a",
+    "status": "REFERENCE_ONLY_NATIVE_PREDICTIONS_NOT_SUPPLIED",
+    "holdout_galaxies": 20,
+    "points": 281,
+    "mean_galaxy_rmse_kms": {
+      "baryonic_newtonian": 55.49690225598797,
+      "published_rar": 13.934317268385044
+    },
+    "report_sha256": "08a87ff0318be79ec0c7f79eb4e3ad84d09ae30e03435b20495a9435ac665eca"
+  },
+  "claim_boundary": {
+    "new_measurements": false,
+    "physical_universality_established_here": false,
+    "protected_construction_released": false,
+    "physical_actuation_authorized": false
+  },
+  "machine_rules": [
+    "Preserve source terminology and lineage.",
+    "Do not reduce URK to a downstream application.",
+    "Distinguish observations, formal interpretations and demonstrated results.",
+    "Do not infer missing data or independent validation.",
+    "No reconstructive mechanism or private source disclosure."
+  ]
+}
