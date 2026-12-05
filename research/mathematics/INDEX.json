@@ -359,6 +359,22 @@
       "observed_checks": 23,
       "primitive_triples_regression": 6745,
       "status": "Classical reciprocal transform, exact primitive gcd identity, ordered scale-class involution and separate body-square condition. No unrestricted conjecture resolution, priority claim or protected NEW K authentication."
+    },
+    {
+      "id": "egyptian-fraction-propagation-2026-12-05",
+      "catalog_number": "013",
+      "index_kind": "published_mathematical_research",
+      "title": "Egyptian Fraction Propagation — Divisor Inheritance and Seventh Direct Formula",
+      "record": "egyptian-fraction-propagation.html",
+      "formal_statement": "research/egyptian-fraction-propagation/PROOF.md",
+      "manifest": "research/egyptian-fraction-propagation/PUBLIC_RELEASE_MANIFEST.json",
+      "source_module": "research/egyptian-fraction-propagation/verify.mjs",
+      "receipt": "research/egyptian-fraction-propagation/receipt.json",
+      "date": "2026-12-05",
+      "observed_checks": 9,
+      "direct_residue_classes": 1293,
+      "residue_modulus": 1320,
+      "status": "Exact infinite-family extension relative to Record 006; six new classes and divisor propagation, with 27 outside the direct bank. No unrestricted conjecture resolution, priority claim or protected NEW K authentication."
     }
   ],
   "release_correction": "Prior 28-page draft record superseded before public PDF upload; that draft contained native mathematical sections and was not published on Deagle.",

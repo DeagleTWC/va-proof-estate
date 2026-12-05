@@ -24,6 +24,8 @@ This file tracks **what has been indexed for public reading in this repository**
 
 | Euler Brick Reciprocity (Record 012) | [Research page](../../euler-brick-reciprocity.html) | [Proof](../euler-brick-reciprocity/PROOF.md), [verifier](../euler-brick-reciprocity/verify.mjs), [receipt](../euler-brick-reciprocity/receipt.json), [manifest](../euler-brick-reciprocity/PUBLIC_RELEASE_MANIFEST.json) | Classical reciprocal involution and primitive gcd/body-square criteria; 23 exact checks; no unrestricted conjecture claim. |
 
+| Egyptian Fraction Propagation (Record 013) | [Research page](../../egyptian-fraction-propagation.html) | [Proof](../egyptian-fraction-propagation/PROOF.md), [verifier](../egyptian-fraction-propagation/verify.mjs), [receipt](../egyptian-fraction-propagation/receipt.json), [manifest](../egyptian-fraction-propagation/PUBLIC_RELEASE_MANIFEST.json) | Six additional infinite classes relative to Record 006; divisor inheritance; 9 exact checks; unrestricted conjecture open. |
+
 ## Additional research lines: published examination status or pending original carriers
 
 These names identify research **publication/indexing tracks**, not claims of unrestricted theorem resolution. Private archives, connected accounts, completed historical cycles, and preserved source custody are **not** invalidated or downgraded by absence from this public repository. An authorized public-safe *status record* may be available even where an original nested mathematical archive remains private.

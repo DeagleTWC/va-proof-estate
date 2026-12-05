@@ -23,6 +23,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Euler Brick Reciprocity](../../euler-brick-reciprocity.html), 2026-12-05 | Classical face-preserving reciprocal, ordered scale-class involution, primitive gcd normalization and separate body-square criterion. | [Proof](../euler-brick-reciprocity/PROOF.md), [manifest](../euler-brick-reciprocity/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../euler-brick-reciprocity/verify.mjs), [receipt](../euler-brick-reciprocity/receipt.json): 23 exact checks including 6745 primitive triples. | No independent referee report, priority claim or protected NEW K authentication. |
 
+| [Egyptian Fraction Propagation](../../egyptian-fraction-propagation.html), 2026-12-05 | Seventh direct identity and classical divisor inheritance; six new infinite residue classes relative to Record 006. | [Proof](../egyptian-fraction-propagation/PROOF.md), [manifest](../egyptian-fraction-propagation/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../egyptian-fraction-propagation/verify.mjs), [receipt](../egyptian-fraction-propagation/receipt.json): 9 exact checks. | No independent referee report, priority claim, unrestricted proof or protected NEW K authentication. |
+
 
 ## What an examiner can verify
 
