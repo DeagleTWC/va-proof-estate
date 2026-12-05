@@ -540,6 +540,22 @@
       "fixed_snapshot_cases": 4096,
       "changed_snapshot_cases": 4096,
       "status": "Source equation (15): fixed admissible intersection and idempotence, additional characterization and changed-snapshot theorems. Capacity nonaggregation; reference replay separate; no physical or protected GEN claim."
+    },
+    {
+      "id": "fourier-phase-action-2026-12-05",
+      "catalog_number": "024",
+      "index_kind": "published_mathematical_research",
+      "title": "Fourier Phase Action and Continuum Convergence",
+      "record": "fourier-phase-action.html",
+      "formal_statement": "research/fourier-phase-action/PROOF.md",
+      "manifest": "research/fourier-phase-action/PUBLIC_RELEASE_MANIFEST.json",
+      "source_module": "research/fourier-phase-action/verify.mjs",
+      "receipt": "research/fourier-phase-action/receipt.json",
+      "date": "2026-12-05",
+      "observed_checks": 9,
+      "lattice_points_examined": 68920,
+      "mode_cases": 768,
+      "status": "Source Theorems 6.1–6.2 and Remark 6.3: cutoff-independent action, strong space-time Galerkin subsequence convergence, global weak solution and dissipation limitation. No unrestricted regularity or protected GEN authentication."
     }
   ],
   "release_correction": "Prior 28-page draft record superseded before public PDF upload; that draft contained native mathematical sections and was not published on Deagle.",

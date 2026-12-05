@@ -1,0 +1,81 @@
+{
+  "schema": "va-fourier-phase-action/v1",
+  "checks_passed": 9,
+  "checks": [
+    "exact lattice shell count",
+    "shell upper comparison through radius twenty",
+    "exact transverse triad and projection identities",
+    "nonzero projected nonlinear witnesses",
+    "both nonlinear source norm bounds",
+    "exact spectral tail inequality",
+    "exact high-frequency shear bound arithmetic",
+    "shear velocity bound decreases as frequency increases",
+    "unit heat account persists for all sampled frequencies"
+  ],
+  "lattice_points_examined": 68920,
+  "lattice_shells": 20,
+  "carrier_cases": 64,
+  "mode_cases": 768,
+  "nonzero_projected_mode_cases": 768,
+  "tail_cases": 256,
+  "shear_cases": 512,
+  "shear_examples": [
+    {
+      "n": 1,
+      "entire_time_velocity_L2_squared": "1/1",
+      "entire_time_heat": "1",
+      "p4_action": "1/16",
+      "finite_T1_heat_lower": "2/3"
+    },
+    {
+      "n": 2,
+      "entire_time_velocity_L2_squared": "1/4",
+      "entire_time_heat": "1",
+      "p4_action": "4/81",
+      "finite_T1_heat_lower": "8/9"
+    },
+    {
+      "n": 4,
+      "entire_time_velocity_L2_squared": "1/16",
+      "entire_time_heat": "1",
+      "p4_action": "16/625",
+      "finite_T1_heat_lower": "32/33"
+    },
+    {
+      "n": 8,
+      "entire_time_velocity_L2_squared": "1/64",
+      "entire_time_heat": "1",
+      "p4_action": "64/6561",
+      "finite_T1_heat_lower": "128/129"
+    },
+    {
+      "n": 16,
+      "entire_time_velocity_L2_squared": "1/256",
+      "entire_time_heat": "1",
+      "p4_action": "256/83521",
+      "finite_T1_heat_lower": "512/513"
+    },
+    {
+      "n": 32,
+      "entire_time_velocity_L2_squared": "1/1024",
+      "entire_time_heat": "1",
+      "p4_action": "1024/1185921",
+      "finite_T1_heat_lower": "2048/2049"
+    },
+    {
+      "n": 64,
+      "entire_time_velocity_L2_squared": "1/4096",
+      "entire_time_heat": "1",
+      "p4_action": "4096/17850625",
+      "finite_T1_heat_lower": "8192/8193"
+    },
+    {
+      "n": 128,
+      "entire_time_velocity_L2_squared": "1/16384",
+      "entire_time_heat": "1",
+      "p4_action": "16384/276922881",
+      "finite_T1_heat_lower": "32768/32769"
+    }
+  ],
+  "scope": "Exact integer checks of spatial inequalities and rational arithmetic for explicit shear formulas. No numerical continuum simulation; general analysis in PROOF.md."
+}

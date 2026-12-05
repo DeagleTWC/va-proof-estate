@@ -45,6 +45,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Admissible Set Intersection and Idempotence](../../admissible-set-intersection.html), 2026-12-05 | Fixed-mask intersection, idempotence, characterization and changed-condition recovery; mandatory separate capacities. | [Proof](../admissible-set-intersection/PROOF.md), [manifest](../admissible-set-intersection/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../admissible-set-intersection/verify.mjs), [receipt](../admissible-set-intersection/receipt.json), [source observation](../admissible-set-intersection/SOURCE_RUNTIME_OBSERVATION.json): 12 checks, 4,096 fixed and 4,096 changed cases. | Private source retained; no physical dynamics, authenticated GEN, priority or independent referee report. |
 
+| [Fourier Phase Action and Continuum Convergence](../../fourier-phase-action.html), 2026-12-05 | Source Theorems 6.1–6.2: uniform phase action and strong subsequence convergence, weak limit and dissipation limitation. | [Proof](../fourier-phase-action/PROOF.md), [manifest](../fourier-phase-action/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../fourier-phase-action/verify.mjs), [receipt](../fourier-phase-action/receipt.json), [source observation](../fourier-phase-action/SOURCE_RUNTIME_OBSERVATION.json): 9 checks, 768 mode cases, 512 shear cases. | Private source retained; no all-data smoothness, uniqueness, priority or protected GEN authentication. |
+
 
 ## What an examiner can verify
 
