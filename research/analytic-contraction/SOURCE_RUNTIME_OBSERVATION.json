@@ -1,0 +1,14 @@
+{
+  "source": "Supplied corrected VERITA NEW K reference tool v2.1, small-data command on supplied small_analytic_3d.json",
+  "tests_passed": 44,
+  "classification": "NUMERICALLY_WITHIN_SUFFICIENT_CLASS",
+  "rho": 0.1,
+  "viscosity": 1,
+  "epsilon": 0.006631025508453887,
+  "threshold": 0.125,
+  "contraction_factor": 0.0530482040676311,
+  "heat_custody_ceiling": 0.00017588199717506452,
+  "numeric_uncertainty_guard": 3.552713678800501e-15,
+  "mathematical_proof_established_by_tool": false,
+  "physical_output": false
+}
