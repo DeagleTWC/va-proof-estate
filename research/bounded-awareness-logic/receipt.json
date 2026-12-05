@@ -1,0 +1,28 @@
+{
+  "schema": "va-bal-corrected-depth/v1",
+  "checks_passed": 15,
+  "checks": [
+    "over-cap disjunction refused",
+    "over-cap implication refused",
+    "unused over-cap context refused",
+    "over-cap interior proof refused",
+    "guard false refuses introduction",
+    "exact cap boundary and monotonicity through depth twelve",
+    "cut derivability with nonmonotone guard via implication detour",
+    "all two-world reflexive frames and two-atom valuations",
+    "reflexivity elimination across sample formulas",
+    "equality modality collapses on equality frames",
+    "all declared contexts evaluated for persistence",
+    "all generated rule witnesses pass semantic checks",
+    "reflexive frame without persistence refutes unguarded introduction",
+    "nonreflexive frame refutes elimination",
+    "all-false guard refuses direct box-top witness"
+  ],
+  "hierarchy_cases": 12,
+  "reflexive_models": 64,
+  "context_persistence_checks": 15424,
+  "formula_world_checks": 1920,
+  "generated_proof_checks": 156920,
+  "equality_frame_checks": 480,
+  "scope": "Exact finite proof-certificate and truth evaluation; general theorems and nonderivability argument in PROOF.md. One modal index in examples; no Lean compilation or full completeness claim."
+}
