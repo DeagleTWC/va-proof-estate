@@ -37,6 +37,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Bounded-Awareness Logic](../../bounded-awareness-logic.html), 2026-12-05 | Corrected all-node cap, conditional hierarchy, guarded soundness, cut derivability, arbitrary-guard completeness obstruction. | [Proof and correction record](../bounded-awareness-logic/PROOF.md), [manifest](../bounded-awareness-logic/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../bounded-awareness-logic/verify.mjs), [receipt](../bounded-awareness-logic/receipt.json): 15 checks, 64 models, 156,920 certificate/model checks. | Private source retained; Lean unavailable; no full completeness, fixed-k proof search, geometry or protected GEN authentication. |
 
+| [Harmonic Energy-to-Heat Conservation](../../harmonic-heat-conservation.html), 2026-12-05 | Finite global continuation, exact midpoint conservation, decay and residual identity. | [Proof](../harmonic-heat-conservation/PROOF.md), [manifest](../harmonic-heat-conservation/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../harmonic-heat-conservation/verify.mjs), [receipt](../harmonic-heat-conservation/receipt.json): 10 checks, 384 midpoint witnesses, 200 shear identities. | Private source retained; reference tool numerical replay separate; no physical validation, all-data regularity, priority or protected GEN authentication. |
+
 
 ## What an examiner can verify
 
