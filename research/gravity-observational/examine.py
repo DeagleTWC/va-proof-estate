@@ -48,17 +48,22 @@ def finite(*values):
 def catalog(raw):
     result = {}
     for line in raw.decode("ascii").splitlines():
-        if len(line) < 99:
+        # SPARC Table 1 contains 18 data fields followed by references.
+        # The archived copy may not preserve fixed-width spacing.
+        fields = line.split()
+        if len(fields) != 19:
             continue
         try:
-            name = line[:11].strip()
-            distance = float(line[13:19])
-            inc = float(line[26:30])
-            q = int(line[96:99])
+            name = fields[0]
+            hubble_type = int(fields[1])
+            distance = float(fields[2])
+            inc = float(fields[5])
+            q = int(fields[17])
+            numeric = list(map(float, fields[2:18]))
         except ValueError:
             continue
-        need(name not in result and finite(distance, inc) and distance > 0 and
-             0 <= inc <= 90 and q in (1,2,3), "invalid catalog record")
+        need(name not in result and finite(*numeric) and 0 <= hubble_type <= 11 and
+             distance > 0 and 0 <= inc <= 90 and q in (1,2,3), "invalid catalog record")
         result[name] = (distance, inc, q)
     need(len(result) == 175, "expected 175 distinct catalog galaxies")
     return result
