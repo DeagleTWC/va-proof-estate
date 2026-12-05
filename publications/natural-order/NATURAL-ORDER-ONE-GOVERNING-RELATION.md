@@ -4,6 +4,8 @@
 **V.A. — The Shift**  
 **Proof Before Power**
 
+[Explore the Natural Order Discovery Exhibition — six observable windows](exhibition/README.md) · [Machine-readable evidence register](exhibition/EXHIBITION-REGISTER.json)
+
 ## The proposition
 
 The Natural Order body of work presents one governing relation across natural, computational, and physical expressions:
