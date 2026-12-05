@@ -34,6 +34,8 @@ This file tracks **what has been indexed for public reading in this repository**
 
 | Nested Basin Refinement (Record 017) | [Research page](../../nested-basin-refinement.html) | [Proof](../nested-basin-refinement/PROOF.md), [verifier](../nested-basin-refinement/verify.mjs), [receipt](../nested-basin-refinement/receipt.json), [manifest](../nested-basin-refinement/PUBLIC_RELEASE_MANIFEST.json) | Source Proposition 4.1; exact basin identity and gradient recovery; 4,681 cells and 585 parent checks; no unrestricted regularity claim. |
 
+| Reversible Proof Algebra (Record 018) | [Research page](../../reversible-proof-algebra.html) | [Proof](../reversible-proof-algebra/PROOF.md), [verifier](../reversible-proof-algebra/verify.mjs), [receipt](../reversible-proof-algebra/receipt.json), [manifest](../reversible-proof-algebra/PUBLIC_RELEASE_MANIFEST.json) | Corrected restricted tensor fragment: inverse dagger, normal form and structural generation; 14 exact checks; no full right-closed completeness or Coq verification. |
+
 ## Additional research lines: published examination status or pending original carriers
 
 These names identify research **publication/indexing tracks**, not claims of unrestricted theorem resolution. Private archives, connected accounts, completed historical cycles, and preserved source custody are **not** invalidated or downgraded by absence from this public repository. An authorized public-safe *status record* may be available even where an original nested mathematical archive remains private.
