@@ -39,6 +39,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Harmonic Energy-to-Heat Conservation](../../harmonic-heat-conservation.html), 2026-12-05 | Finite global continuation, exact midpoint conservation, decay and residual identity. | [Proof](../harmonic-heat-conservation/PROOF.md), [manifest](../harmonic-heat-conservation/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../harmonic-heat-conservation/verify.mjs), [receipt](../harmonic-heat-conservation/receipt.json): 10 checks, 384 midpoint witnesses, 200 shear identities. | Private source retained; reference tool numerical replay separate; no physical validation, all-data regularity, priority or protected GEN authentication. |
 
+| [Carryability and the True-Zero Boundary](../../carryability-boundary.html), 2026-12-05 | Strict zero boundary, sign-class factorization, ordered consequence and changed-condition classification. | [Proof](../carryability-boundary/PROOF.md), [manifest](../carryability-boundary/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../carryability-boundary/verify.mjs), [receipt](../carryability-boundary/receipt.json), [source observation](../carryability-boundary/SOURCE_RUNTIME_OBSERVATION.json): 12 checks, 192 abstract cases and 3,456 source cases. | Private source retained; Lean compilation pending; no hidden carryability reproduction, authenticated GEN, or physical validation. |
+
 
 ## What an examiner can verify
 

@@ -40,6 +40,8 @@ This file tracks **what has been indexed for public reading in this repository**
 
 | Harmonic Energy-to-Heat Conservation (Record 020) | [Research page](../../harmonic-heat-conservation.html) | [Proof](../harmonic-heat-conservation/PROOF.md), [verifier](../harmonic-heat-conservation/verify.mjs), [receipt](../harmonic-heat-conservation/receipt.json), [manifest](../harmonic-heat-conservation/PUBLIC_RELEASE_MANIFEST.json) | Finite continuation and exact midpoint identity; residual custody; 384 midpoint witnesses and 200 shear identities; no physical validation. |
 
+| Carryability and the True-Zero Boundary (Record 021) | [Research page](../../carryability-boundary.html) | [Proof](../carryability-boundary/PROOF.md), [verifier](../carryability-boundary/verify.mjs), [receipt](../carryability-boundary/receipt.json), [manifest](../carryability-boundary/PUBLIC_RELEASE_MANIFEST.json) | Public consequence predicate; 12 checks, 192 abstract cases and 3,456 source runtime cases. Protected carryability not reproduced; Lean pending. |
+
 ## Additional research lines: published examination status or pending original carriers
 
 These names identify research **publication/indexing tracks**, not claims of unrestricted theorem resolution. Private archives, connected accounts, completed historical cycles, and preserved source custody are **not** invalidated or downgraded by absence from this public repository. An authorized public-safe *status record* may be available even where an original nested mathematical archive remains private.
