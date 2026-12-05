@@ -25,6 +25,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Egyptian Fraction Propagation](../../egyptian-fraction-propagation.html), 2026-12-05 | Seventh direct identity and classical divisor inheritance; six new infinite residue classes relative to Record 006. | [Proof](../egyptian-fraction-propagation/PROOF.md), [manifest](../egyptian-fraction-propagation/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../egyptian-fraction-propagation/verify.mjs), [receipt](../egyptian-fraction-propagation/receipt.json): 9 exact checks. | No independent referee report, priority claim, unrestricted proof or protected NEW K authentication. |
 
+| [Moment Cancellation & Multiplicity of Zeros](../../moment-cancellation.html), 2026-12-05 | General sign-change moment theorem, analytic parity-order bound and sharpness in continuous polynomial models. | [Proof](../moment-cancellation/PROOF.md), [manifest](../moment-cancellation/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../moment-cancellation/verify.mjs), [receipt](../moment-cancellation/receipt.json): 30 exact model cases, 43 named checks. | No independent referee report, priority claim, unrestricted BSD result or protected NEW K authentication. |
+
 
 ## What an examiner can verify
 

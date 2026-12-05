@@ -1,0 +1,35 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "014",
+  "edition": "1.0",
+  "date": "2026-12-05",
+  "title": "Moment Cancellation and Multiplicity of Zeros",
+  "source_records": [
+    "research/birch-swinnerton-dyer/B35_B38_CONTINUATION_2026-12-04.md"
+  ],
+  "files": [
+    {
+      "path": "research/moment-cancellation/PROOF.md",
+      "git_blob_sha1": "17bfb704443276bcff5601cee7096d05850c3c43"
+    },
+    {
+      "path": "research/moment-cancellation/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "cb0dafbc89c820b1ce1e93867f388852a731ad08"
+    },
+    {
+      "path": "research/moment-cancellation/verify.mjs",
+      "git_blob_sha1": "a49612ef16fbf164945d48a5e9fe8afe1e3fdce8"
+    },
+    {
+      "path": "research/moment-cancellation/receipt.json",
+      "git_blob_sha1": "9cea6a023965c7034e07fb047e7075265aa455a7"
+    }
+  ],
+  "observed_checks": 43,
+  "exact_model_cases": 30,
+  "claim_scope": "General sign-change bound, analytic parity order bound under exponential integrability, sharpness for abstract polynomial models",
+  "priority_claim": false,
+  "protected_new_k_authenticated": false,
+  "unrestricted_conjecture_resolution": false,
+  "independent_review_attached": false
+}
