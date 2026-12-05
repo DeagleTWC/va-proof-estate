@@ -304,9 +304,33 @@ test('discovery exhibition presents six source-linked windows without promoting 
   assert.match(section,/Neither establishes physical universality/);
   assert.match(section,/EXHIBITION-REGISTER\.json/);
   assert.match(html,/href="#discovery"/);
-  assert.match(html,/href="discovery\.css\?v=20261205-discovery-01"/);
+  assert.match(html,/href="discovery\.css\?v=20261205-discovery-02"/);
   assert.doesNotMatch(section,/<script|<iframe|<form/i);
   const css=await file('discovery.css');
   assert.match(css,/repeat\(3,minmax\(0,1fr\)\)/);
   assert.match(css,/@media\(max-width:640px\)/);
+});
+
+test('discovery edition 02 starts at True Zero and connects all six domains to public witnesses',async()=>{
+ const html=await file('index.html');
+ const section=html.match(/<section class="discovery-section" id="discovery"[\s\S]*?<\/section>/)?.[0];
+ assert.ok(section);
+ assert.ok(section.indexOf('id="true-zero"')<section.indexOf('id="central-relation"'));
+ for(const id of ['relation-map','evidence-at-a-glance','discovery-windows','structural-witness'])assert.ok(section.includes('id="'+id+'"'));
+ for(const id of ['gravity','basin','light','heat','matter','computation']){
+   assert.ok(section.includes('id="window-'+id+'"'));
+   assert.ok(section.includes('href="#window-'+id+'"'));
+ }
+ assert.equal((section.match(/class="discovery-cross"/g)||[]).length,6);
+ for(const value of ['281','55.50','13.93','0.678','0.713','0.633','0.151','0.299','0.431','0.725'])assert.ok(section.includes(value));
+ assert.match(section,/No native gravity prediction was supplied/);
+ assert.match(section,/not proof of a universal repair law/);
+ assert.match(section,/Original source JPEG is not attached/);
+ assert.match(section,/href="repair-evidence.html"/);
+ assert.match(section,/href="..\/grid-k1-infrastructure-continuity.html"/);
+ assert.doesNotMatch(section,/<script|<iframe|<form|style="/i);
+ const css=await file('discovery.css');
+ assert.match(css,/\.discovery-card:target/);
+ assert.match(css,/\.reference-bar\.rar/);
+ assert.match(css,/@media\(max-width:640px\)/);
 });
