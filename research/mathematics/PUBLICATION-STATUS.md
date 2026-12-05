@@ -32,6 +32,8 @@ This file tracks **what has been indexed for public reading in this repository**
 
 | Irreversible Exhaustion (Record 016) | [Research page](../../irreversible-exhaustion.html) | [Proof](../irreversible-exhaustion/PROOF.md), [verifier](../irreversible-exhaustion/verify.mjs), [receipt](../irreversible-exhaustion/receipt.json), [manifest](../irreversible-exhaustion/PUBLIC_RELEASE_MANIFEST.json) | Conditional monotone exhaustion and first-hit/event-count theorem; 13 exact checks, 384 schedule cases; no physical validation. |
 
+| Nested Basin Refinement (Record 017) | [Research page](../../nested-basin-refinement.html) | [Proof](../nested-basin-refinement/PROOF.md), [verifier](../nested-basin-refinement/verify.mjs), [receipt](../nested-basin-refinement/receipt.json), [manifest](../nested-basin-refinement/PUBLIC_RELEASE_MANIFEST.json) | Source Proposition 4.1; exact basin identity and gradient recovery; 4,681 cells and 585 parent checks; no unrestricted regularity claim. |
+
 ## Additional research lines: published examination status or pending original carriers
 
 These names identify research **publication/indexing tracks**, not claims of unrestricted theorem resolution. Private archives, connected accounts, completed historical cycles, and preserved source custody are **not** invalidated or downgraded by absence from this public repository. An authorized public-safe *status record* may be available even where an original nested mathematical archive remains private.

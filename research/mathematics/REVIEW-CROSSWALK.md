@@ -31,6 +31,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Irreversible Exhaustion in Coupled Dynamical Systems](../../irreversible-exhaustion.html), 2026-12-05 | Conditional monotone exhaustion set, minimum first-hit law, finite exhaustion-event count. | [Proof](../irreversible-exhaustion/PROOF.md), [manifest](../irreversible-exhaustion/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../irreversible-exhaustion/verify.mjs), [receipt](../irreversible-exhaustion/receipt.json): 13 exact checks, 384 schedule cases. | No independent referee report, priority claim, physical validation or protected NEW K authentication. |
 
+| [Nested Basin Refinement & Gradient Recovery](../../nested-basin-refinement.html), 2026-12-05 | Exact local geometry correction, monotone nested refinement, gradient recovery and integrated surcharge identity. | [Proof](../nested-basin-refinement/PROOF.md), [manifest](../nested-basin-refinement/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../nested-basin-refinement/verify.mjs), [receipt](../nested-basin-refinement/receipt.json): 8 named checks, 4,681 cells, 585 parent identities. | Private source retained; no unrestricted regularity, priority, physical validation or protected GEN authentication. |
+
 
 ## What an examiner can verify
 

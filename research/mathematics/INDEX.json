@@ -427,6 +427,22 @@
       "observed_checks": 13,
       "schedule_cases": 384,
       "status": "Conditional finite-component monotone exhaustion set, exact global first-hit law and finite strict increases under fixed thresholds and nonnegative locally integrable rates. No physical validation, priority claim or protected NEW K authentication."
+    },
+    {
+      "id": "nested-basin-refinement-2026-12-05",
+      "catalog_number": "017",
+      "index_kind": "published_mathematical_research",
+      "title": "Nested Basin Refinement and Gradient Recovery",
+      "record": "nested-basin-refinement.html",
+      "formal_statement": "research/nested-basin-refinement/PROOF.md",
+      "manifest": "research/nested-basin-refinement/PUBLIC_RELEASE_MANIFEST.json",
+      "source_module": "research/nested-basin-refinement/verify.mjs",
+      "receipt": "research/nested-basin-refinement/receipt.json",
+      "date": "2026-12-05",
+      "observed_checks": 8,
+      "cells_examined": 4681,
+      "parent_checks": 585,
+      "status": "Source Proposition 4.1 from November 4 harmonic–heat formalization; exact local geometry flux, monotone refinement, gradient recovery and time-integrated surcharge identity. No unrestricted fluid regularity, priority or protected GEN authentication."
     }
   ],
   "release_correction": "Prior 28-page draft record superseded before public PDF upload; that draft contained native mathematical sections and was not published on Deagle.",

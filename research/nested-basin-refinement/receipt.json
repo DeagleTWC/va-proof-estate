@@ -1,0 +1,83 @@
+{
+  "schema": "va-nested-basin-refinement/v1",
+  "checks_passed": 8,
+  "checks": [
+    "divergence-free polynomial: 2x-2x=0",
+    "all cell boundary flux corrections exact",
+    "all parent integrals equal sum of eight children",
+    "whole cube gradient integral conserved under refinement",
+    "maximum density exact formula at each level",
+    "maximum increases and never exceeds squared supremum 12",
+    "omitting nonzero flux fails gradient identity",
+    "altering boundary flux by one unit fails"
+  ],
+  "cells_examined": 4681,
+  "parent_checks": 585,
+  "levels": [
+    {
+      "level": 0,
+      "cells": "1",
+      "max_squared_density": {
+        "numerator": "12",
+        "denominator": "3"
+      },
+      "squared_gap": {
+        "numerator": "24",
+        "denominator": "3"
+      }
+    },
+    {
+      "level": 1,
+      "cells": "8",
+      "max_squared_density": {
+        "numerator": "84",
+        "denominator": "12"
+      },
+      "squared_gap": {
+        "numerator": "60",
+        "denominator": "12"
+      }
+    },
+    {
+      "level": 2,
+      "cells": "64",
+      "max_squared_density": {
+        "numerator": "444",
+        "denominator": "48"
+      },
+      "squared_gap": {
+        "numerator": "132",
+        "denominator": "48"
+      }
+    },
+    {
+      "level": 3,
+      "cells": "512",
+      "max_squared_density": {
+        "numerator": "2028",
+        "denominator": "192"
+      },
+      "squared_gap": {
+        "numerator": "276",
+        "denominator": "192"
+      }
+    },
+    {
+      "level": 4,
+      "cells": "4096",
+      "max_squared_density": {
+        "numerator": "8652",
+        "denominator": "768"
+      },
+      "squared_gap": {
+        "numerator": "564",
+        "denominator": "768"
+      }
+    }
+  ],
+  "field": "u=(x^2,-2xy,0)",
+  "viscosity": 1,
+  "domain": "unit cube; kinematic example, not claimed periodic Navier-Stokes solution",
+  "squared_supremum": "12",
+  "scope": "Exact integer-scaled rational integration of public-safe example; general proof in PROOF.md."
+}
