@@ -292,3 +292,21 @@ test('specific evidence sources and a voluntary mathematics inquiry are displaye
     if(priorWindow===undefined)delete globalThis.window;else globalThis.window=priorWindow;
   }
 });
+
+test('discovery exhibition presents six source-linked windows without promoting the evidence',async()=>{
+  const html=await file('index.html');
+  const section=html.match(/<section class="discovery-section" id="discovery"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(section);
+  assert.equal((section.match(/class="discovery-card"/g)||[]).length,6);
+  for(const name of ['Gravity','Elements Basin','Light','Heat','Matter','Computation'])assert.ok(section.includes('<h3>'+name+'<span>'));
+  assert.equal((section.match(/<details>/g)||[]).length,6);
+  assert.match(section,/No native gravity prediction was supplied/);
+  assert.match(section,/Neither establishes physical universality/);
+  assert.match(section,/EXHIBITION-REGISTER\.json/);
+  assert.match(html,/href="#discovery"/);
+  assert.match(html,/href="discovery\.css\?v=20261205-discovery-01"/);
+  assert.doesNotMatch(section,/<script|<iframe|<form/i);
+  const css=await file('discovery.css');
+  assert.match(css,/repeat\(3,minmax\(0,1fr\)\)/);
+  assert.match(css,/@media\(max-width:640px\)/);
+});
