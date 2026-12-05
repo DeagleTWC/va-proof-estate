@@ -334,3 +334,20 @@ test('discovery edition 02 starts at True Zero and connects all six domains to p
  assert.match(css,/\.reference-bar\.rar/);
  assert.match(css,/@media\(max-width:640px\)/);
 });
+
+test('RSIF exhibition distinguishes verified source identity, archived software tests and bounded image evidence',async()=>{
+  const html=await file('repair-evidence.html');
+  for(const id of ['rsif','rsif-method','rsif-witness','rsif-opportunity','rsif-development','rsif-review'])assert.ok(html.includes('id="'+id+'"'));
+  assert.match(html,/72 \/ 72/);
+  assert.match(html,/67 tests passed/);
+  assert.match(html,/production approval refused pending genuine approval evidence/);
+  assert.match(html,/checked against the recorded SHA-256 and matched exactly/);
+  assert.match(html,/not independently rerun here/);
+  assert.match(html,/not claims of completed clinical or instrument-specific validation/);
+  assert.match(html,/publication rights for the photographic bytes have not been established/i);
+  assert.match(html,/not probabilities of authenticity/);
+  assert.match(html,/not independent acquisition/);
+  assert.match(html,/href="index.html#structural-witness"/);
+  assert.doesNotMatch(html,/<script|<iframe|<form/i);
+  assert.equal((html.match(/<h1(?:\s|>)/g)||[]).length,1);
+});
