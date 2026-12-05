@@ -30,6 +30,8 @@ This file tracks **what has been indexed for public reading in this repository**
 
 | Finite Termination (Record 015) | [Research page](../../finite-termination.html) | [Proof](../finite-termination/PROOF.md), [verifier](../finite-termination/verify.mjs), [receipt](../finite-termination/receipt.json), [manifest](../finite-termination/PUBLIC_RELEASE_MANIFEST.json) | Conditional descent and finite graph characterization; 10 exact checks; no unrestricted conjecture claim. |
 
+| Irreversible Exhaustion (Record 016) | [Research page](../../irreversible-exhaustion.html) | [Proof](../irreversible-exhaustion/PROOF.md), [verifier](../irreversible-exhaustion/verify.mjs), [receipt](../irreversible-exhaustion/receipt.json), [manifest](../irreversible-exhaustion/PUBLIC_RELEASE_MANIFEST.json) | Conditional monotone exhaustion and first-hit/event-count theorem; 13 exact checks, 384 schedule cases; no physical validation. |
+
 ## Additional research lines: published examination status or pending original carriers
 
 These names identify research **publication/indexing tracks**, not claims of unrestricted theorem resolution. Private archives, connected accounts, completed historical cycles, and preserved source custody are **not** invalidated or downgraded by absence from this public repository. An authorized public-safe *status record* may be available even where an original nested mathematical archive remains private.
