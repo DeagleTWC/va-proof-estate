@@ -41,6 +41,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Carryability and the True-Zero Boundary](../../carryability-boundary.html), 2026-12-05 | Strict zero boundary, sign-class factorization, ordered consequence and changed-condition classification. | [Proof](../carryability-boundary/PROOF.md), [manifest](../carryability-boundary/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../carryability-boundary/verify.mjs), [receipt](../carryability-boundary/receipt.json), [source observation](../carryability-boundary/SOURCE_RUNTIME_OBSERVATION.json): 12 checks, 192 abstract cases and 3,456 source cases. | Private source retained; Lean compilation pending; no hidden carryability reproduction, authenticated GEN, or physical validation. |
 
+| [Analytic Contraction and Global Small-Data Continuation](../../analytic-contraction.html), 2026-12-05 | Analytic contraction, entire-time small-data smooth continuation, pointwise ledger and integrated gradient bound. | [Proof](../analytic-contraction/PROOF.md), [manifest](../analytic-contraction/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../analytic-contraction/verify.mjs), [receipt](../analytic-contraction/receipt.json), [source observation](../analytic-contraction/SOURCE_RUNTIME_OBSERVATION.json): 11 checks, 6,336 parameter cases, 4,096 multiplier cases. | Private source retained; no arbitrary-data regularity, physical validation, priority or protected GEN authentication. |
+
 
 ## What an examiner can verify
 

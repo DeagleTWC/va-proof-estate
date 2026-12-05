@@ -42,6 +42,8 @@ This file tracks **what has been indexed for public reading in this repository**
 
 | Carryability and the True-Zero Boundary (Record 021) | [Research page](../../carryability-boundary.html) | [Proof](../carryability-boundary/PROOF.md), [verifier](../carryability-boundary/verify.mjs), [receipt](../carryability-boundary/receipt.json), [manifest](../carryability-boundary/PUBLIC_RELEASE_MANIFEST.json) | Public consequence predicate; 12 checks, 192 abstract cases and 3,456 source runtime cases. Protected carryability not reproduced; Lean pending. |
 
+| Analytic Contraction (Record 022) | [Research page](../../analytic-contraction.html) | [Proof](../analytic-contraction/PROOF.md), [verifier](../analytic-contraction/verify.mjs), [receipt](../analytic-contraction/receipt.json), [manifest](../analytic-contraction/PUBLIC_RELEASE_MANIFEST.json) | Global small-data theorem, local ledger and exact sufficient-class certificate; 11 checks; no all-data regularity. |
+
 ## Additional research lines: published examination status or pending original carriers
 
 These names identify research **publication/indexing tracks**, not claims of unrestricted theorem resolution. Private archives, connected accounts, completed historical cycles, and preserved source custody are **not** invalidated or downgraded by absence from this public repository. An authorized public-safe *status record* may be available even where an original nested mathematical archive remains private.

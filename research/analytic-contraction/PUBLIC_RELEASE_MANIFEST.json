@@ -1,0 +1,43 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "022",
+  "edition": "1.0",
+  "date": "2026-12-05",
+  "title": "Analytic Contraction and Global Small-Data Continuation",
+  "source": "4 November 2026 Consolidated Three-Dimensional Harmonic–Heat Formalization §3, Theorem 3.1 and Corollary 3.3",
+  "private_source_sha256": "8423a98d2ec32dc250d5fa3672423dc085d3832c57df73742cd670962c350df0",
+  "private_harmonic_module_sha256": "3b20556bfc5f71821fbd779714356b1d2d85daff75018d4bfe236dd29738ae96",
+  "files": [
+    {
+      "path": "research/analytic-contraction/PROOF.md",
+      "git_blob_sha1": "37be6772f3700b5f2439f0f4617c84059bc9e704"
+    },
+    {
+      "path": "research/analytic-contraction/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "a9442b5da794c091082b3830c8670419006a58be"
+    },
+    {
+      "path": "research/analytic-contraction/verify.mjs",
+      "git_blob_sha1": "5b29ea1ac100a2c0493f39f1cfb2a50a95c0af64"
+    },
+    {
+      "path": "research/analytic-contraction/receipt.json",
+      "git_blob_sha1": "5f7f1c0a65449fec5f4c0f66e379cf5c68a706a9"
+    },
+    {
+      "path": "research/analytic-contraction/SOURCE_RUNTIME_OBSERVATION.json",
+      "git_blob_sha1": "efbc1e255b3f8105f7e3325fe707f2cc1bd692a4"
+    }
+  ],
+  "observed_checks": 11,
+  "parameter_cases": 6336,
+  "response_multiplier_cases": 4096,
+  "taylor_enclosures": 10,
+  "private_tool_tests": 44,
+  "private_tool_mirrored": false,
+  "protected_gen_authenticated": false,
+  "unrestricted_regularity": false,
+  "physical_validation": false,
+  "priority_claim": false,
+  "independent_review_attached": false
+}
