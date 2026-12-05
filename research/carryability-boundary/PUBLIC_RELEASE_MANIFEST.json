@@ -1,0 +1,48 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "021",
+  "edition": "1.0",
+  "date": "2026-12-05",
+  "title": "Carryability and the True-Zero Boundary",
+  "source": "URK Formal Validation Campaign v1.1 in VERITA NEW K Tool v2.1",
+  "private_source_sha256": {
+    "formal/CarryabilityCollapse.lean": "6d3a05f22e47af0324cdff14f227c5ee2b422027edb574623330cfc22ea5bdc8",
+    "src/urk_validation/resolver.py": "f0690d1a02106577cb8de901e32c6f69bce1ebc0ed1afe708146aa365e57ae3e"
+  },
+  "files": [
+    {
+      "path": "research/carryability-boundary/PROOF.md",
+      "git_blob_sha1": "3788628d8e67178ac3d6c7148eec065716170b1a"
+    },
+    {
+      "path": "research/carryability-boundary/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "74e1497001cb7e5384c0ebd11ff4a09c1c13a9cb"
+    },
+    {
+      "path": "research/carryability-boundary/verify.mjs",
+      "git_blob_sha1": "4604c77dad097a2c22ecf97e13e7c0d9b9e48551"
+    },
+    {
+      "path": "research/carryability-boundary/receipt.json",
+      "git_blob_sha1": "a4721366c138790cfebc23fb0b9586bb6ab593a3"
+    },
+    {
+      "path": "research/carryability-boundary/SOURCE_RUNTIME_OBSERVATION.json",
+      "git_blob_sha1": "96e4d44174e22a27b4d675ac38ff0bd7edc0b028"
+    }
+  ],
+  "observed_checks": 12,
+  "abstract_cases": 192,
+  "sign_comparisons": 1344,
+  "source_runtime_cases": 3456,
+  "urk_tests": 22,
+  "new_k_reference_tests": 44,
+  "lean_compiled": false,
+  "protected_carryability_disclosed": false,
+  "protected_carryability_independently_reproduced": false,
+  "protected_gen_authenticated": false,
+  "private_tool_mirrored": false,
+  "physical_validation": false,
+  "priority_claim": false,
+  "independent_review_attached": false
+}
