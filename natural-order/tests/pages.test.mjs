@@ -344,7 +344,10 @@ test('RSIF exhibition distinguishes verified source identity, archived software 
   assert.match(html,/checked against the recorded SHA-256 and matched exactly/);
   assert.match(html,/not independently rerun here/);
   assert.match(html,/not claims of completed clinical or instrument-specific validation/);
-  assert.match(html,/publication rights for the photographic bytes have not been established/i);
+  assert.match(html,/research owner confirms that this reference image is publicly downloadable/i);
+  assert.match(html,/src="shroud_public_reference_1500x430\.jpg" width="1500" height="430"/);
+  assert.match(html,/href="shroud_public_reference_1500x430\.jpg" download/);
+  assert.match(html,/license URL have not been independently confirmed/);
   assert.match(html,/not probabilities of authenticity/);
   assert.match(html,/not independent acquisition/);
   assert.match(html,/href="index.html#structural-witness"/);
