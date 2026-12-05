@@ -29,6 +29,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Finite Termination of Constrained Systems](../../finite-termination.html), 2026-12-05 | Conditional descent, finite graph rank equivalence, least-rank and accepted terminal criterion. | [Proof](../finite-termination/PROOF.md), [manifest](../finite-termination/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../finite-termination/verify.mjs), [receipt](../finite-termination/receipt.json): 10 checks, 512 graphs, 4,096 label assignments. | No independent referee report, priority claim, general halting result or protected NEW K authentication. |
 
+| [Irreversible Exhaustion in Coupled Dynamical Systems](../../irreversible-exhaustion.html), 2026-12-05 | Conditional monotone exhaustion set, minimum first-hit law, finite exhaustion-event count. | [Proof](../irreversible-exhaustion/PROOF.md), [manifest](../irreversible-exhaustion/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../irreversible-exhaustion/verify.mjs), [receipt](../irreversible-exhaustion/receipt.json): 13 exact checks, 384 schedule cases. | No independent referee report, priority claim, physical validation or protected NEW K authentication. |
+
 
 ## What an examiner can verify
 

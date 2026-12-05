@@ -412,6 +412,21 @@
         "accepted": 79
       },
       "status": "Classical conditional integer descent theorem, exact finite acyclic graph rank and least-rank characterization, accepted-sink resolution criterion. No general halting, cuboid resolution, priority claim or protected NEW K authentication."
+    },
+    {
+      "id": "irreversible-exhaustion-2026-12-05",
+      "catalog_number": "016",
+      "index_kind": "published_mathematical_research",
+      "title": "Irreversible Exhaustion in Coupled Dynamical Systems",
+      "record": "irreversible-exhaustion.html",
+      "formal_statement": "research/irreversible-exhaustion/PROOF.md",
+      "manifest": "research/irreversible-exhaustion/PUBLIC_RELEASE_MANIFEST.json",
+      "source_module": "research/irreversible-exhaustion/verify.mjs",
+      "receipt": "research/irreversible-exhaustion/receipt.json",
+      "date": "2026-12-05",
+      "observed_checks": 13,
+      "schedule_cases": 384,
+      "status": "Conditional finite-component monotone exhaustion set, exact global first-hit law and finite strict increases under fixed thresholds and nonnegative locally integrable rates. No physical validation, priority claim or protected NEW K authentication."
     }
   ],
   "release_correction": "Prior 28-page draft record superseded before public PDF upload; that draft contained native mathematical sections and was not published on Deagle.",
