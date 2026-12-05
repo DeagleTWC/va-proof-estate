@@ -20,6 +20,8 @@ This file tracks **what has been indexed for public reading in this repository**
 
 | Perfect Cuboid (Bank 17) | [Coupled constraint and movement](../../perfect-cuboid.html) | [Exact derivation](../perfect-cuboid/PROOF.md), [complete 17-bank ZIP](../perfect-cuboid/CUBOID_COUPLED_MOVEMENT_RESEARCH_RELEASE_17_2026-12-05.zip), [release manifest](../perfect-cuboid/PUBLIC_RELEASE_MANIFEST.json) | Proposed nonexistence; 2,398 recorded exclusions through q = 4,225, 10/10 fresh tests, matching replay; universal proof and authenticated NEW K provenance not established. |
 
+| Congruent Numbers & Euler Bricks (Record 011) | [Research page](../../congruent-number-correspondence.html) | [Proof](../congruent-number-correspondence/PROOF.md), [verifier](../congruent-number-correspondence/verify.mjs), [receipt](../congruent-number-correspondence/receipt.json), [manifest](../congruent-number-correspondence/PUBLIC_RELEASE_MANIFEST.json) | Classical face correspondence and exact rational area compatibility; 19/19 example checks; no unrestricted theorem claim. |
+
 ## Additional research lines: published examination status or pending original carriers
 
 These names identify research **publication/indexing tracks**, not claims of unrestricted theorem resolution. Private archives, connected accounts, completed historical cycles, and preserved source custody are **not** invalidated or downgraded by absence from this public repository. An authorized public-safe *status record* may be available even where an original nested mathematical archive remains private.

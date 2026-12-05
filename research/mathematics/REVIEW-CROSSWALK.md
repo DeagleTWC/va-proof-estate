@@ -19,6 +19,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Perfect Cuboid — coupled constraint and movement](../../perfect-cuboid.html), 2026-12-05 | Proposed nonexistence; exact coupled certificate and direct seven-length reconstruction. 2,398 recorded parameter-family exclusions through q = 4,225, conditional on inherited derivations; no unrestricted theorem. | [Exact derivation](../perfect-cuboid/PROOF.md), [complete 17-bank ZIP](../perfect-cuboid/CUBOID_COUPLED_MOVEMENT_RESEARCH_RELEASE_17_2026-12-05.zip), [manifest](../perfect-cuboid/PUBLIC_RELEASE_MANIFEST.json), SHA-256 `9e965545d5c69f5e239eb71f552364f151ea07c8c563215214401b5b13522f70`. | Fresh local 10/10 release tests, 149 inherited and 16 release manifest entries verified, byte-identical replay. | No independently attributable universal-proof referee disposition attached; public-safe classical arithmetic release, protected NEW K provenance not authenticated. |
 
+| [Congruent Numbers & Euler Bricks](../../congruent-number-correspondence.html), 2026-12-05 | Exact classical triangle-to-curve correspondence; six square conditions equivalent to rational Euler-brick area compatibility, seventh for space diagonal. | [Proof](../congruent-number-correspondence/PROOF.md), [manifest](../congruent-number-correspondence/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../congruent-number-correspondence/verify.mjs) and [receipt](../congruent-number-correspondence/receipt.json): 19/19 exact checks. | No independent referee report or priority claim; no protected NEW K authentication. |
+
 
 ## What an examiner can verify
 
