@@ -1,0 +1,35 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "011",
+  "date": "2026-12-05",
+  "title": "Congruent numbers and Euler bricks — coupled face correspondence",
+  "edition": "1.0",
+  "source_records": [
+    "perfect-cuboid.html",
+    "mathematics.html#bsd-k1"
+  ],
+  "claim_scope": "Classical correspondence and exact necessary-and-sufficient rational area compatibility criterion; worked example.",
+  "files": [
+    {
+      "path": "research/congruent-number-correspondence/PROOF.md",
+      "git_blob_sha1": "1b9a7d64d3a5a0f136030b24d9dd4c45f44f17fd"
+    },
+    {
+      "path": "research/congruent-number-correspondence/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "6fd5c149cccef81163d95cd00b6b7dc3a7812280"
+    },
+    {
+      "path": "research/congruent-number-correspondence/verify.mjs",
+      "git_blob_sha1": "f4992fa0fb838ec2614926f36b5cd8ffaeaf7e0b"
+    },
+    {
+      "path": "research/congruent-number-correspondence/receipt.json",
+      "git_blob_sha1": "dd3ed93a3fbfda6da102d315c3d3c96b388fc227"
+    }
+  ],
+  "observed_checks": 19,
+  "independent_review_attached": false,
+  "protected_new_k_authenticated": false,
+  "priority_claim": false,
+  "unrestricted_conjecture_resolution": false
+}

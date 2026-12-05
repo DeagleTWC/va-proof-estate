@@ -330,6 +330,20 @@
       "unrestricted_proof_established": false,
       "protected_new_k_authenticated": false,
       "status": "Exact coupled candidate certificate and direct seven-length reconstruction; preserved conditional parameter-family exclusions and source-bound replay. Unrestricted nonexistence proposed, not established. Complete public-safe frozen research archive mirrored."
+    },
+    {
+      "id": "congruent-number-correspondence-2026-12-05",
+      "catalog_number": "011",
+      "index_kind": "published_mathematical_research",
+      "title": "Congruent Numbers and Euler Bricks — Coupled Face Correspondence",
+      "record": "congruent-number-correspondence.html",
+      "formal_statement": "research/congruent-number-correspondence/PROOF.md",
+      "manifest": "research/congruent-number-correspondence/PUBLIC_RELEASE_MANIFEST.json",
+      "source_module": "research/congruent-number-correspondence/verify.mjs",
+      "receipt": "research/congruent-number-correspondence/receipt.json",
+      "date": "2026-12-05",
+      "observed_checks": 19,
+      "status": "Exact classical correspondence and elementary necessary-and-sufficient ordered area criterion. Three explicit congruent numbers; no unrestricted conjecture resolution, priority claim or protected NEW K authentication."
     }
   ],
   "release_correction": "Prior 28-page draft record superseded before public PDF upload; that draft contained native mathematical sections and was not published on Deagle.",
