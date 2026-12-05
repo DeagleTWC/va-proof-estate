@@ -43,6 +43,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Analytic Contraction and Global Small-Data Continuation](../../analytic-contraction.html), 2026-12-05 | Analytic contraction, entire-time small-data smooth continuation, pointwise ledger and integrated gradient bound. | [Proof](../analytic-contraction/PROOF.md), [manifest](../analytic-contraction/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../analytic-contraction/verify.mjs), [receipt](../analytic-contraction/receipt.json), [source observation](../analytic-contraction/SOURCE_RUNTIME_OBSERVATION.json): 11 checks, 6,336 parameter cases, 4,096 multiplier cases. | Private source retained; no arbitrary-data regularity, physical validation, priority or protected GEN authentication. |
 
+| [Admissible Set Intersection and Idempotence](../../admissible-set-intersection.html), 2026-12-05 | Fixed-mask intersection, idempotence, characterization and changed-condition recovery; mandatory separate capacities. | [Proof](../admissible-set-intersection/PROOF.md), [manifest](../admissible-set-intersection/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../admissible-set-intersection/verify.mjs), [receipt](../admissible-set-intersection/receipt.json), [source observation](../admissible-set-intersection/SOURCE_RUNTIME_OBSERVATION.json): 12 checks, 4,096 fixed and 4,096 changed cases. | Private source retained; no physical dynamics, authenticated GEN, priority or independent referee report. |
+
 
 ## What an examiner can verify
 
