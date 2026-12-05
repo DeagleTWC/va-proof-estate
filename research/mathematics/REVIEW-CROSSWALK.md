@@ -35,6 +35,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Reversible Proof Algebra](../../reversible-proof-algebra.html), 2026-12-05 | Corrected tensor/unit/symmetry fragment, typed occurrence bijections, exact dagger, normalization and structural generation. | [Proof and correction record](../reversible-proof-algebra/PROOF.md), [manifest](../reversible-proof-algebra/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../reversible-proof-algebra/verify.mjs), [receipt](../reversible-proof-algebra/receipt.json): 14 checks, 874 permutations, 618 compositions, 4,283 typed constructions. | Private source retained; Coq/Rocq unavailable; no full right-closed completeness, priority or protected GEN authentication. |
 
+| [Bounded-Awareness Logic](../../bounded-awareness-logic.html), 2026-12-05 | Corrected all-node cap, conditional hierarchy, guarded soundness, cut derivability, arbitrary-guard completeness obstruction. | [Proof and correction record](../bounded-awareness-logic/PROOF.md), [manifest](../bounded-awareness-logic/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../bounded-awareness-logic/verify.mjs), [receipt](../bounded-awareness-logic/receipt.json): 15 checks, 64 models, 156,920 certificate/model checks. | Private source retained; Lean unavailable; no full completeness, fixed-k proof search, geometry or protected GEN authentication. |
+
 
 ## What an examiner can verify
 
