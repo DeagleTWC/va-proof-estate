@@ -1,0 +1,943 @@
+{
+  "schema": "va-moment-cancellation/v1",
+  "checks_passed": 43,
+  "checks": [
+    "parity 0, degree 0: monic orthogonal polynomial",
+    "parity 0, 0 sign changes, first moment 0",
+    "parity 0, degree 1: monic orthogonal polynomial",
+    "parity 0, 1 sign changes, first moment 0",
+    "parity 0, 1 sign changes, first moment 1",
+    "parity 0, degree 2: monic orthogonal polynomial",
+    "parity 0, 2 sign changes, first moment 0",
+    "parity 0, 2 sign changes, first moment 1",
+    "parity 0, 2 sign changes, first moment 2",
+    "parity 0, degree 3: monic orthogonal polynomial",
+    "parity 0, 3 sign changes, first moment 0",
+    "parity 0, 3 sign changes, first moment 1",
+    "parity 0, 3 sign changes, first moment 2",
+    "parity 0, 3 sign changes, first moment 3",
+    "parity 0, degree 4: monic orthogonal polynomial",
+    "parity 0, 4 sign changes, first moment 0",
+    "parity 0, 4 sign changes, first moment 1",
+    "parity 0, 4 sign changes, first moment 2",
+    "parity 0, 4 sign changes, first moment 3",
+    "parity 0, 4 sign changes, first moment 4",
+    "parity 1, degree 0: monic orthogonal polynomial",
+    "parity 1, 0 sign changes, first moment 0",
+    "parity 1, degree 1: monic orthogonal polynomial",
+    "parity 1, 1 sign changes, first moment 0",
+    "parity 1, 1 sign changes, first moment 1",
+    "parity 1, degree 2: monic orthogonal polynomial",
+    "parity 1, 2 sign changes, first moment 0",
+    "parity 1, 2 sign changes, first moment 1",
+    "parity 1, 2 sign changes, first moment 2",
+    "parity 1, degree 3: monic orthogonal polynomial",
+    "parity 1, 3 sign changes, first moment 0",
+    "parity 1, 3 sign changes, first moment 1",
+    "parity 1, 3 sign changes, first moment 2",
+    "parity 1, 3 sign changes, first moment 3",
+    "parity 1, degree 4: monic orthogonal polynomial",
+    "parity 1, 4 sign changes, first moment 0",
+    "parity 1, 4 sign changes, first moment 1",
+    "parity 1, 4 sign changes, first moment 2",
+    "parity 1, 4 sign changes, first moment 3",
+    "parity 1, 4 sign changes, first moment 4",
+    "every permitted order represented",
+    "same sign count can have distinct first moments",
+    "altered moment claim refused"
+  ],
+  "exact_model_cases": 30,
+  "cases": [
+    {
+      "parity": 0,
+      "sign_changes": 0,
+      "first_nonzero_moment": 0,
+      "transform_order": 0,
+      "coefficients_low_to_high": [
+        "1"
+      ],
+      "perturbation": "0",
+      "sign_sample_X": [
+        "1/2048"
+      ],
+      "signs": [
+        1
+      ],
+      "moments": [
+        "2/3"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 1,
+      "first_nonzero_moment": 0,
+      "transform_order": 0,
+      "coefficients_low_to_high": [
+        "-3/40",
+        "1"
+      ],
+      "perturbation": "1/8",
+      "sign_sample_X": [
+        "1/2048",
+        "205/1024"
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "moments": [
+        "1/12",
+        "33/700"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 1,
+      "first_nonzero_moment": 1,
+      "transform_order": 2,
+      "coefficients_low_to_high": [
+        "-1/5",
+        "1"
+      ],
+      "perturbation": "0",
+      "sign_sample_X": [
+        "1/2048",
+        "205/1024"
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "16/525"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 2,
+      "first_nonzero_moment": 0,
+      "transform_order": 0,
+      "coefficients_low_to_high": [
+        "16405/344064",
+        "-2/3",
+        "1"
+      ],
+      "perturbation": "1/16384",
+      "sign_sample_X": [
+        "1/2048",
+        "167/2048",
+        "1199/2048"
+      ],
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "1/24576",
+        "1/122880",
+        "210131/119218176"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 2,
+      "first_nonzero_moment": 1,
+      "transform_order": 2,
+      "coefficients_low_to_high": [
+        "19/840",
+        "-13/24",
+        "1"
+      ],
+      "perturbation": "1/8",
+      "sign_sample_X": [
+        "1/2048",
+        "167/2048",
+        "1199/2048"
+      ],
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "2/525",
+        "1564/363825"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 2,
+      "first_nonzero_moment": 2,
+      "transform_order": 4,
+      "coefficients_low_to_high": [
+        "1/21",
+        "-2/3",
+        "1"
+      ],
+      "perturbation": "0",
+      "sign_sample_X": [
+        "1/2048",
+        "167/2048",
+        "1199/2048"
+      ],
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "0",
+        "128/72765"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 3,
+      "first_nonzero_moment": 0,
+      "transform_order": 0,
+      "coefficients_low_to_high": [
+        "-163411/14057472",
+        "45/143",
+        "-15/13",
+        "1"
+      ],
+      "perturbation": "1/32768",
+      "sign_sample_X": [
+        "1/2048",
+        "45/1024",
+        "359/1024",
+        "1557/2048"
+      ],
+      "signs": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "1/49152",
+        "1/245760",
+        "1/573440",
+        "33861167/316609413120"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 3,
+      "first_nonzero_moment": 1,
+      "transform_order": 2,
+      "coefficients_low_to_high": [
+        "-205229/17571840",
+        "368783/1171456",
+        "-15/13",
+        "1"
+      ],
+      "perturbation": "1/8192",
+      "sign_sample_X": [
+        "1/2048",
+        "45/1024",
+        "359/1024",
+        "1557/2048"
+      ],
+      "signs": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "1/268800",
+        "1/403200",
+        "1065307/9894044160"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 3,
+      "first_nonzero_moment": 2,
+      "transform_order": 4,
+      "coefficients_low_to_high": [
+        "-137/24024",
+        "397/1716",
+        "-107/104",
+        "1"
+      ],
+      "perturbation": "1/8",
+      "sign_sample_X": [
+        "1/2048",
+        "45/1024",
+        "359/1024",
+        "1557/2048"
+      ],
+      "signs": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "0",
+        "16/72765",
+        "48656/135270135"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 3,
+      "first_nonzero_moment": 3,
+      "transform_order": 6,
+      "coefficients_low_to_high": [
+        "-5/429",
+        "45/143",
+        "-15/13",
+        "1"
+      ],
+      "perturbation": "0",
+      "sign_sample_X": [
+        "1/2048",
+        "45/1024",
+        "359/1024",
+        "1557/2048"
+      ],
+      "signs": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "0",
+        "0",
+        "2048/19324305"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 4,
+      "first_nonzero_moment": 0,
+      "transform_order": 0,
+      "coefficients_low_to_high": [
+        "3672447/1274544128",
+        "-28/221",
+        "14/17",
+        "-28/17",
+        "1"
+      ],
+      "perturbation": "1/524288",
+      "sign_sample_X": [
+        "1/2048",
+        "7/256",
+        "117/512",
+        "559/1024",
+        "433/512"
+      ],
+      "signs": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "1/786432",
+        "1/3932160",
+        "1/9175040",
+        "1/16515072",
+        "2880324479/441524390461440"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 4,
+      "first_nonzero_moment": 1,
+      "transform_order": 2,
+      "coefficients_low_to_high": [
+        "2291329/796590080",
+        "-1834787/14483456",
+        "14/17",
+        "-28/17",
+        "1"
+      ],
+      "perturbation": "1/65536",
+      "sign_sample_X": [
+        "1/2048",
+        "7/256",
+        "117/512",
+        "559/1024",
+        "433/512"
+      ],
+      "signs": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "1/2150400",
+        "1/3225600",
+        "1/4730880",
+        "6867929/1034822790144"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 4,
+      "first_nonzero_moment": 2,
+      "transform_order": 4,
+      "coefficients_low_to_high": [
+        "2410879/836419584",
+        "-688349/5431296",
+        "229393/278528",
+        "-28/17",
+        "1"
+      ],
+      "perturbation": "1/16384",
+      "sign_sample_X": [
+        "1/2048",
+        "7/256",
+        "117/512",
+        "559/1024",
+        "433/512"
+      ],
+      "signs": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "0",
+        "1/9313920",
+        "1/8072064",
+        "8965081/1358204912064"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 4,
+      "first_nonzero_moment": 3,
+      "transform_order": 6,
+      "coefficients_low_to_high": [
+        "83/58344",
+        "-1699/19448",
+        "1201/1768",
+        "-207/136",
+        "1"
+      ],
+      "perturbation": "1/8",
+      "sign_sample_X": [
+        "1/2048",
+        "7/256",
+        "117/512",
+        "559/1024",
+        "433/512"
+      ],
+      "signs": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "0",
+        "0",
+        "256/19324305",
+        "429056/15158536965"
+      ]
+    },
+    {
+      "parity": 0,
+      "sign_changes": 4,
+      "first_nonzero_moment": 4,
+      "transform_order": 8,
+      "coefficients_low_to_high": [
+        "7/2431",
+        "-28/221",
+        "14/17",
+        "-28/17",
+        "1"
+      ],
+      "perturbation": "0",
+      "sign_sample_X": [
+        "1/2048",
+        "7/256",
+        "117/512",
+        "559/1024",
+        "433/512"
+      ],
+      "signs": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "32768/5052845655"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 0,
+      "first_nonzero_moment": 0,
+      "transform_order": 1,
+      "coefficients_low_to_high": [
+        "1"
+      ],
+      "perturbation": "0",
+      "sign_sample_X": [
+        "1/2048"
+      ],
+      "signs": [
+        1
+      ],
+      "moments": [
+        "1/4"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 1,
+      "first_nonzero_moment": 0,
+      "transform_order": 1,
+      "coefficients_low_to_high": [
+        "-1/12",
+        "1"
+      ],
+      "perturbation": "1/4",
+      "sign_sample_X": [
+        "1/2048",
+        "683/2048"
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "moments": [
+        "1/16",
+        "5/144"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 1,
+      "first_nonzero_moment": 1,
+      "transform_order": 3,
+      "coefficients_low_to_high": [
+        "-1/3",
+        "1"
+      ],
+      "perturbation": "0",
+      "sign_sample_X": [
+        "1/2048",
+        "683/2048"
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "1/72"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 2,
+      "first_nonzero_moment": 0,
+      "transform_order": 1,
+      "coefficients_low_to_high": [
+        "8197/81920",
+        "-4/5",
+        "1"
+      ],
+      "perturbation": "1/16384",
+      "sign_sample_X": [
+        "1/2048",
+        "159/1024",
+        "1321/2048"
+      ],
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "1/65536",
+        "1/196608",
+        "2739/3276800"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 2,
+      "first_nonzero_moment": 1,
+      "transform_order": 3,
+      "coefficients_low_to_high": [
+        "1/60",
+        "-11/20",
+        "1"
+      ],
+      "perturbation": "1/4",
+      "sign_sample_X": [
+        "1/2048",
+        "159/1024",
+        "1321/2048"
+      ],
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "1/288",
+        "13/3600"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 2,
+      "first_nonzero_moment": 2,
+      "transform_order": 5,
+      "coefficients_low_to_high": [
+        "1/10",
+        "-4/5",
+        "1"
+      ],
+      "perturbation": "0",
+      "sign_sample_X": [
+        "1/2048",
+        "159/1024",
+        "1321/2048"
+      ],
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "0",
+        "1/1200"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 3,
+      "first_nonzero_moment": 0,
+      "transform_order": 1,
+      "coefficients_low_to_high": [
+        "-65501/2293760",
+        "3/7",
+        "-9/7",
+        "1"
+      ],
+      "perturbation": "1/65536",
+      "sign_sample_X": [
+        "1/2048",
+        "91/1024",
+        "839/2048",
+        "807/1024"
+      ],
+      "signs": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "1/262144",
+        "1/786432",
+        "1/1572864",
+        "33013/642252800"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 3,
+      "first_nonzero_moment": 1,
+      "transform_order": 3,
+      "coefficients_low_to_high": [
+        "-12323/430080",
+        "12295/28672",
+        "-9/7",
+        "1"
+      ],
+      "perturbation": "1/4096",
+      "sign_sample_X": [
+        "1/2048",
+        "91/1024",
+        "839/2048",
+        "807/1024"
+      ],
+      "signs": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "1/294912",
+        "1/368640",
+        "6389/120422400"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 3,
+      "first_nonzero_moment": 2,
+      "transform_order": 5,
+      "coefficients_low_to_high": [
+        "-1/280",
+        "8/35",
+        "-29/28",
+        "1"
+      ],
+      "perturbation": "1/4",
+      "sign_sample_X": [
+        "1/2048",
+        "91/1024",
+        "839/2048",
+        "807/1024"
+      ],
+      "signs": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "0",
+        "1/4800",
+        "1/3136"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 3,
+      "first_nonzero_moment": 3,
+      "transform_order": 7,
+      "coefficients_low_to_high": [
+        "-1/35",
+        "3/7",
+        "-9/7",
+        "1"
+      ],
+      "perturbation": "0",
+      "sign_sample_X": [
+        "1/2048",
+        "91/1024",
+        "839/2048",
+        "807/1024"
+      ],
+      "signs": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "0",
+        "0",
+        "1/19600"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 4,
+      "first_nonzero_moment": 0,
+      "transform_order": 1,
+      "coefficients_low_to_high": [
+        "262207/33030144",
+        "-4/21",
+        "1",
+        "-16/9",
+        "1"
+      ],
+      "perturbation": "1/524288",
+      "sign_sample_X": [
+        "1/2048",
+        "117/2048",
+        "567/2048",
+        "299/512",
+        "881/1024"
+      ],
+      "signs": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "1/2097152",
+        "1/6291456",
+        "1/12582912",
+        "1/20971520",
+        "26479/8323596288"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 4,
+      "first_nonzero_moment": 1,
+      "transform_order": 3,
+      "coefficients_low_to_high": [
+        "65515/8257536",
+        "-524267/2752512",
+        "1",
+        "-16/9",
+        "1"
+      ],
+      "perturbation": "1/131072",
+      "sign_sample_X": [
+        "1/2048",
+        "117/2048",
+        "567/2048",
+        "299/512",
+        "881/1024"
+      ],
+      "signs": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "1/9437184",
+        "1/11796480",
+        "1/15728640",
+        "4159/1300561920"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 4,
+      "first_nonzero_moment": 2,
+      "transform_order": 5,
+      "coefficients_low_to_high": [
+        "655423/82575360",
+        "-655381/3440640",
+        "131073/131072",
+        "-16/9",
+        "1"
+      ],
+      "perturbation": "1/131072",
+      "sign_sample_X": [
+        "1/2048",
+        "117/2048",
+        "567/2048",
+        "299/512",
+        "881/1024"
+      ],
+      "signs": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "0",
+        "1/157286400",
+        "3/367001600",
+        "657061/208089907200"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 4,
+      "first_nonzero_moment": 3,
+      "transform_order": 7,
+      "coefficients_low_to_high": [
+        "1/1260",
+        "-1/12",
+        "19/28",
+        "-55/36",
+        "1"
+      ],
+      "perturbation": "1/4",
+      "sign_sample_X": [
+        "1/2048",
+        "117/2048",
+        "567/2048",
+        "299/512",
+        "881/1024"
+      ],
+      "signs": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "0",
+        "0",
+        "1/78400",
+        "41/1587600"
+      ]
+    },
+    {
+      "parity": 1,
+      "sign_changes": 4,
+      "first_nonzero_moment": 4,
+      "transform_order": 9,
+      "coefficients_low_to_high": [
+        "1/126",
+        "-4/21",
+        "1",
+        "-16/9",
+        "1"
+      ],
+      "perturbation": "0",
+      "sign_sample_X": [
+        "1/2048",
+        "117/2048",
+        "567/2048",
+        "299/512",
+        "881/1024"
+      ],
+      "signs": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "moments": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/317520"
+      ]
+    }
+  ],
+  "scope": "Exact rational polynomial model witnesses, not elliptic newforms. General theorem and sharpness proof in PROOF.md."
+}

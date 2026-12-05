@@ -26,6 +26,8 @@ This file tracks **what has been indexed for public reading in this repository**
 
 | Egyptian Fraction Propagation (Record 013) | [Research page](../../egyptian-fraction-propagation.html) | [Proof](../egyptian-fraction-propagation/PROOF.md), [verifier](../egyptian-fraction-propagation/verify.mjs), [receipt](../egyptian-fraction-propagation/receipt.json), [manifest](../egyptian-fraction-propagation/PUBLIC_RELEASE_MANIFEST.json) | Six additional infinite classes relative to Record 006; divisor inheritance; 9 exact checks; unrestricted conjecture open. |
 
+| Moment Cancellation & Multiplicity of Zeros (Record 014) | [Research page](../../moment-cancellation.html) | [Proof](../moment-cancellation/PROOF.md), [verifier](../moment-cancellation/verify.mjs), [receipt](../moment-cancellation/receipt.json), [manifest](../moment-cancellation/PUBLIC_RELEASE_MANIFEST.json) | General analytic bound and sharpness in abstract models; 43 exact checks; unrestricted BSD not resolved. |
+
 ## Additional research lines: published examination status or pending original carriers
 
 These names identify research **publication/indexing tracks**, not claims of unrestricted theorem resolution. Private archives, connected accounts, completed historical cycles, and preserved source custody are **not** invalidated or downgraded by absence from this public repository. An authorized public-safe *status record* may be available even where an original nested mathematical archive remains private.
