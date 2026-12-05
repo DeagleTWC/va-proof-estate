@@ -1,0 +1,51 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "013",
+  "edition": "1.0",
+  "date": "2026-12-05",
+  "title": "Egyptian Fraction Propagation — Divisor Inheritance and Seventh Direct Formula",
+  "source_records": [
+    "math/egyptian-child/PROOF.md"
+  ],
+  "files": [
+    {
+      "path": "research/egyptian-fraction-propagation/PROOF.md",
+      "git_blob_sha1": "5a386c4417224d22cc4129788fec42a7c2854384"
+    },
+    {
+      "path": "research/egyptian-fraction-propagation/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "d43c801dbf14c656bf6cda36494909d181b356c4"
+    },
+    {
+      "path": "research/egyptian-fraction-propagation/verify.mjs",
+      "git_blob_sha1": "6a6e0286dc73a435eeda2e4d72db1c5487d535ac"
+    },
+    {
+      "path": "research/egyptian-fraction-propagation/receipt.json",
+      "git_blob_sha1": "75e68db63de5e0186946efdf1b9d38758e61456f"
+    }
+  ],
+  "observed_checks": 9,
+  "residue_modulus": 1320,
+  "direct_residues_covered": 1293,
+  "new_residues": [
+    121,
+    481,
+    649,
+    913,
+    1009,
+    1273
+  ],
+  "replay": {
+    "from": 2,
+    "to": 10000,
+    "original_direct": 9750,
+    "new_direct": 45,
+    "divisor_propagation": 107,
+    "unresolved": 97
+  },
+  "priority_claim": false,
+  "protected_new_k_authenticated": false,
+  "unrestricted_conjecture_resolution": false,
+  "independent_review_attached": false
+}
