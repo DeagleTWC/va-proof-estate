@@ -1,0 +1,21 @@
+{
+  "schema": "va-source-observation/v1",
+  "tool": "VERITA NEW K Tool v2.1 corrected reference adapter",
+  "tests_passed": 44,
+  "source_snapshot": "synthetic software-in-the-loop example",
+  "baseline_disposition": "ADMIT",
+  "changed_disposition": "ESCALATE",
+  "synthetic_residuals": [
+    9,
+    -1,
+    9,
+    9,
+    9
+  ],
+  "aggregate": 35,
+  "failed_domain": "thermal",
+  "distinct_evidence": true,
+  "physical_output": false,
+  "replay_is_authority": false,
+  "scope": "Observed source replay; not physical evidence, nor an implementation of the general set operator."
+}

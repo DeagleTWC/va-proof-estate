@@ -1,0 +1,3 @@
+# Public summary — Record 023
+
+The November 4 source §7 defines a fixed-snapshot KCD–URK admissibility filter by intersection. It is idempotent, monotone and contractive and returns the greatest allowed subset. Additional theorems characterize fixed-mask filters and identify exactly when filtering old survivors misses newly admissible candidates. Mandatory capacity tests remain separate. 12 checks; 4,096 fixed and 4,096 changed snapshot cases, 256 set maps, 125 capacity vectors. Separate actual reference replay confirms ADMIT to ESCALATE on a synthetic failed domain despite a positive total. No physical or protected-generator claim.

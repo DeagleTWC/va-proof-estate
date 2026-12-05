@@ -1,0 +1,28 @@
+{
+  "schema": "va-admissible-set-intersection/v1",
+  "checks_passed": 12,
+  "checks": [
+    "all fixed masks: contraction, idempotence, commutation",
+    "monotonicity and union/intersection distribution",
+    "greatest admissible subset",
+    "all changed-mask cases and exact loss/recovery identities",
+    "retained-only equality criterion and tightening implication",
+    "recovery and revocation both possible",
+    "fixed-mask characterization across all two-element set maps",
+    "idempotence alone does not characterize intersection",
+    "nonnegative separate residuals imply nonnegative sum",
+    "aggregate false passes exist",
+    "source counterexample 9 and -1",
+    "changed mask counterexample"
+  ],
+  "fixed_snapshot_cases": 4096,
+  "changed_snapshot_cases": 4096,
+  "changed_cases_with_recovery": 1695,
+  "changed_cases_with_revocation": 1695,
+  "two_element_set_maps": 256,
+  "intersection_maps": 4,
+  "capacity_vector_cases": 125,
+  "componentwise_passes": 27,
+  "aggregate_false_passes": 45,
+  "scope": "Exact finite set and integer residual witnesses; not a physical evolution or protected generator."
+}

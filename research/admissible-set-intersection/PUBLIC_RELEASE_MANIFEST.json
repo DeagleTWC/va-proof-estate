@@ -1,0 +1,42 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "023",
+  "edition": "1.0",
+  "date": "2026-12-05",
+  "title": "Admissible Set Intersection and Idempotence",
+  "source": "4 November 2026 Consolidated Three-Dimensional Harmonic–Heat Formalization, §7 equation (15), pp. 5–6",
+  "private_source_sha256": "8423a98d2ec32dc250d5fa3672423dc085d3832c57df73742cd670962c350df0",
+  "files": [
+    {
+      "path": "research/admissible-set-intersection/PROOF.md",
+      "git_blob_sha1": "0fdc07580dfba0c82506efda043f3d4c9f301615"
+    },
+    {
+      "path": "research/admissible-set-intersection/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "c3b28971425f116ffdfe8b3c162a79e8e2f5bd7a"
+    },
+    {
+      "path": "research/admissible-set-intersection/verify.mjs",
+      "git_blob_sha1": "228e1b719b0084867a72310879831b46b3d0eb0b"
+    },
+    {
+      "path": "research/admissible-set-intersection/receipt.json",
+      "git_blob_sha1": "1d415f20aeef8f5bbb9749d539011c2a7d6026c0"
+    },
+    {
+      "path": "research/admissible-set-intersection/SOURCE_RUNTIME_OBSERVATION.json",
+      "git_blob_sha1": "2861560b187f2d54c93c5a9c202519c0f0fdede1"
+    }
+  ],
+  "observed_checks": 12,
+  "fixed_snapshot_cases": 4096,
+  "changed_snapshot_cases": 4096,
+  "set_maps": 256,
+  "capacity_vectors": 125,
+  "private_tool_tests": 44,
+  "private_tool_mirrored": false,
+  "protected_gen_authenticated": false,
+  "physical_validation": false,
+  "priority_claim": false,
+  "independent_review_attached": false
+}
