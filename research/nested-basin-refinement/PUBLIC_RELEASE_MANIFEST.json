@@ -1,0 +1,37 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "017",
+  "edition": "1.0",
+  "date": "2026-12-05",
+  "title": "Nested Basin Refinement and Gradient Recovery",
+  "source": "4 November 2026 Consolidated Three-Dimensional Harmonic–Heat Formalization, §4, Prop. 4.1",
+  "private_source_sha256": "8423a98d2ec32dc250d5fa3672423dc085d3832c57df73742cd670962c350df0",
+  "files": [
+    {
+      "path": "research/nested-basin-refinement/PROOF.md",
+      "git_blob_sha1": "6662fc9677cf49b70f669c5ecc1f791a0e4fb804"
+    },
+    {
+      "path": "research/nested-basin-refinement/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "58a53bcde13139a01ba6d1a3a1cc06abe7c80514"
+    },
+    {
+      "path": "research/nested-basin-refinement/verify.mjs",
+      "git_blob_sha1": "eef8c6b4f2a121fcfcf76c2d94ccc5bf3dae39ce"
+    },
+    {
+      "path": "research/nested-basin-refinement/receipt.json",
+      "git_blob_sha1": "5bac0ef29f7f7f55263b9d6837ed99e793bf7c3c"
+    }
+  ],
+  "observed_checks": 8,
+  "cells_examined": 4681,
+  "parent_checks": 585,
+  "private_tool_adapter_tests": 44,
+  "claim_scope": "Local flux identity, nested partition monotonicity, gradient recovery and time-integrated surcharge identity, conditional on stated regularity",
+  "priority_claim": false,
+  "protected_new_k_authenticated": false,
+  "private_tool_mirrored": false,
+  "unrestricted_regularity": false,
+  "independent_review_attached": false
+}
