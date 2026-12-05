@@ -1,0 +1,3 @@
+# Public summary — Record 024
+
+The source Theorem 6.1 bounds entire-future weighted Fourier phase action independently of cutoff for p>3. Theorem 6.2 obtains a strongly convergent L² space–time Galerkin subsequence and a global finite-energy weak solution with the same initial data. Low-mode compactness combines with the dissipation-controlled spectral tail. The source shear example shows that strong velocity convergence and weak weighted action alone cannot identify the heat limit when data vary. 9 exact checks, 68920 lattice points, 768 mode inequalities, 256 tail tests, 512 shear cases. Actual reference tool 44/44 tests separately. No smoothness or uniqueness claim for arbitrary data; private implementation retained.

@@ -1,0 +1,18 @@
+{
+  "schema": "va-source-observation/v1",
+  "tool": "VERITA NEW K Tool v2.1 corrected reference adapter",
+  "tests_passed": 44,
+  "nonfatal_warning": "unclosed SQLite connection ResourceWarning",
+  "retained_modes": 8,
+  "iterations": 2,
+  "converged": true,
+  "dt": 0.05,
+  "viscosity": 1,
+  "equation_residual": 2.6305190512133534e-17,
+  "closure_residual": -4.235164736271502e-22,
+  "energy_before": 0.000003,
+  "energy_after": 0.000002714455681144683,
+  "heat_increment": 2.8554431885531745e-7,
+  "physical_output": false,
+  "scope": "Finite reference step only; not a continuum computation."
+}

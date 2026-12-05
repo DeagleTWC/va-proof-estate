@@ -46,6 +46,8 @@ This file tracks **what has been indexed for public reading in this repository**
 
 | Admissible Set Intersection (Record 023) | [Research page](../../admissible-set-intersection.html) | [Proof](../admissible-set-intersection/PROOF.md), [verifier](../admissible-set-intersection/verify.mjs), [receipt](../admissible-set-intersection/receipt.json), [manifest](../admissible-set-intersection/PUBLIC_RELEASE_MANIFEST.json) | Fixed-snapshot idempotence and changed-mask theorem; 12 exact checks; no physical dynamics claim. |
 
+| Fourier Phase Action (Record 024) | [Research page](../../fourier-phase-action.html) | [Proof](../fourier-phase-action/PROOF.md), [verifier](../fourier-phase-action/verify.mjs), [receipt](../fourier-phase-action/receipt.json), [manifest](../fourier-phase-action/PUBLIC_RELEASE_MANIFEST.json) | Uniform action and strong subsequence convergence; global weak solution; 9 exact checks; no unrestricted regularity. |
+
 ## Additional research lines: published examination status or pending original carriers
 
 These names identify research **publication/indexing tracks**, not claims of unrestricted theorem resolution. Private archives, connected accounts, completed historical cycles, and preserved source custody are **not** invalidated or downgraded by absence from this public repository. An authorized public-safe *status record* may be available even where an original nested mathematical archive remains private.
