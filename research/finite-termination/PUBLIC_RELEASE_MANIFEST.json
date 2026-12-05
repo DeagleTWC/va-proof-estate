@@ -1,0 +1,43 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "015",
+  "edition": "1.0",
+  "date": "2026-12-05",
+  "title": "Finite Termination of Constrained Mathematical Systems",
+  "source_records": [
+    "consequence-signature-calculus.html",
+    "research/perfect-cuboid/PROOF.md"
+  ],
+  "files": [
+    {
+      "path": "research/finite-termination/PROOF.md",
+      "git_blob_sha1": "723bc8edabe780b676b69d39f2eef4585a4b9001"
+    },
+    {
+      "path": "research/finite-termination/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "b3cc8f464e3e701588d2cea76aeb3d9952264095"
+    },
+    {
+      "path": "research/finite-termination/verify.mjs",
+      "git_blob_sha1": "647733225d935d0c8ec25f9b8cdbf88545d819ea"
+    },
+    {
+      "path": "research/finite-termination/receipt.json",
+      "git_blob_sha1": "28d06a208789666182d279bea6d791117b6b0dc8"
+    }
+  ],
+  "observed_checks": 10,
+  "regression": {
+    "vertices": 3,
+    "graphs": 512,
+    "dags": 25,
+    "cyclic": 487,
+    "terminal_label_assignments": 4096,
+    "accepted": 79
+  },
+  "claim_scope": "Conditional natural-number descent; finite DAG iff rank; least rank; accepted-sink resolution criterion",
+  "priority_claim": false,
+  "protected_new_k_authenticated": false,
+  "unrestricted_conjecture_resolution": false,
+  "independent_review_attached": false
+}

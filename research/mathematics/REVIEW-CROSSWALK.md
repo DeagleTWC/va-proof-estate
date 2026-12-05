@@ -27,6 +27,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Moment Cancellation & Multiplicity of Zeros](../../moment-cancellation.html), 2026-12-05 | General sign-change moment theorem, analytic parity-order bound and sharpness in continuous polynomial models. | [Proof](../moment-cancellation/PROOF.md), [manifest](../moment-cancellation/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../moment-cancellation/verify.mjs), [receipt](../moment-cancellation/receipt.json): 30 exact model cases, 43 named checks. | No independent referee report, priority claim, unrestricted BSD result or protected NEW K authentication. |
 
+| [Finite Termination of Constrained Systems](../../finite-termination.html), 2026-12-05 | Conditional descent, finite graph rank equivalence, least-rank and accepted terminal criterion. | [Proof](../finite-termination/PROOF.md), [manifest](../finite-termination/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../finite-termination/verify.mjs), [receipt](../finite-termination/receipt.json): 10 checks, 512 graphs, 4,096 label assignments. | No independent referee report, priority claim, general halting result or protected NEW K authentication. |
+
 
 ## What an examiner can verify
 
