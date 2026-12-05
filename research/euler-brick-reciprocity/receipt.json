@@ -1,0 +1,71 @@
+{
+  "schema": "va-euler-brick-reciprocity/v1",
+  "checks_passed": 23,
+  "checks": [
+    "original primitive",
+    "original three face squares",
+    "product transform",
+    "normalization divisor",
+    "pairwise gcd identity",
+    "derived primitive edges",
+    "derived three face squares",
+    "raw double transform",
+    "primitive double transform",
+    "original space square bracket",
+    "derived space square bracket",
+    "derived body criterion",
+    "altered diagonal rejected",
+    "scale invariance 2",
+    "scale invariance 7",
+    "scale invariance 31",
+    "permutation 012",
+    "permutation 021",
+    "permutation 102",
+    "permutation 120",
+    "permutation 201",
+    "permutation 210",
+    "all primitive triples in [1,20]^3: gcd and involution"
+  ],
+  "primitive_triples_regression": 6745,
+  "original": {
+    "edges": [
+      "44",
+      "117",
+      "240"
+    ],
+    "face_diagonals": [
+      "125",
+      "244",
+      "267"
+    ],
+    "space_square": "73225",
+    "space_square_bracket": [
+      "270",
+      "271"
+    ]
+  },
+  "derived": {
+    "raw_edges": [
+      "28080",
+      "10560",
+      "5148"
+    ],
+    "normalization_divisor": "12",
+    "edges": [
+      "2340",
+      "880",
+      "429"
+    ],
+    "face_diagonals": [
+      "2500",
+      "2379",
+      "979"
+    ],
+    "space_square": "6434041",
+    "space_square_bracket": [
+      "2536",
+      "2537"
+    ]
+  },
+  "scope": "Exact example and bounded regression; the general theorems follow from PROOF.md."
+}
