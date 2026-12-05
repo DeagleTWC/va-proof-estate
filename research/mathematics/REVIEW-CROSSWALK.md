@@ -33,6 +33,8 @@ A mathematical theorem, source SHA-256, locally reproducible computation, an ind
 
 | [Nested Basin Refinement & Gradient Recovery](../../nested-basin-refinement.html), 2026-12-05 | Exact local geometry correction, monotone nested refinement, gradient recovery and integrated surcharge identity. | [Proof](../nested-basin-refinement/PROOF.md), [manifest](../nested-basin-refinement/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../nested-basin-refinement/verify.mjs), [receipt](../nested-basin-refinement/receipt.json): 8 named checks, 4,681 cells, 585 parent identities. | Private source retained; no unrestricted regularity, priority, physical validation or protected GEN authentication. |
 
+| [Reversible Proof Algebra](../../reversible-proof-algebra.html), 2026-12-05 | Corrected tensor/unit/symmetry fragment, typed occurrence bijections, exact dagger, normalization and structural generation. | [Proof and correction record](../reversible-proof-algebra/PROOF.md), [manifest](../reversible-proof-algebra/PUBLIC_RELEASE_MANIFEST.json) | [Verifier](../reversible-proof-algebra/verify.mjs), [receipt](../reversible-proof-algebra/receipt.json): 14 checks, 874 permutations, 618 compositions, 4,283 typed constructions. | Private source retained; Coq/Rocq unavailable; no full right-closed completeness, priority or protected GEN authentication. |
+
 
 ## What an examiner can verify
 

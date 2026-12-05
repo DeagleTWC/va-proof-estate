@@ -1,0 +1,40 @@
+{
+  "schema": "va-rpa-tensor-fragment/v1",
+  "checks_passed": 14,
+  "checks": [
+    "context flatten preserves repeated occurrences and removes unit",
+    "canonicalization is reversible",
+    "same-type swap is not identity",
+    "swap is its own inverse on equal atoms",
+    "associator round trip",
+    "left and right unit maps invert",
+    "tensor dagger compatibility",
+    "all permutations through six occurrences satisfy dagger and normalization",
+    "all ordered composition pairs through four occurrences",
+    "constructive generation by adjacent swaps for binary labels",
+    "duplicate occurrence rejected",
+    "label-changing occurrence map rejected",
+    "incompatible intermediate type rejected",
+    "resource deletion refused"
+  ],
+  "permutation_cases": 874,
+  "composition_cases": 618,
+  "typed_generation_cases": 4283,
+  "negative_controls": 4,
+  "example": {
+    "source": "A tensor A",
+    "identity": [
+      0,
+      1
+    ],
+    "swap": [
+      1,
+      0
+    ],
+    "swap_squared": [
+      0,
+      1
+    ]
+  },
+  "scope": "Occurrence-permutation semantics of the tensor/unit/symmetry fragment. Not a Coq compilation or full right-closed RPA completeness proof."
+}

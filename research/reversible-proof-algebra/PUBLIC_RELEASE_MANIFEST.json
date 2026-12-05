@@ -1,0 +1,47 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "018",
+  "edition": "restricted-corrected-1.0",
+  "date": "2026-12-05",
+  "title": "Reversible Proof Algebra — Resource-Exact Tensor Fragment",
+  "source": "RPA paper dated 2025-12-30 and URK validation campaign drafts, private custody",
+  "private_source_sha256": {
+    "RPA_outline.md": "3d5ccd74b06516cc1be101681fe6926e48d2abc21eafe88b055b2b5ea91bcdaa",
+    "papers/rpa_paper.tex": "96f7d3bec36a9f025d2b92eb6c8602b802659b8a2645ab93338138179861c056",
+    "rpa_core.v": "f99439698073bf3b895d1fd9189390c41580ae98f81b8c115802d7ab826b78e1",
+    "rpa_normalization.v": "016b08f9c346fab5a8b9bd361dd471779f94a8bc4d68bf8dc3dee077175637b9",
+    "rpa_distributivity.v": "aaa8c73ce75ae2efa6ad757702575999d83ed7606eba064a6a93aecbdbe32b34",
+    "rpa_completeness.v": "b635baefb99539f61bea43c121e154ba3fb7661139b36f80815aa8bf8d8ef6ac",
+    "geometry_g3_planar/rpa_coherence_planar.v": "6c2052d7f3ed300255d4f50f253d84d8619f7cb28749f9e662dd51c0e3e4ef59",
+    "geometry_g4_initiality/rpa_initiality_geom.v": "685c6c9cfab61e96f85e154251d0fc810bde7e538a089b3a797515784d040e80"
+  },
+  "files": [
+    {
+      "path": "research/reversible-proof-algebra/PROOF.md",
+      "git_blob_sha1": "ebf7456730ff02d3da54a651d5174ff181024158"
+    },
+    {
+      "path": "research/reversible-proof-algebra/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "cc171482f06684638f6b70a62381a68c9ba7871d"
+    },
+    {
+      "path": "research/reversible-proof-algebra/verify.mjs",
+      "git_blob_sha1": "37aa1e40da2c21b8061e69fbb4659bb6acd2f25e"
+    },
+    {
+      "path": "research/reversible-proof-algebra/receipt.json",
+      "git_blob_sha1": "d990a96427412ee8615491045f79f6b592e6b0f5"
+    }
+  ],
+  "observed_checks": 14,
+  "permutation_cases": 874,
+  "composition_cases": 618,
+  "typed_generation_cases": 4283,
+  "private_tool_adapter_tests": 44,
+  "private_tool_mirrored": false,
+  "coq_compiled": false,
+  "full_right_closed_completeness": false,
+  "priority_claim": false,
+  "protected_new_k_authenticated": false,
+  "independent_review_attached": false
+}

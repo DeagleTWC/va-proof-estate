@@ -1,0 +1,3 @@
+# Public summary — Record 018
+
+The corrected RPA tensor/unit/symmetry fragment represents every proof arrow as a typed permutation of individual resource occurrences. Reversal is the exact inverse, canonicalization is idempotent and reconstructs the original arrow, and every permitted arrow is constructible by adjacent swaps and structural isomorphisms. Equal labels do not erase occurrence identity. The source's larger currying, normalization and initiality drafts require further correction; they are not claimed mechanized. 14 named checks, 874 permutations, 618 composition pairs and 4283 typed constructions. Private source preserved.

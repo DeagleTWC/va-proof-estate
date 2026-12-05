@@ -443,6 +443,23 @@
       "cells_examined": 4681,
       "parent_checks": 585,
       "status": "Source Proposition 4.1 from November 4 harmonic–heat formalization; exact local geometry flux, monotone refinement, gradient recovery and time-integrated surcharge identity. No unrestricted fluid regularity, priority or protected GEN authentication."
+    },
+    {
+      "id": "reversible-proof-algebra-2026-12-05",
+      "catalog_number": "018",
+      "index_kind": "published_mathematical_research",
+      "title": "Reversible Proof Algebra — Resource-Exact Tensor Fragment",
+      "record": "reversible-proof-algebra.html",
+      "formal_statement": "research/reversible-proof-algebra/PROOF.md",
+      "manifest": "research/reversible-proof-algebra/PUBLIC_RELEASE_MANIFEST.json",
+      "source_module": "research/reversible-proof-algebra/verify.mjs",
+      "receipt": "research/reversible-proof-algebra/receipt.json",
+      "date": "2026-12-05",
+      "observed_checks": 14,
+      "permutation_cases": 874,
+      "composition_cases": 618,
+      "typed_generation_cases": 4283,
+      "status": "Corrected restricted tensor/unit/symmetry realization of RPA; typed bijections, exact inverse dagger, normal form and structural generation. Original Coq and right-closed completeness drafts unverified. No priority or protected GEN authentication."
     }
   ],
   "release_correction": "Prior 28-page draft record superseded before public PDF upload; that draft contained native mathematical sections and was not published on Deagle.",
