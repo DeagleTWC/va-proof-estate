@@ -38,6 +38,8 @@ This file tracks **what has been indexed for public reading in this repository**
 
 | Bounded-Awareness Logic (Record 019) | [Research page](../../bounded-awareness-logic.html) | [Proof](../bounded-awareness-logic/PROOF.md), [verifier](../bounded-awareness-logic/verify.mjs), [receipt](../bounded-awareness-logic/receipt.json), [manifest](../bounded-awareness-logic/PUBLIC_RELEASE_MANIFEST.json) | Corrected core: cap, guarded soundness, cut derivability and completeness obstruction; 15 checks; Lean unavailable. |
 
+| Harmonic Energy-to-Heat Conservation (Record 020) | [Research page](../../harmonic-heat-conservation.html) | [Proof](../harmonic-heat-conservation/PROOF.md), [verifier](../harmonic-heat-conservation/verify.mjs), [receipt](../harmonic-heat-conservation/receipt.json), [manifest](../harmonic-heat-conservation/PUBLIC_RELEASE_MANIFEST.json) | Finite continuation and exact midpoint identity; residual custody; 384 midpoint witnesses and 200 shear identities; no physical validation. |
+
 ## Additional research lines: published examination status or pending original carriers
 
 These names identify research **publication/indexing tracks**, not claims of unrestricted theorem resolution. Private archives, connected accounts, completed historical cycles, and preserved source custody are **not** invalidated or downgraded by absence from this public repository. An authorized public-safe *status record* may be available even where an original nested mathematical archive remains private.

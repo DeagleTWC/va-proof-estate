@@ -1,0 +1,3 @@
+# Public summary — Record 020
+
+Finite symmetric incompressible Fourier systems conserve kinetic energy plus accumulated viscous dissipation. Their exact implicit-midpoint steps obey the same no-loss accounting, with nonnegative heat increments. An additional exact residual-pairing identity quantifies closure defects in approximate steps. Continuous finite-mode decay returns the entire initial kinetic account to the ledger asymptotically. 384 rational nonlinear midpoint witnesses, 32 carriers with nonzero per-mode transfers and exact summed cancellation, 200 shear identities, 10 named checks. The private reference solver independently reproduced a floating closure residual of −4.235164736271502e−22. No physical heat measurement or unrestricted continuum theorem claimed.

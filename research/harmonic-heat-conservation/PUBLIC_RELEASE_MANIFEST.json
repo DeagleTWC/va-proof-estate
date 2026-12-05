@@ -1,0 +1,47 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "020",
+  "edition": "1.0",
+  "date": "2026-12-05",
+  "title": "Harmonic Energy-to-Heat Conservation",
+  "source": "4 November 2026 Consolidated Three-Dimensional Harmonic–Heat Formalization, §2, §5, Theorems 5.1–5.2",
+  "private_source_sha256": "8423a98d2ec32dc250d5fa3672423dc085d3832c57df73742cd670962c350df0",
+  "private_harmonic_module_sha256": "3b20556bfc5f71821fbd779714356b1d2d85daff75018d4bfe236dd29738ae96",
+  "files": [
+    {
+      "path": "research/harmonic-heat-conservation/PROOF.md",
+      "git_blob_sha1": "f47702097aa75758f05017fd5b90abddde614273"
+    },
+    {
+      "path": "research/harmonic-heat-conservation/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "1e96cd7174dd76d4ac7b58878ee2b22bd31492b1"
+    },
+    {
+      "path": "research/harmonic-heat-conservation/verify.mjs",
+      "git_blob_sha1": "5f57d16770ca644a13ee8110ecdc8d576baff000"
+    },
+    {
+      "path": "research/harmonic-heat-conservation/receipt.json",
+      "git_blob_sha1": "270382f778872fead027ee9768cfd006a624f104"
+    }
+  ],
+  "observed_checks": 10,
+  "midpoint_cases": 384,
+  "shear_cases": 200,
+  "private_tool_tests": 44,
+  "private_tool_observation": {
+    "retained_modes": 8,
+    "iterations": 2,
+    "equation_residual": 2.6305190512133534e-17,
+    "energy_before": 0.000003,
+    "energy_after": 0.000002714455681144683,
+    "heat_increment": 2.8554431885531745e-7,
+    "closure_residual": -4.235164736271502e-22
+  },
+  "protected_gen_authenticated": false,
+  "private_tool_mirrored": false,
+  "physical_validation": false,
+  "unrestricted_regularity": false,
+  "independent_review_attached": false,
+  "priority_claim": false
+}

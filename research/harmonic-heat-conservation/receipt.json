@@ -1,0 +1,45 @@
+{
+  "schema": "va-harmonic-heat-conservation/v1",
+  "checks_passed": 10,
+  "checks": [
+    "all midpoint and nonlinear carriers transverse and conjugate symmetric",
+    "nonlinear energy cancellation exact in all 32 carriers",
+    "nonzero per-mode nonlinear energy transfer",
+    "all 384 exact midpoint equations and endpoint energy balances",
+    "nonnegative heat and nonincreasing kinetic energy",
+    "200 exact shear amplification identities",
+    "missing conjugate refused",
+    "longitudinal mode refused",
+    "altered heat receipt rejected",
+    "nonzero equation residual gives exact nonzero closure defect"
+  ],
+  "midpoint_cases": 384,
+  "carrier_cases": 32,
+  "nontrivial_transfer_carriers": 32,
+  "shear_cases": 200,
+  "example": {
+    "modes": 12,
+    "dt": "1/4",
+    "viscosity": "1",
+    "energy_before": "42727/8",
+    "energy_after": "28067/8",
+    "heat_increment": "3665/2",
+    "closure_residual": "0",
+    "nonlinear_mode_pairings_scaled": [
+      "636",
+      "636",
+      "368",
+      "368",
+      "-76",
+      "-76",
+      "932",
+      "932",
+      "676",
+      "676",
+      "-2536",
+      "-2536"
+    ],
+    "projection_scale": "2"
+  },
+  "scope": "Exact rational synthetic Galerkin midpoint witnesses constructed from a prescribed midpoint; not arbitrary-initial-data solver existence or physical calorimetry."
+}
