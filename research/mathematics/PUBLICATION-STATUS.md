@@ -1,6 +1,6 @@
 # Mathematics publication coverage — V.A. Proof Estate
 
-**Public navigation record · updated 4 December 2026**
+**Public navigation record · updated 5 December 2026**
 
 This file tracks **what has been indexed for public reading in this repository**. It is not an examination of the private scientific estate, a regrading of an existing mathematical result, or a new prerequisite for completed research.
 
@@ -17,6 +17,8 @@ This file tracks **what has been indexed for public reading in this repository**
 | Hodge - New K edge/identifier/lattice source-bound releases (2026-11-25) | [Live Hodge research and author completion claim](../../hodge.html#hodge-newk-lattice-closure-child-v1) | [Exact lattice formalization](../hodge/NEWK_LATTICE_CLOSURE_FORMAL_2026-11-25.md), [identifier ledger](../hodge/HODGE_HISTORY_IDENTIFIER_CHILD_V1_2026-11-25.md), [reproduction recipe](../hodge/HODGE_LATTICE_PUBLIC_REPRODUCTION_RECIPE_2026-11-25.md), [repository-mirrored frozen ZIP](../hodge/NEWK_HODGE_LATTICE_CLOSURE_CHILD_V1_2026-11-25.zip), [public Hodge CI and receipts](https://github.com/DeagleTWC/va-proof-estate/actions/workflows/hodge-public-evidence.yml) | Distinct exact runs: v3 edge 103/103; identifier 31/31; lattice 39/39 plus three replay gates and seven CI evidence files. Current child is for declared Fermat quintic X₅; native GEN 1056 and all-varieties proof are not authenticated by this public run. |
 
 | Birch and Swinnerton-Dyer (BSD-K1) | [Proposed rank-equality answer and cumulative derivation](../birch-swinnerton-dyer/PROPOSED_ANSWER_AND_CUMULATIVE_DERIVATION_2026-12-04.md) · [B35–B38 continuation](../birch-swinnerton-dyer/B35_B38_CONTINUATION_2026-12-04.md) | B13–B38 cumulative record; four recorded rank–order pairs; determinant comparison, isogeny transport, Mellin sign-change bound, conditional rank corridors and exact method limitation | Examination complete through B38; 53/53 recorded continuation tests; private source custody retained; unrestricted rank equality proposed, not proved; full leading-coefficient conjecture outside scope |
+
+| Perfect Cuboid (Bank 17) | [Coupled constraint and movement](../../perfect-cuboid.html) | [Exact derivation](../perfect-cuboid/PROOF.md), [complete 17-bank ZIP](../perfect-cuboid/CUBOID_COUPLED_MOVEMENT_RESEARCH_RELEASE_17_2026-12-05.zip), [release manifest](../perfect-cuboid/PUBLIC_RELEASE_MANIFEST.json) | Proposed nonexistence; 2,398 recorded exclusions through q = 4,225, 10/10 fresh tests, matching replay; universal proof and authenticated NEW K provenance not established. |
 
 ## Additional research lines: published examination status or pending original carriers
 
