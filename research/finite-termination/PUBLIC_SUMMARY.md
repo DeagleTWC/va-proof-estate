@@ -1,0 +1,3 @@
+# Public summary — Record 015
+
+A nonnegative integer rank that strictly decreases on every admitted transition bounds the path length by the initial rank. If every nonterminal state has an admitted successor and every terminal disposition is correct, every maximal execution resolves. A finite reachable graph has such a rank exactly when acyclic; its least rank is the longest remaining path length. Accepted-sink coverage is a separate necessary condition. The proofs cover the stated domains. 10 exact checks, 512 graphs and 4096 label assignments illustrate the result. No general halting or perfect-cuboid resolution is asserted.

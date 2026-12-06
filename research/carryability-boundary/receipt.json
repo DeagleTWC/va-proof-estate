@@ -1,0 +1,35 @@
+{
+  "schema": "va-carryability-boundary/v1",
+  "checks_passed": 12,
+  "checks": [
+    "all seven-gate truth/sign cases examined",
+    "only the all-pass positive case binds",
+    "all nonpositive carryability cases refused",
+    "positive capacity with nonpositive carryability never binds",
+    "sign quotient preserves every tested magnitude",
+    "negative zero positive are distinct diagnostics under all other gates",
+    "zero and negative are equivalent only for binary binding",
+    "each non-carryability gate is independently necessary",
+    "zero boundary distinct from collapse",
+    "earlier failed receipt takes precedence",
+    "capacity failure takes precedence over carryability",
+    "changed evidence can invalidate prior binding"
+  ],
+  "truth_sign_cases": 192,
+  "sign_factorization_checks": 1344,
+  "positive_binding_cases": 1,
+  "nonpositive_refusals": 128,
+  "positive_capacity_nonpositive_cases": 64,
+  "diagnostic_counts": {
+    "receipt": 96,
+    "invariant": 48,
+    "standing": 24,
+    "local-margin": 12,
+    "capacity": 6,
+    "collapse": 2,
+    "boundary": 2,
+    "replay": 1,
+    "bindable": 1
+  },
+  "scope": "Exact abstract public consequence predicate. Synthetic signs; no computation of protected carryability."
+}

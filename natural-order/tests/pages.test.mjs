@@ -292,3 +292,65 @@ test('specific evidence sources and a voluntary mathematics inquiry are displaye
     if(priorWindow===undefined)delete globalThis.window;else globalThis.window=priorWindow;
   }
 });
+
+test('discovery exhibition presents six source-linked windows without promoting the evidence',async()=>{
+  const html=await file('index.html');
+  const section=html.match(/<section class="discovery-section" id="discovery"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(section);
+  assert.equal((section.match(/class="discovery-card"/g)||[]).length,6);
+  for(const name of ['Gravity','Elements Basin','Light','Heat','Matter','Computation'])assert.ok(section.includes('<h3>'+name+'<span>'));
+  assert.equal((section.match(/<details>/g)||[]).length,6);
+  assert.match(section,/No native gravity prediction was supplied/);
+  assert.match(section,/Neither establishes physical universality/);
+  assert.match(section,/EXHIBITION-REGISTER\.json/);
+  assert.match(html,/href="#discovery"/);
+  assert.match(html,/href="discovery\.css\?v=20261205-discovery-02"/);
+  assert.doesNotMatch(section,/<script|<iframe|<form/i);
+  const css=await file('discovery.css');
+  assert.match(css,/repeat\(3,minmax\(0,1fr\)\)/);
+  assert.match(css,/@media\(max-width:640px\)/);
+});
+
+test('discovery edition 02 starts at True Zero and connects all six domains to public witnesses',async()=>{
+ const html=await file('index.html');
+ const section=html.match(/<section class="discovery-section" id="discovery"[\s\S]*?<\/section>/)?.[0];
+ assert.ok(section);
+ assert.ok(section.indexOf('id="true-zero"')<section.indexOf('id="central-relation"'));
+ for(const id of ['relation-map','evidence-at-a-glance','discovery-windows','structural-witness'])assert.ok(section.includes('id="'+id+'"'));
+ for(const id of ['gravity','basin','light','heat','matter','computation']){
+   assert.ok(section.includes('id="window-'+id+'"'));
+   assert.ok(section.includes('href="#window-'+id+'"'));
+ }
+ assert.equal((section.match(/class="discovery-cross"/g)||[]).length,6);
+ for(const value of ['281','55.50','13.93','0.678','0.713','0.633','0.151','0.299','0.431','0.725'])assert.ok(section.includes(value));
+ assert.match(section,/No native gravity prediction was supplied/);
+ assert.match(section,/not proof of a universal repair law/);
+ assert.match(section,/Original source JPEG is not attached/);
+ assert.match(section,/href="repair-evidence.html"/);
+ assert.match(section,/href="..\/grid-k1-infrastructure-continuity.html"/);
+ assert.doesNotMatch(section,/<script|<iframe|<form|style="/i);
+ const css=await file('discovery.css');
+ assert.match(css,/\.discovery-card:target/);
+ assert.match(css,/\.reference-bar\.rar/);
+ assert.match(css,/@media\(max-width:640px\)/);
+});
+
+test('RSIF exhibition distinguishes verified source identity, archived software tests and bounded image evidence',async()=>{
+  const html=await file('repair-evidence.html');
+  for(const id of ['rsif','rsif-method','rsif-witness','rsif-opportunity','rsif-development','rsif-review'])assert.ok(html.includes('id="'+id+'"'));
+  assert.match(html,/72 \/ 72/);
+  assert.match(html,/67 tests passed/);
+  assert.match(html,/production approval refused pending genuine approval evidence/);
+  assert.match(html,/checked against the recorded SHA-256 and matched exactly/);
+  assert.match(html,/not independently rerun here/);
+  assert.match(html,/not claims of completed clinical or instrument-specific validation/);
+  assert.match(html,/research owner confirms that this reference image is publicly downloadable/i);
+  assert.match(html,/src="shroud_public_reference_1500x430\.jpg" width="1500" height="430"/);
+  assert.match(html,/href="shroud_public_reference_1500x430\.jpg" download/);
+  assert.match(html,/license URL have not been independently confirmed/);
+  assert.match(html,/not probabilities of authenticity/);
+  assert.match(html,/not independent acquisition/);
+  assert.match(html,/href="index.html#structural-witness"/);
+  assert.doesNotMatch(html,/<script|<iframe|<form/i);
+  assert.equal((html.match(/<h1(?:\s|>)/g)||[]).length,1);
+});

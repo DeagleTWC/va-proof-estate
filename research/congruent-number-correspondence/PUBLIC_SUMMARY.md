@@ -1,0 +1,3 @@
+# Public summary — Record 011
+
+Each rational Euler-brick face produces an exact point on a congruent-number elliptic curve. Three individually valid face areas do not necessarily fit one shared-edge brick: the area-coordinate square conditions give an exact compatibility criterion. A seventh square condition is equivalent to the space diagonal being rational. The worked brick 44 × 117 × 240 certifies congruent numbers 286, 330 and 390. The complete general-domain algebraic proofs and 19 exact example/negative-control checks are available. These are classical or elementary derived results; no unrestricted conjecture or priority claim is made.

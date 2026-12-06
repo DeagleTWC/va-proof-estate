@@ -1,0 +1,37 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "016",
+  "edition": "1.0",
+  "date": "2026-12-05",
+  "title": "Irreversible Exhaustion in Coupled Dynamical Systems",
+  "source_records": [
+    "admissibility-debt-geometry.html",
+    "grid-k1-infrastructure-continuity.html",
+    "finite-termination.html"
+  ],
+  "files": [
+    {
+      "path": "research/irreversible-exhaustion/PROOF.md",
+      "git_blob_sha1": "b3452b5989713f32a500ed647f394e0a96d6237a"
+    },
+    {
+      "path": "research/irreversible-exhaustion/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "4ec977f7efcafa9ce1c180767bac85fb50b9de9a"
+    },
+    {
+      "path": "research/irreversible-exhaustion/verify.mjs",
+      "git_blob_sha1": "60100b172d6dba439c681fdb41cd4c718407802c"
+    },
+    {
+      "path": "research/irreversible-exhaustion/receipt.json",
+      "git_blob_sha1": "b97c300718ad334bea3eedb3c1300bdafc88a541"
+    }
+  ],
+  "observed_checks": 13,
+  "schedule_cases": 384,
+  "claim_scope": "Conditional finite-component monotone exhaustion set, exact first-hit law and strict event count",
+  "priority_claim": false,
+  "protected_new_k_authenticated": false,
+  "physical_validation": false,
+  "independent_review_attached": false
+}

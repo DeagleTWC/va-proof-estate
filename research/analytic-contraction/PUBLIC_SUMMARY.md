@@ -1,0 +1,3 @@
+# Public summary — Record 022
+
+The November 4 source Theorem 3.1 gives a global smooth fixed point for periodic mean-zero divergence-free 3D Fourier data with analytic weighted norm ε<ν/8. The entire-time contraction factor is 8ε/ν; the local viscous conversion ledger grows by at most 4ε². The additional integrated gradient bound is 4ε/ν and a Picard error bound is supplied. The reference example is certified by exact rational enclosure ε≤1/150<1/8; q≤4/75. 11 named checks, 6336 parameter cases, 4096 response cases and ten Taylor enclosures. The actual reference adapter passed 44 tests and numerically classified the example within the sufficient class. No arbitrary-data global regularity or physical validation claim. Private source retained.

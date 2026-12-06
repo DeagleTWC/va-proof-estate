@@ -25,6 +25,12 @@
 
 V.A. is presented here through its **True-Zero foundation, corrected NEW K / URK mathematics, native consequence formation, and evidence-based examination**. This repository is the **public proof and review surface**, not a release of the protected native kernel or the entirety of the historical pilot record.
 
+## Discover with us — open scientific invitation
+
+**We are not seeking followers. We are seeking fellow discoverers.** Independent questions, original findings, proper attribution and responsible scientific stewardship are welcome. Financial gain and ownership are not the priority.
+
+[Read the discovery and stewardship invitation](discover.html) · [Propose a public-safe research question](https://github.com/DeagleTWC/va-proof-estate/issues/new)
+
 ## Start here
 
 | Discover the system | Examine the evidence | Challenge a boundary |

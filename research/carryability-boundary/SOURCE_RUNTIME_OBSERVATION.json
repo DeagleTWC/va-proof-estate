@@ -1,0 +1,17 @@
+{
+  "cases": 3456,
+  "counts": {
+    "UNPROVEN_NO_RECEIPT": 1728,
+    "HALT_BREACH": 1512,
+    "REFUSE_STANDING": 162,
+    "NARROW_OR_TRANSFER_LOCAL_DIMENSION": 36,
+    "CAPACITY_REFUSE_OR_REFORM": 12,
+    "CARRYABILITY_COLLAPSE": 2,
+    "CARRYABILITY_BOUNDARY_NO_BIND": 2,
+    "UNPROVEN_NO_REPLAY": 1,
+    "RESOLVE_BINDABLE": 1
+  },
+  "validation_tests_passed": 22,
+  "tool_tests_passed": 44,
+  "source": "Observed execution of preserved URK validation resolver and corrected NEW K reference adapter; independent of public replay."
+}

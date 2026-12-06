@@ -413,10 +413,24 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "1a4daa3f8517dd8309cf37a7202342115e1cca6bc593264656555076f5bcda6e",
+  "currentSiteIndexSHA256": "2214e4caf509b8c043ed11740f2a98a298a77829b604bf09cd2dfaf2dc0bc138",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
   "libraryPublicReleasesManifest": "proofs/sources/LIBRARY-PUBLIC-RELEASES-2026-11-16.json",
-  "libraryPublicReleasesCount": 9
+  "libraryPublicReleasesCount": 9,
+  "currentSiteIndexChecksumReconciliation": {
+    "date": "2026-12-05",
+    "previousDeclaredMutableIndexSHA256": "1a4daa3f8517dd8309cf37a7202342115e1cca6bc593264656555076f5bcda6e",
+    "verifiedCurrentIndexSourceCommit": "66889eae25b963b18c5d3c6c9201a73a9403b949",
+    "verifiedCurrentIndexBlob": "88f23270fc078438521f10393ceb624ed38752c1",
+    "reason": "Reconcile the pre-existing mutable homepage digest exposed by the publication CI; homepage bytes unchanged in the Perfect Cuboid release; sealed historical release identity remains unchanged."
+  },
+  "discoveryStewardshipInvitation": {
+    "date": "2026-12-06",
+    "path": "discover.html",
+    "homeSection": "index.html#discover-with-us",
+    "standing": "Public invitation and candidate questions only; no new proof or stewardship appointment.",
+    "previousCurrentSiteIndexSHA256": "6d533b0c74d18e5252971ad2c57dc8217fc58bff2d5fc18dce726573b4d93fa2"
+  }
 }

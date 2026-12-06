@@ -1,0 +1,59 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "010",
+  "title": "Perfect Cuboid — Coupled Constraint and Movement",
+  "author": "Terry Allen Snyder",
+  "date": "2026-12-05",
+  "edition": "Bank 17",
+  "archive": {
+    "filename": "CUBOID_COUPLED_MOVEMENT_RESEARCH_RELEASE_17_2026-12-05.zip",
+    "bytes": 538663,
+    "sha256": "9e965545d5c69f5e239eb71f552364f151ea07c8c563215214401b5b13522f70",
+    "git_blob_sha1": "c0926e0c23f1ec6caf5c5b75d51f786c2178bab8",
+    "original_bytes_preserved": true,
+    "nested_banks": "01–17"
+  },
+  "original_texts": [
+    {
+      "filename": "PROOF.md",
+      "sha256": "064d8bc300371339ac0296452579567a1faed408f00ba85a5b0f770eee528f80"
+    },
+    {
+      "filename": "PUBLIC_SUMMARY.md",
+      "sha256": "58fb044fe4dfead50eabf51dd3cf35813679eac9e19b2cf35d49c5633fe4fe3e"
+    },
+    {
+      "filename": "README.md",
+      "sha256": "fdc5ef904723958ce4266016153e08f9a020ffb2ec39da7b959a370b69d67f1f"
+    }
+  ],
+  "local_publication_replay": {
+    "tests_passed": 10,
+    "tests_total": 10,
+    "release_manifest_entries_verified": 16,
+    "inherited_manifest_entries_verified": 149,
+    "receipt_matches_original_bytes": true,
+    "receipt_sha256": "a73bb6866b9c9990d181ae3e977f64b61ee9b8d3f9157b6f7c8ccfb4ae899b69",
+    "evidence_class": "OBSERVED — local executable verification, not independent theorem certification"
+  },
+  "recorded_parameter_coverage": {
+    "families_excluded": 2398,
+    "q_upper_bound": 4225,
+    "conditional_on_inherited_proofs": true
+  },
+  "proposed_answer": "Nonexistence",
+  "unrestricted_nonexistence_proved": false,
+  "protected_new_k_authenticated": false,
+  "independent_theorem_review": "No attached attributable disposition",
+  "residual_diagnostic": {
+    "q": 9801,
+    "k": 8080,
+    "support": [
+      202,
+      1,
+      1
+    ],
+    "simultaneous_local_witnesses_at_recorded_moduli": 8,
+    "unrestricted_resolution": "NOT_ESTABLISHED"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "va-egyptian-fraction-propagation/v1",
+  "checks_passed": 9,
+  "checks": [
+    "all 1320 residue representatives exactly classified",
+    "new corridors satisfy inherited residual classes and mod 11 condition",
+    "remaining residues have no direct formula",
+    "original replay count preserved",
+    "extended replay partitions all 9999 inputs",
+    "direct example n=73",
+    "explicit new-corridor witness",
+    "altered denominator rejected",
+    "divisor propagation example"
+  ],
+  "modulus": 1320,
+  "inherited_residue_classes": 1287,
+  "new_residue_classes": [
+    121,
+    481,
+    649,
+    913,
+    1009,
+    1273
+  ],
+  "unresolved_residue_classes": [
+    1,
+    49,
+    73,
+    169,
+    193,
+    241,
+    289,
+    313,
+    361,
+    409,
+    433,
+    529,
+    553,
+    601,
+    673,
+    721,
+    769,
+    793,
+    841,
+    889,
+    961,
+    1033,
+    1081,
+    1129,
+    1153,
+    1201,
+    1249
+  ],
+  "direct_covered": 1293,
+  "range": {
+    "from": 2,
+    "to": 10000,
+    "original_direct": 9750,
+    "new_direct": 45,
+    "divisor_propagation": 107,
+    "unresolved": 97
+  },
+  "new_example": {
+    "n": "121",
+    "denominators": [
+      "31",
+      "15004",
+      "1364"
+    ]
+  },
+  "propagation_example": {
+    "n": "49",
+    "divisor": "7",
+    "denominators": [
+      "14",
+      "196",
+      "196"
+    ]
+  },
+  "scope": "Exact infinite residue-class identities; finite regression and divisor witness propagation. Unrestricted conjecture open."
+}

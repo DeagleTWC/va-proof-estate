@@ -1,0 +1,48 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "019",
+  "edition": "corrected-1.0",
+  "date": "2026-12-05",
+  "title": "Bounded-Awareness Logic — Corrected Depth Discipline and Guarded Soundness",
+  "source": "BAL paper 2025-12-30 and URK validation campaign drafts, private custody",
+  "private_source_sha256": {
+    "BAL_outline.md": "946fc9ba6259e74d1688e17f290a1bd539c524ea7b15e565979939c31463de96",
+    "papers/bal_paper.tex": "42d7071b50795189c446da938b2a336f330f8a8164bdaf5645ff1fb354f0abcf",
+    "BAL_core.lean": "357d06f9fe385a58219b109730aa6760f3c4b3635c991ba83c2186c5229db9ea",
+    "BAL_theorems.lean": "62adb14b5e072ae30c93b33479d02ce493ff0ce13523f55600a51a56dcd0d0b8",
+    "BAL_e.lean": "7922ec508b709fa90ee20621e4b0539a1270ae94c81fc39ac836a5de58dbc3bd",
+    "BAL_completeness.lean": "cf421d26a22a5e0a82c4a5219802d0850b1ae4f6445beff973cf12f7486fa264",
+    "geometry_g1_duality/BAL_duality.lean": "a8627f831790ba671de4c96b2e0eeb836478735dee9e7144306665ba16f4e5bf",
+    "geometry_g2_treewidth/BAL_treewidth.lean": "9f0ca586f889f717b867cacd58278d6f8e6bc953046a7eb1d9919b8e126aa30a"
+  },
+  "files": [
+    {
+      "path": "research/bounded-awareness-logic/PROOF.md",
+      "git_blob_sha1": "95d7fc5a4cd820c522388dc07f9fbae846b87206"
+    },
+    {
+      "path": "research/bounded-awareness-logic/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "e39ec73942fb6fad2f2096c02c5bb7284b4771a9"
+    },
+    {
+      "path": "research/bounded-awareness-logic/verify.mjs",
+      "git_blob_sha1": "d7d0e63d97e17752451e55d079353cb7928196e7"
+    },
+    {
+      "path": "research/bounded-awareness-logic/receipt.json",
+      "git_blob_sha1": "0479bebad3f79c4b242e2ad35996dfa9559847ed"
+    }
+  ],
+  "observed_checks": 15,
+  "reflexive_models": 64,
+  "context_persistence_checks": 15424,
+  "generated_proof_checks": 156920,
+  "private_tool_adapter_tests": 44,
+  "private_tool_mirrored": false,
+  "lean_compiled": false,
+  "arbitrary_guard_completeness": false,
+  "fixed_k_proof_search_established": false,
+  "priority_claim": false,
+  "protected_new_k_authenticated": false,
+  "independent_review_attached": false
+}

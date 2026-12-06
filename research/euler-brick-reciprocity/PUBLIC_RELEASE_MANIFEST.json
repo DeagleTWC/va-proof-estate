@@ -1,0 +1,36 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "012",
+  "edition": "1.0",
+  "date": "2026-12-05",
+  "title": "Euler Brick Reciprocity — exact transformation and primitive normalization",
+  "source_records": [
+    "perfect-cuboid.html",
+    "congruent-number-correspondence.html"
+  ],
+  "files": [
+    {
+      "path": "research/euler-brick-reciprocity/PROOF.md",
+      "git_blob_sha1": "39222003bc131a8d27b1811c8f6926100a5abba6"
+    },
+    {
+      "path": "research/euler-brick-reciprocity/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "3cbad744e55e9e2bc47b3b8885034a710d51de3f"
+    },
+    {
+      "path": "research/euler-brick-reciprocity/verify.mjs",
+      "git_blob_sha1": "8a099066e37651caddcb8f76bd1649477e57b1e9"
+    },
+    {
+      "path": "research/euler-brick-reciprocity/receipt.json",
+      "git_blob_sha1": "c1146e0803f0b14af63b5e1f0e7960e965b3b305"
+    }
+  ],
+  "observed_checks": 23,
+  "primitive_triples_regression": 6745,
+  "claim_scope": "Classical reciprocal transformation, scale-class involution, primitive gcd identity, separate body-square criterion",
+  "priority_claim": false,
+  "protected_new_k_authenticated": false,
+  "unrestricted_conjecture_resolution": false,
+  "independent_review_attached": false
+}

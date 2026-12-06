@@ -1,0 +1,94 @@
+{
+  "schema": "va-congruent-face-correspondence/v1",
+  "checks_passed": 19,
+  "checks": [
+    "face 1: right triangle and exact area",
+    "face 1: canonical curve point",
+    "face 1: inverse leg and hypotenuse identities",
+    "face 1: squarefree scale",
+    "face 1: normalized point on squarefree curve",
+    "face 2: right triangle and exact area",
+    "face 2: canonical curve point",
+    "face 2: inverse leg and hypotenuse identities",
+    "face 2: squarefree scale",
+    "face 2: normalized point on squarefree curve",
+    "face 3: right triangle and exact area",
+    "face 3: canonical curve point",
+    "face 3: inverse leg and hypotenuse identities",
+    "face 3: squarefree scale",
+    "face 3: normalized point on squarefree curve",
+    "area triple reconstructs shared edges",
+    "brick is not perfect",
+    "three congruent areas need not be compatible: 6,6,6",
+    "reject altered curve point"
+  ],
+  "brick": [
+    "44",
+    "117",
+    "240"
+  ],
+  "faces": [
+    {
+      "legs": [
+        "44",
+        "117",
+        "125"
+      ],
+      "area": "2574",
+      "squarefree_area": "286",
+      "scale": "3",
+      "point": [
+        "3718",
+        "163592"
+      ],
+      "normalized_point": [
+        "3718/9",
+        "163592/27"
+      ]
+    },
+    {
+      "legs": [
+        "44",
+        "240",
+        "244"
+      ],
+      "area": "5280",
+      "squarefree_area": "330",
+      "scale": "4",
+      "point": [
+        "6336",
+        "278784"
+      ],
+      "normalized_point": [
+        "6336/16",
+        "278784/64"
+      ]
+    },
+    {
+      "legs": [
+        "117",
+        "240",
+        "267"
+      ],
+      "area": "14040",
+      "squarefree_area": "390",
+      "scale": "6",
+      "point": [
+        "22464",
+        "2628288"
+      ],
+      "normalized_point": [
+        "22464/36",
+        "2628288/216"
+      ]
+    }
+  ],
+  "body_diagonal_squared": "73225",
+  "body_diagonal_integral": false,
+  "negative_control_area_triple": [
+    "6",
+    "6",
+    "6"
+  ],
+  "scope": "Exact example and negative controls; general correspondence is proved in PROOF.md, not by the tests."
+}

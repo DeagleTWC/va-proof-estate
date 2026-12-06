@@ -1,0 +1,117 @@
+{
+  "schema": "va-irreversible-exhaustion/v1",
+  "checks_passed": 13,
+  "checks": [
+    "A hits at 2",
+    "B hits at 3",
+    "C never hits",
+    "first system exhaustion is 2",
+    "reallocated stress does not erase A debt",
+    "exact exhaustion sets at boundaries",
+    "initial exhaustion has time zero",
+    "simultaneous hits",
+    "fractional first hit",
+    "second segment fractional first hit",
+    "all piecewise constant schedules certified",
+    "negative stress rejected",
+    "altered hit witness rejected"
+  ],
+  "schedule_cases": 384,
+  "sample_points_per_schedule": 33,
+  "components": [
+    {
+      "id": "A",
+      "initial": "0",
+      "threshold": "4",
+      "rate_before_2": "2",
+      "rate_after_2": "0",
+      "first_hit": "2"
+    },
+    {
+      "id": "B",
+      "initial": "1",
+      "threshold": "6",
+      "rate_before_2": "1",
+      "rate_after_2": "3",
+      "first_hit": "3"
+    },
+    {
+      "id": "C",
+      "initial": "0",
+      "threshold": "6",
+      "rate_before_2": "1",
+      "rate_after_2": "0",
+      "first_hit": "infinity"
+    }
+  ],
+  "system_first_hit": "2",
+  "sample": [
+    {
+      "time": 0,
+      "debt": [
+        "0",
+        "1",
+        "0"
+      ],
+      "exhausted": []
+    },
+    {
+      "time": 1,
+      "debt": [
+        "2",
+        "2",
+        "1"
+      ],
+      "exhausted": []
+    },
+    {
+      "time": 2,
+      "debt": [
+        "4",
+        "3",
+        "2"
+      ],
+      "exhausted": [
+        "A"
+      ]
+    },
+    {
+      "time": 3,
+      "debt": [
+        "4",
+        "6",
+        "2"
+      ],
+      "exhausted": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "time": 4,
+      "debt": [
+        "4",
+        "9",
+        "2"
+      ],
+      "exhausted": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "time": 5,
+      "debt": [
+        "4",
+        "12",
+        "2"
+      ],
+      "exhausted": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "strict_exhaustion_set_changes": 2,
+  "scope": "Exact rational piecewise-constant examples, not physical network data. General conditional theorem in PROOF.md."
+}

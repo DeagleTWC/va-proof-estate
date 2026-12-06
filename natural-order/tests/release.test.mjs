@@ -80,3 +80,12 @@ test('release audit refuses a configured Frankie endpoint without separate autho
     assert.ok(result.errors.some(e=>e.includes('frankie-client')&&e.includes('pinned')),result.errors.join('\n'));
   }finally{await rm(dir,{recursive:true});}
 });
+
+test('a substituted RSIF source JPEG fails the pinned evidence digest',async()=>{
+  const dir=await mkdtemp(join(tmpdir(),'va-rsif-audit-'));
+  try{
+    await writeFile(join(dir,'shroud_public_reference_1500x430.jpg'),Buffer.from([255,216,255,217]));
+    const result=await auditRelease(dir,{allowPartial:true});
+    assert.ok(result.errors.some(e=>e.includes('shroud_public_reference_1500x430.jpg')&&e.includes('SHA-256')));
+  }finally{await rm(dir,{recursive:true});}
+});

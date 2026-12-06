@@ -129,7 +129,7 @@ class EvidenceHallTests(unittest.TestCase):
 
     @staticmethod
     def _copy_fixture(root):
-        for path in ["proofs/EVIDENCE-HALL-REGISTER.json", "evidence-hall.html", "evidence-hall.css", "va-gold-design.css"]:
+        for path in ["proofs/EVIDENCE-HALL-REGISTER.json", "evidence-hall.html", "evidence-hall.css", "va-gold-design.css", "mathematical-examination.html"]:
             dest = root / path
             dest.parent.mkdir(parents=True, exist_ok=True)
             if (ROOT / path).exists():

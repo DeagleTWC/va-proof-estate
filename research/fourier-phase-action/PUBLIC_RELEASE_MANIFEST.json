@@ -1,0 +1,44 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "024",
+  "edition": "1.0",
+  "date": "2026-12-05",
+  "title": "Fourier Phase Action and Continuum Convergence",
+  "source": "4 November 2026 Consolidated Three-Dimensional Harmonic–Heat Formalization §6, Theorems 6.1–6.2 and Remark 6.3, Continuations 86–87",
+  "private_source_sha256": "8423a98d2ec32dc250d5fa3672423dc085d3832c57df73742cd670962c350df0",
+  "private_harmonic_module_sha256": "3b20556bfc5f71821fbd779714356b1d2d85daff75018d4bfe236dd29738ae96",
+  "files": [
+    {
+      "path": "research/fourier-phase-action/PROOF.md",
+      "git_blob_sha1": "43e03e502dd32bcebc2e3c69d8a607d8c15134f2"
+    },
+    {
+      "path": "research/fourier-phase-action/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "edfe573f20d0f48015892043aee4924d4bcb97d6"
+    },
+    {
+      "path": "research/fourier-phase-action/verify.mjs",
+      "git_blob_sha1": "8f747dda0f5bdeaa3e61a1c6ca75f2037aa1e93d"
+    },
+    {
+      "path": "research/fourier-phase-action/receipt.json",
+      "git_blob_sha1": "3b0b8e5300be2ca418278d526b09dd6397eef1ad"
+    },
+    {
+      "path": "research/fourier-phase-action/SOURCE_RUNTIME_OBSERVATION.json",
+      "git_blob_sha1": "af0df2ad05842a77b0539dd14c824438f3b07c1e"
+    }
+  ],
+  "observed_checks": 9,
+  "lattice_points_examined": 68920,
+  "mode_cases": 768,
+  "tail_cases": 256,
+  "shear_cases": 512,
+  "private_tool_tests": 44,
+  "private_tool_mirrored": false,
+  "protected_gen_authenticated": false,
+  "unrestricted_regularity": false,
+  "physical_validation": false,
+  "priority_claim": false,
+  "independent_review_attached": false
+}

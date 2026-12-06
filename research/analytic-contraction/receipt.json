@@ -1,0 +1,40 @@
+{
+  "schema": "va-analytic-contraction/v1",
+  "checks_passed": 11,
+  "checks": [
+    "exact analytic norm lower bound",
+    "exact analytic norm upper bound",
+    "strict sufficient-class certificate",
+    "contraction factor bounded by 4/75",
+    "pointwise ledger ceiling bounded by 1/5625",
+    "integrated supremum gradient bounded by 2/75",
+    "exact sufficient-bound arithmetic across parameter cases",
+    "equality is not strict contraction",
+    "zero data singleton ball invariant",
+    "exact squared heat-response multiplier bound",
+    "ten exact Taylor enclosures refine the exponential certificate"
+  ],
+  "parameter_cases": 6336,
+  "parameter_class_counts": {
+    "admitted": 1394,
+    "boundary": 56,
+    "outside": 4886
+  },
+  "response_multiplier_cases": 4096,
+  "taylor_enclosure_cases": 10,
+  "example": {
+    "viscosity": "1",
+    "rho": "1/10",
+    "unit_modes": 6,
+    "mode_amplitude": "1/1000",
+    "epsilon_lower": "33/5000",
+    "epsilon_upper": "1/150",
+    "strict_threshold": "1/8",
+    "contraction_upper": "4/75",
+    "heat_ceiling_upper": "1/5625",
+    "integrated_gradient_upper": "2/75",
+    "refined_epsilon_lower": "40104442275129101/6048000000000000000",
+    "refined_epsilon_upper": "52496714938143993221/7916832000000000000000"
+  },
+  "scope": "Exact sufficient-condition arithmetic and exponential enclosures, not continuum simulation or proof by enumeration."
+}

@@ -1,0 +1,5 @@
+# Proposed approach to the perfect cuboid problem: coupled constraint and movement
+
+We offer this examination for mathematical inspection without claiming a completed universal proof. The accumulated work reduces the perfect cuboid question to an exact coupled integer system in which a fixed parameter pair constrains movement and the final square condition is enforced simultaneously with the conserved difference. Every passing witness would reconstruct and verify all three edges, three face diagonals and the space diagonal.
+
+The preserved receipts exclude 2,398 parameter families through q=4,225, conditional on the inherited proofs, at every movement scale within those families. The current release consolidates those results; it does not add a numerical boundary. A universal exclusion of the coupled system remains unproved. Source, derivations, tests and deterministic receipts are included for reproducible examination. No protected NEW K implementation is claimed in this public-safe classical arithmetic package.

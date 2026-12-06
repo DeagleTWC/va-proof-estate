@@ -8,8 +8,8 @@ import {TEACHING_KERNELS,auditTeachingKernelBank} from './teaching-kernels.mjs';
 // Every file in a public GitHub Pages repository is downloadable, including
 // developer tests. A fixed manifest is therefore the release boundary.
 export const PUBLIC_FILES=Object.freeze([
-  'README.md','VA_Universal_Bounded_Review_MNDA.pdf','access.html','about-terry.html','about-frankie.html','shared-purpose.html','ethical-reasoning.html','app.mjs','engine.mjs','index.html','repair-evidence.html',
-  'knowledge.mjs','definition-kernel.mjs','meaning-preserving-teaching-kernel.mjs','teaching-kernels.mjs','human-interaction-kernel.mjs','open-conversation-kernel.mjs','cognitive-reasoning-kernel.mjs','conversation-compatibility-kernel.mjs','visitor-answer-desk.mjs','frankie-client.mjs','release-audit.mjs','styles.css',
+  'README.md','VA_Universal_Bounded_Review_MNDA.pdf','access.html','about-terry.html','about-frankie.html','shared-purpose.html','ethical-reasoning.html','app.mjs','engine.mjs','index.html','repair-evidence.html','shroud_public_reference_1500x430.jpg',
+  'knowledge.mjs','definition-kernel.mjs','meaning-preserving-teaching-kernel.mjs','teaching-kernels.mjs','human-interaction-kernel.mjs','open-conversation-kernel.mjs','cognitive-reasoning-kernel.mjs','conversation-compatibility-kernel.mjs','visitor-answer-desk.mjs','frankie-client.mjs','release-audit.mjs','styles.css','discovery.css',
   'tests/app-interaction.test.mjs','tests/definition-kernel.test.mjs','tests/teaching-kernels.test.mjs',
   'tests/engine.test.mjs','tests/human-interaction-kernel.test.mjs','tests/open-conversation-kernel.test.mjs','tests/meaning-preserving-teaching-kernel.test.mjs','tests/cognitive-reasoning-kernel.test.mjs','tests/conversation-compatibility-kernel.test.mjs','tests/visitor-answer-desk.test.mjs','tests/frankie-client.test.mjs','tests/pages.test.mjs','tests/release.test.mjs',
 ]);
@@ -69,6 +69,14 @@ export async function auditRelease(root,{allowPartial=false,siteRoot}={}) {
       if(item.isDirectory()){await inspect(absolute);continue;}
       if(!item.isFile()){errors.push(`${rel}: unexpected file type`);continue;}
       files.push(rel);
+      if(rel==='shroud_public_reference_1500x430.jpg') {
+        const bytes=await readFile(absolute);
+        if(bytes.length!==495612 || bytes[0]!==255 || bytes[1]!==216 ||
+          createHash('sha256').update(bytes).digest('hex')!=='caafe063a3848c59edbdd4763b930186d751915fc63faa6032e7dafa5b40c0e9') {
+          errors.push(rel+': original RSIF source JPEG SHA-256 or format mismatch');
+        }
+        continue;
+      }
       if(rel===publicNda) {
         const bytes=await readFile(absolute);
         if(bytes.length>1500000 || bytes.subarray(0,5).toString()!=='%PDF-' ||
