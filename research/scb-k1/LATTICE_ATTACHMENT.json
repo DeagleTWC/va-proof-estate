@@ -1,0 +1,34 @@
+{
+  "attachment_id": "SCB-K1-BANK-15",
+  "parent": "SCB-K1-BANK-14",
+  "parent_zip_sha256": "9cc244b03acfd104ccf4fc5970eaaf8af9d5832adc519f25863fe19bc0388f96",
+  "record": "025",
+  "question": "What is the maximum compression possible without losing exact reconstructability?",
+  "invariants": [
+    "Information conservation",
+    "Unique reconstruction",
+    "Capacity preservation",
+    "Reversible correspondence"
+  ],
+  "formation_boundary": "Exact reconstructability must remain mathematically established",
+  "records": [
+    {
+      "id": "018",
+      "proof": "../reversible-proof-algebra/PROOF.md",
+      "connection": "Occurrence-preserving inverse on admitted image."
+    },
+    {
+      "id": "021",
+      "proof": "../carryability-boundary/PROOF.md",
+      "connection": "Capacity requires exact feasibility witness; no equivalence with native carryability."
+    },
+    {
+      "id": "023",
+      "proof": "../admissible-set-intersection/PROOF.md",
+      "connection": "Changed admissible family requires fresh resolution."
+    }
+  ],
+  "standing": "Public mathematical crosswalk; separate native runtime lattice not modified",
+  "fixed_width_minimum": 16,
+  "family_size": 52704
+}
