@@ -1,0 +1,3 @@
+# Public summary — Record 025
+
+SCB-K1 establishes a necessary and sufficient 16-bit fixed-width representation for 52,704 distinct structured groups of 12×120 eight-valued symbols. The 4,320-bit benchmark reconstructs exactly from 16 bits: 270:1 and 99.6296% reduction, assuming shared decoder and dimensions. The optional framed profile uses 11 bits for that example, not all members. The public verifier checks 52,704 rank roundtrips and 12,832 unused-rank rejections. Original Bank 15 recorded 318,350 checks with matching saved replay. Native execution and independent review are not authenticated by this public release.
