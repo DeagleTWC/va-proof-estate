@@ -676,6 +676,27 @@
       "public_rank_roundtrips": 52704,
       "source_recorded_checks": 318350,
       "status": "Exact fixed-width capacity closure for declared family; 4,320 to 16 bits, 270:1, under shared decoder. No universal compression or protected native execution claim."
+    },
+    {
+      "id": "boundary-of-knowing-2026-12-10",
+      "catalog_number": "026",
+      "index_kind": "published_mathematical_research",
+      "title": "The Mathematical Boundary of Knowing",
+      "record": "boundary-of-knowing.html",
+      "formal_statement": "research/boundary-of-knowing/PROOF.md",
+      "manifest": "research/boundary-of-knowing/PUBLIC_RELEASE_MANIFEST.json",
+      "source_module": "research/boundary-of-knowing/verify.py",
+      "receipt": "research/boundary-of-knowing/receipt.json",
+      "date": "2026-12-10",
+      "total_tables": 104817,
+      "total_fibers": 98298,
+      "ambiguous_fibers": 6154,
+      "parity_cell_checks": 9216,
+      "related_records": [
+        "023-S3",
+        "023-S5"
+      ],
+      "status": "Classical binary proper-marginal ambiguity theorem and exact compatibility interval, statistic identifiability, minimax total variation and measurement dimension; exhaustive synthetic enumeration. No priority claim or protected native execution."
     }
   ],
   "release_correction": "Prior 28-page draft record superseded before public PDF upload; that draft contained native mathematical sections and was not published on Deagle.",

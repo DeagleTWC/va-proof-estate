@@ -1,0 +1,106 @@
+{
+  "schema": "va-boundary-of-knowing/v1",
+  "date": "2026-12-10",
+  "banks": [
+    {
+      "bits": 2,
+      "total_integer_units": 8,
+      "tables": 165,
+      "distinct_observation_fibers": 81,
+      "unique_fibers": 32,
+      "ambiguous_fibers": 49,
+      "tables_in_ambiguous_fibers": 133,
+      "exact_range_and_count_checks": 81,
+      "max_even_probability_width_numerator": 8,
+      "max_even_probability_width_denominator": 8
+    },
+    {
+      "bits": 3,
+      "total_integer_units": 12,
+      "tables": 50388,
+      "distinct_observation_fibers": 43953,
+      "unique_fibers": 37848,
+      "ambiguous_fibers": 6105,
+      "tables_in_ambiguous_fibers": 12540,
+      "exact_range_and_count_checks": 43953,
+      "max_even_probability_width_numerator": 12,
+      "max_even_probability_width_denominator": 12
+    },
+    {
+      "bits": 4,
+      "total_integer_units": 6,
+      "tables": 54264,
+      "distinct_observation_fibers": 54264,
+      "unique_fibers": 54264,
+      "ambiguous_fibers": 0,
+      "tables_in_ambiguous_fibers": 0,
+      "exact_range_and_count_checks": 54264,
+      "max_even_probability_width_numerator": 0,
+      "max_even_probability_width_denominator": 6
+    }
+  ],
+  "total_tables": 104817,
+  "total_fibers": 98298,
+  "unique_fibers": 92144,
+  "ambiguous_fibers": 6154,
+  "tables_in_ambiguous_fibers": 12673,
+  "parity_controls": [
+    {
+      "bits": 2,
+      "proper_marginal_cell_checks": 4,
+      "disjoint_support": true,
+      "total_variation": 1
+    },
+    {
+      "bits": 3,
+      "proper_marginal_cell_checks": 12,
+      "disjoint_support": true,
+      "total_variation": 1
+    },
+    {
+      "bits": 4,
+      "proper_marginal_cell_checks": 32,
+      "disjoint_support": true,
+      "total_variation": 1
+    },
+    {
+      "bits": 5,
+      "proper_marginal_cell_checks": 80,
+      "disjoint_support": true,
+      "total_variation": 1
+    },
+    {
+      "bits": 6,
+      "proper_marginal_cell_checks": 192,
+      "disjoint_support": true,
+      "total_variation": 1
+    },
+    {
+      "bits": 7,
+      "proper_marginal_cell_checks": 448,
+      "disjoint_support": true,
+      "total_variation": 1
+    },
+    {
+      "bits": 8,
+      "proper_marginal_cell_checks": 1024,
+      "disjoint_support": true,
+      "total_variation": 1
+    },
+    {
+      "bits": 9,
+      "proper_marginal_cell_checks": 2304,
+      "disjoint_support": true,
+      "total_variation": 1
+    },
+    {
+      "bits": 10,
+      "proper_marginal_cell_checks": 5120,
+      "disjoint_support": true,
+      "total_variation": 1
+    }
+  ],
+  "parity_cell_checks": 9216,
+  "contradictions_to_tested_identities": 0,
+  "scope": "Exact finite integer-grid enumeration; general real-valued theorem proved separately. Classical parity/marginal mathematics; no mathematical priority or protected native execution claimed."
+}

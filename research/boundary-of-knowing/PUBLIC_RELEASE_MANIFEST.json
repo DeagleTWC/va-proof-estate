@@ -1,0 +1,57 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "026",
+  "edition": "1.0",
+  "date": "2026-12-10",
+  "title": "The Mathematical Boundary of Knowing",
+  "related_records": [
+    "023-S3",
+    "023-S5"
+  ],
+  "source": "Original Boundary of Knowing mathematical examination dated 2026-12-10; classical parity and Boolean Fourier basis",
+  "files": [
+    {
+      "path": "research/boundary-of-knowing/PROOF.md",
+      "git_blob_sha1": "0fff06eb1285810a3f821de507a7900d7ea0f0d8"
+    },
+    {
+      "path": "research/boundary-of-knowing/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "cb889634de88ce139c87b0f2dbb188d5b3d0cac6"
+    },
+    {
+      "path": "research/boundary-of-knowing/verify.py",
+      "git_blob_sha1": "099a78d2bd754d4bf961244589044eae0619ae39"
+    },
+    {
+      "path": "research/boundary-of-knowing/receipt.json",
+      "git_blob_sha1": "57904a40f96634d578397cf924d34b22c0ab166a"
+    },
+    {
+      "path": "research/boundary-of-knowing/SHA256SUMS",
+      "git_blob_sha1": "fd0f3bf861c9a37a76a8fed840017d289c63c384"
+    },
+    {
+      "path": "boundary-of-knowing.html",
+      "git_blob_sha1": "fd42e8b38bad7750bf36fe98cb4efe537e2d41fd"
+    }
+  ],
+  "total_tables": 104817,
+  "total_fibers": 98298,
+  "ambiguous_fibers": 6154,
+  "tables_in_ambiguous_fibers": 12673,
+  "parity_cell_checks": 9216,
+  "contradictions_to_tested_identities": 0,
+  "original_package_preserved": true,
+  "sha256_checks_passed": 4,
+  "byte_identical_replay": true,
+  "interactive_demo": {
+    "model": "Three binary coordinates, uniform within even and odd parity classes; mixture varied at integer percent steps",
+    "mixture_settings_checked": 101,
+    "marginal_cell_checks": 1212,
+    "browser_rendering_verified": false
+  },
+  "protected_gen_authenticated": false,
+  "physical_validation": false,
+  "priority_claim": false,
+  "independent_review_attached": false
+}

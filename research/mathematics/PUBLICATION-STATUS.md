@@ -55,6 +55,7 @@ This file tracks **what has been indexed for public reading in this repository**
 | Fourier Phase Action (Record 024) | [Research page](../../fourier-phase-action.html) | [Proof](../fourier-phase-action/PROOF.md), [verifier](../fourier-phase-action/verify.mjs), [receipt](../fourier-phase-action/receipt.json), [manifest](../fourier-phase-action/PUBLIC_RELEASE_MANIFEST.json) | Uniform action and strong subsequence convergence; global weak solution; 9 exact checks; no unrestricted regularity. |
 
 | SCB-K1 — Safe Compression Bound (Record 025) | [Research page](../../scb-k1.html) | [Proof](../scb-k1/PROOF.md), [verifier](../scb-k1/verify.py), [receipt](../scb-k1/receipt.json), [manifest](../scb-k1/PUBLIC_RELEASE_MANIFEST.json) | 16-bit fixed-width minimum for 52,704 states; 270:1 benchmark; 52,704 public rank roundtrips; original 318,350 recorded checks. Shared decoder; no universal compression claim. |
+| The Mathematical Boundary of Knowing (Record 026) | [Research page](../../boundary-of-knowing.html) | [Proof](../boundary-of-knowing/PROOF.md), [verifier](../boundary-of-knowing/verify.py), [receipt](../boundary-of-knowing/receipt.json), [manifest](../boundary-of-knowing/PUBLIC_RELEASE_MANIFEST.json) | Exact proper-marginal ambiguity interval, identifiability and optimal estimation; 104,817 tables, 98,298 observation groups, 6,154 ambiguous groups; classical mathematics, no priority claim. |
 
 ## Additional research lines: published examination status or pending original carriers
 
