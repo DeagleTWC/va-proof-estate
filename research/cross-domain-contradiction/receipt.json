@@ -1,0 +1,32 @@
+{
+  "schema": "va-cross-domain-contradiction-integrity/v1",
+  "record": "023-S3",
+  "date": "2026-12-10",
+  "domains": 3,
+  "endpoints": 2,
+  "histories_per_endpoint": 3,
+  "configurations": 262144,
+  "common_witness_equivalence": 262144,
+  "projection_inclusion": 262144,
+  "pairwise_inclusion": 262144,
+  "cover_certificate_equivalence": 262144,
+  "certificate_bound": 262144,
+  "endpoint_cases": 524288,
+  "independent_false_pass_configurations": 147900,
+  "independent_false_pass_endpoints": 178176,
+  "pairwise_false_pass_configurations": 6108,
+  "pairwise_false_pass_endpoints": 6144,
+  "minimum_conflict_size": {
+    "1": 173056,
+    "2": 172032,
+    "3": 6144
+  },
+  "witness_membership_checks": 4718592,
+  "contradictions_to_tested_identities": 0,
+  "controls": {
+    "separate_witnesses_not_joint": true,
+    "pairwise_witnesses_not_joint": true,
+    "three_domain_conflict_bound_sharp": true
+  },
+  "scope": "Abstract finite common-history examination, not authenticated protected NEW K execution or physical validation."
+}

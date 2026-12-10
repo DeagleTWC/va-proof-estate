@@ -569,6 +569,23 @@
           "complete_paths_examined": 2097152,
           "endpoint_only_false_pass_cases": 108071,
           "status": "General finite-history endpoint theorem and exact synthetic examination; supplied invariant predicates and transition relations; no protected native execution or physical validation."
+        },
+        {
+          "id": "cross-domain-contradiction-integrity-2026-12-10",
+          "record": "023-S3",
+          "title": "Cross-Domain Contradiction Integrity",
+          "date": "2026-12-10",
+          "page": "cross-domain-contradiction-integrity.html",
+          "formal_statement": "research/cross-domain-contradiction/PROOF.md",
+          "manifest": "research/cross-domain-contradiction/PUBLIC_RELEASE_MANIFEST.json",
+          "source_module": "research/cross-domain-contradiction/verify.mjs",
+          "receipt": "research/cross-domain-contradiction/receipt.json",
+          "cases": 262144,
+          "endpoint_cases": 524288,
+          "witness_membership_checks": 4718592,
+          "independent_false_pass_configurations": 147900,
+          "pairwise_false_pass_configurations": 6108,
+          "status": "General shared-history theorem, pairwise insufficiency and sharp finite exclusion-cover certificate bound; exhaustive synthetic examination; no protected native execution or physical validation."
         }
       ]
     },
