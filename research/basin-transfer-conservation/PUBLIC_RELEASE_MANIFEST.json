@@ -1,0 +1,57 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "023-S4",
+  "parent_record": "023",
+  "previous_supplements": [
+    "023-S1",
+    "023-S2",
+    "023-S3"
+  ],
+  "edition": "1.0",
+  "date": "2026-12-10",
+  "title": "Conservation of Unresolved Burden Across Basin Transfers",
+  "source": "Basin Elements Exploration — Formalization v1.0, §§4 and 7 (P1–P3); Natural Order public statement; Records 023-S2 and 023-S3",
+  "previous_proof_git_blob_sha1": "f7b1de8a1888555d968d7b322e5e581e6f3deb6f",
+  "files": [
+    {
+      "path": "research/basin-transfer-conservation/PROOF.md",
+      "git_blob_sha1": "7d923f8261caaf64c5f3f605b3c2eb30cccd83c4"
+    },
+    {
+      "path": "research/basin-transfer-conservation/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "5b8fbe30ef34042720f9f4920cd88e9ab22d6649"
+    },
+    {
+      "path": "research/basin-transfer-conservation/SHA256SUMS",
+      "git_blob_sha1": "f6307f76174117b316e3c2299f21c994b5be39bd"
+    },
+    {
+      "path": "research/basin-transfer-conservation/receipt.json",
+      "git_blob_sha1": "bcdbbb666bd6256538d17c281b76123d4aafd686"
+    },
+    {
+      "path": "research/basin-transfer-conservation/verify.mjs",
+      "git_blob_sha1": "3e557d1c40207f74e76b95d21e86213b273c20a1"
+    },
+    {
+      "path": "basin-transfer-conservation.html",
+      "git_blob_sha1": "4fc8ea3e39d434fa812388bf95194119fba5ae63"
+    }
+  ],
+  "cases": 373248,
+  "admitted": 17800,
+  "refused": 355448,
+  "local_balance_checks": 53400,
+  "global_balance_checks": 17800,
+  "subset_balance_checks": 142400,
+  "omitted_credit_controls": 14425,
+  "balanced_misallocation_controls": 17560,
+  "contradictions_observed": 0,
+  "original_package_preserved": true,
+  "sha256_checks_passed": 4,
+  "byte_identical_replay": true,
+  "protected_gen_authenticated": false,
+  "physical_validation": false,
+  "priority_claim": false,
+  "independent_review_attached": false
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "va-basin-transfer-conservation/v1",
+  "record": "023-S4",
+  "date": "2026-12-10",
+  "candidate_cases": 373248,
+  "admitted": 17800,
+  "refused": 355448,
+  "capacity_or_source_refusals": 355448,
+  "local_balance_checks": 53400,
+  "global_balance_checks": 17800,
+  "cut_checks": 142400,
+  "omitted_credit_controls": 14425,
+  "balanced_misallocation_controls": 17560,
+  "contradictions": 0,
+  "scope": "Closed three-basin abstract integer ledger; common additive unit, fixed per-case capacities, source-funded transfers and accounted resolution; not native NEW K execution or physical validation."
+}

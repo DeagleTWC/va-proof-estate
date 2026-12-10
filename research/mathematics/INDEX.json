@@ -586,6 +586,24 @@
           "independent_false_pass_configurations": 147900,
           "pairwise_false_pass_configurations": 6108,
           "status": "General shared-history theorem, pairwise insufficiency and sharp finite exclusion-cover certificate bound; exhaustive synthetic examination; no protected native execution or physical validation."
+        },
+        {
+          "id": "basin-transfer-conservation-2026-12-10",
+          "record": "023-S4",
+          "title": "Conservation of Unresolved Burden Across Basin Transfers",
+          "date": "2026-12-10",
+          "page": "basin-transfer-conservation.html",
+          "formal_statement": "research/basin-transfer-conservation/PROOF.md",
+          "manifest": "research/basin-transfer-conservation/PUBLIC_RELEASE_MANIFEST.json",
+          "source_module": "research/basin-transfer-conservation/verify.mjs",
+          "receipt": "research/basin-transfer-conservation/receipt.json",
+          "cases": 373248,
+          "admitted": 17800,
+          "refused": 355448,
+          "local_balance_checks": 53400,
+          "subset_balance_checks": 142400,
+          "balanced_misallocation_controls": 17560,
+          "status": "Conditional local, subset and global conservation theorem; cumulative resolved custody; global-only insufficiency; exact abstract integer accounting examination; no protected native execution or physical validation."
         }
       ]
     },
