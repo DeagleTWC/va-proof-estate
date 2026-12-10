@@ -7,6 +7,9 @@ on:
       - "proof-estate-manifest.json"
       - "research/**"
       - "publications/the-shift/**"
+      - "proofs/digital-currency/**"
+      - "scripts/validate_static_public_safety.py"
+      - "scripts/test_validate_static_public_safety.py"
       - "*.html"
       - "scripts/verify_recent_publications.py"
       - ".github/workflows/recent-publication-integrity.yml"
@@ -16,6 +19,9 @@ on:
       - "proof-estate-manifest.json"
       - "research/**"
       - "publications/the-shift/**"
+      - "proofs/digital-currency/**"
+      - "scripts/validate_static_public_safety.py"
+      - "scripts/test_validate_static_public_safety.py"
       - "*.html"
       - "scripts/verify_recent_publications.py"
       - ".github/workflows/recent-publication-integrity.yml"
@@ -36,5 +42,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
+      - name: Verify static safety surfaces and negative controls
+        run: |
+          python scripts/validate_static_public_safety.py
+          python scripts/test_validate_static_public_safety.py
       - name: Verify publication custody, negative controls and exact archived receipts
         run: python scripts/verify_recent_publications.py

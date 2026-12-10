@@ -10,7 +10,7 @@
   "files": [
     {
       "path": "the-shift.html",
-      "git_blob_sha1": "cf912879da0b90f88de5906fa8ba4d640d965ac4"
+      "git_blob_sha1": "3d583b72ef699665b37d746f6f0c6ec21fbee564"
     },
     {
       "path": "publications/the-shift/flagship-cover.svg",
@@ -78,7 +78,8 @@
   "homepage": "index.html",
   "navigation": [
     "mathematics.html",
-    "research-publication.html"
+    "research-publication.html",
+    "digital-currency.html"
   ],
   "protected_source_disclosed": false,
   "evidence_promoted": false,
@@ -92,5 +93,6 @@
       "placement": "the-shift.html#law-of-destiny",
       "artwork_added": false
     }
-  ]
+  ],
+  "maintenance_revision": "2026-12-10: direct historical financial evidence link; article text and standing unchanged."
 }

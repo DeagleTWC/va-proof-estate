@@ -65,6 +65,24 @@ def check_bound_files(root, manifest, required):
     return len(paths)
 
 
+def check_digital_currency(root):
+    directory = "proofs/digital-currency/"
+    manifest = read_json(root, directory + "PUBLIC_RELEASE_MANIFEST.json")
+    require(manifest["standing"] == "HISTORICAL_SOURCE_REPORTED",
+            "Digital currency evidence standing changed")
+    for flag in ("new_execution", "original_test_logs_attached",
+                 "independent_reproduction", "production_currency",
+                 "protected_construction_disclosed", "evidence_promoted"):
+        require(manifest[flag] is False, "Unexpected promotion: " + flag)
+    require(manifest["historical_milestone"]["source_private"] is True,
+            "Original source custody changed")
+    check_bound_files(root, manifest, ["digital-currency.html",
+                      directory + "HISTORICAL-TESTNET-RECORD.md"])
+    for path in ("the-shift.html", manifest["navigation"]):
+        require(b'href="digital-currency.html"' in read_bytes(root, path),
+                "Missing digital currency navigation: " + path)
+
+
 def check_home(root):
     manifest = read_json(root, "proof-estate-manifest.json")
     check_digest(read_bytes(root, "index.html"), manifest["currentSiteIndexSHA256"],
@@ -161,6 +179,8 @@ def main():
         unittest.defaultTestLoader.loadTestsFromTestCase(NegativeControls))
     require(result.wasSuccessful(), "Negative-control failure")
     check_home(ROOT)
+    check_digital_currency(ROOT)
+    print("PASS digital currency derivative custody and navigation", flush=True)
     check_bound_files(ROOT, read_json(ROOT, "publications/the-shift/PUBLIC_RELEASE_MANIFEST.json"),
                       ["the-shift.html", "publications/the-shift/ARTICLE.md",
                        "publications/the-shift/THE-LAW-OF-DESTINY.md",

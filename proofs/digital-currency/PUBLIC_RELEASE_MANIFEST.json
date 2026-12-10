@@ -21,9 +21,16 @@
   "protected_construction_disclosed": false,
   "evidence_promoted": false,
   "files": [
-    "digital-currency.html",
-    "proofs/digital-currency/HISTORICAL-TESTNET-RECORD.md"
+    {
+      "path": "digital-currency.html",
+      "git_blob_sha1": "a2f853c32ae8d613cd9694953139d5cfac58b36d"
+    },
+    {
+      "path": "proofs/digital-currency/HISTORICAL-TESTNET-RECORD.md",
+      "git_blob_sha1": "47162b4763de73b10ee1483b0b2a94818a485165"
+    }
   ],
   "navigation": "research-publication.html",
-  "source_custody": "Original preserved privately; public V.A. branding corrected."
+  "source_custody": "Original preserved privately; public V.A. branding corrected.",
+  "maintenance_revision": "1.1 — 2026-12-10: public derivative hashes and direct navigation; no change to historical evidence."
 }
