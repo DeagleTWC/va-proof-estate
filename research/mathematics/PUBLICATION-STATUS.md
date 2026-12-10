@@ -1,6 +1,6 @@
 # Mathematics publication coverage — V.A. Proof Estate
 
-**Public navigation record · updated 5 December 2026**
+**Public navigation record · updated 10 December 2026**
 
 This file tracks **what has been indexed for public reading in this repository**. It is not an examination of the private scientific estate, a regrading of an existing mathematical result, or a new prerequisite for completed research.
 
@@ -52,6 +52,8 @@ This file tracks **what has been indexed for public reading in this repository**
 | Consequence Formation Uniqueness (023-S5) | [Research page](../../consequence-formation-uniqueness.html) | [Proof](../consequence-formation-uniqueness/PROOF.md), [verifier](../consequence-formation-uniqueness/verify.mjs), [receipt](../consequence-formation-uniqueness/receipt.json), [manifest](../consequence-formation-uniqueness/PUBLIC_RELEASE_MANIFEST.json) | Well-founded outcome uniqueness theorem; 1,244,160 starting-state cases; 20,952 initial-branch false passes. |
 
 | Fourier Phase Action (Record 024) | [Research page](../../fourier-phase-action.html) | [Proof](../fourier-phase-action/PROOF.md), [verifier](../fourier-phase-action/verify.mjs), [receipt](../fourier-phase-action/receipt.json), [manifest](../fourier-phase-action/PUBLIC_RELEASE_MANIFEST.json) | Uniform action and strong subsequence convergence; global weak solution; 9 exact checks; no unrestricted regularity. |
+
+| SCB-K1 — Safe Compression Bound (Record 025) | [Research page](../../scb-k1.html) | [Proof](../scb-k1/PROOF.md), [verifier](../scb-k1/verify.py), [receipt](../scb-k1/receipt.json), [manifest](../scb-k1/PUBLIC_RELEASE_MANIFEST.json) | 16-bit fixed-width minimum for 52,704 states; 270:1 benchmark; 52,704 public rank roundtrips; original 318,350 recorded checks. Shared decoder; no universal compression claim. |
 
 ## Additional research lines: published examination status or pending original carriers
 
