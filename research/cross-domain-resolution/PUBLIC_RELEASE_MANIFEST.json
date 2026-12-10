@@ -27,7 +27,7 @@
     },
     {
       "path": "cross-domain-resolution.html",
-      "git_blob_sha1": "185b75250e2db6566b28ab2c517df41ad54ce1e4"
+      "git_blob_sha1": "942238dc13deab10a114b6561a1ebef95d8fe3d1"
     }
   ],
   "cases": 65536,
@@ -36,5 +36,15 @@
   "protected_gen_authenticated": false,
   "physical_validation": false,
   "priority_claim": false,
-  "independent_review_attached": false
+  "independent_review_attached": false,
+  "editorial_page_revisions": [
+    {
+      "path": "cross-domain-resolution.html",
+      "original_git_blob_sha1": "185b75250e2db6566b28ab2c517df41ad54ce1e4",
+      "current_git_blob_sha1": "942238dc13deab10a114b6561a1ebef95d8fe3d1",
+      "verified_at_commit": "a7a9c2fe30052a8d3595b804930eaf6eb95a41a7",
+      "date": "2026-12-10",
+      "change": "Added next-examination navigation to Record 023-S2 only; exact source diff verified. Mathematical proof, verifier and receipt unchanged."
+    }
+  ]
 }
