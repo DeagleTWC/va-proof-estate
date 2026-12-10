@@ -110,6 +110,20 @@ These are not four independent technologies.
 
 They are connected expressions of one governing research foundation.
 
+### THE LAW OF DESTINY
+
+> He who holds the words holds the truth.
+>
+> He who holds the truth holds the destiny.
+>
+> Destiny may not always be what is expected, but it is always what is allowed.
+
+— Terry Allen Snyder
+
+Foundational philosophical statement · 10 December 2026
+
+[Written source](THE-LAW-OF-DESTINY.md)
+
 [Lawful Continuance proof](../../lawful-continuance-research.html)
 
 ## THE MATHEMATICAL EVIDENCE

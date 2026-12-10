@@ -1,7 +1,7 @@
 {
   "schema": "va-public-editorial-release/v1",
   "title": "The Shift — One Governing Foundation",
-  "edition": "1.0",
+  "edition": "1.1",
   "date": "2026-12-10",
   "author": "Terry Allen Snyder",
   "status": "Flagship editorial introduction; no change to evidence standing",
@@ -10,7 +10,7 @@
   "files": [
     {
       "path": "the-shift.html",
-      "git_blob_sha1": "7dda34c3a29a0216affbce160daffc725205a7ce"
+      "git_blob_sha1": "cf912879da0b90f88de5906fa8ba4d640d965ac4"
     },
     {
       "path": "publications/the-shift/flagship-cover.svg",
@@ -18,7 +18,11 @@
     },
     {
       "path": "publications/the-shift/ARTICLE.md",
-      "git_blob_sha1": "b9b8d5a0876e15fc46e2fc6efdb162511da50279"
+      "git_blob_sha1": "6aa818391e1cc3da835858737f956a8bb1e10d4f"
+    },
+    {
+      "path": "publications/the-shift/THE-LAW-OF-DESTINY.md",
+      "git_blob_sha1": "8e59d479622cec620ab4262b0da1de3c25ef87ac"
     }
   ],
   "record_links": [
@@ -77,5 +81,16 @@
     "research-publication.html"
   ],
   "protected_source_disclosed": false,
-  "evidence_promoted": false
+  "evidence_promoted": false,
+  "editorial_additions": [
+    {
+      "date": "2026-12-10",
+      "title": "The Law of Destiny",
+      "author": "Terry Allen Snyder",
+      "kind": "Foundational philosophical statement",
+      "source": "publications/the-shift/THE-LAW-OF-DESTINY.md",
+      "placement": "the-shift.html#law-of-destiny",
+      "artwork_added": false
+    }
+  ]
 }
