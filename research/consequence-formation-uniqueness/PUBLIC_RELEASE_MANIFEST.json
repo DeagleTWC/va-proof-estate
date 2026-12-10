@@ -1,0 +1,61 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "023-S5",
+  "parent_record": "023",
+  "previous_supplements": [
+    "023-S1",
+    "023-S2",
+    "023-S3",
+    "023-S4"
+  ],
+  "edition": "1.0",
+  "date": "2026-12-10",
+  "title": "Consequence Formation Uniqueness",
+  "source": "Public mathematical extension of Records 023-S1 through 023-S4; well-founded induction and classical confluence context",
+  "previous_proof_git_blob_sha1": "7d923f8261caaf64c5f3f605b3c2eb30cccd83c4",
+  "files": [
+    {
+      "path": "research/consequence-formation-uniqueness/PROOF.md",
+      "git_blob_sha1": "43b9234396cfcf22016d2d763e7f2c62b4f002d1"
+    },
+    {
+      "path": "research/consequence-formation-uniqueness/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "671b697710a9e2fa22f86c508065eac6d9ad7f4b"
+    },
+    {
+      "path": "research/consequence-formation-uniqueness/verify.mjs",
+      "git_blob_sha1": "42e0d577aed4552137e8e14a6440c99c53ff4e21"
+    },
+    {
+      "path": "research/consequence-formation-uniqueness/receipt.json",
+      "git_blob_sha1": "8f2ecaad7bd595adc4c1c566f5b1fd3ff9638096"
+    },
+    {
+      "path": "research/consequence-formation-uniqueness/SHA256SUMS",
+      "git_blob_sha1": "b3c613b42edb847b4e401cdd1852aaaea23b368d"
+    },
+    {
+      "path": "consequence-formation-uniqueness.html",
+      "git_blob_sha1": "ec07a5668b31b50dea849ed43d7097c38a77987b"
+    }
+  ],
+  "graphs": 1024,
+  "label_configurations": 248832,
+  "start_cases": 1244160,
+  "terminal_paths_examined": 1881792,
+  "unique_success": 735828,
+  "refusal_only": 367914,
+  "ambiguous_outcome": 140418,
+  "mixed_refusal_and_success": 94854,
+  "multiple_histories_same_success": 158136,
+  "distinct_terminal_states_same_success": 43116,
+  "root_only_false_pass": 20952,
+  "contradictions_observed": 0,
+  "original_package_preserved": true,
+  "sha256_checks_passed": 4,
+  "byte_identical_replay": true,
+  "protected_gen_authenticated": false,
+  "physical_validation": false,
+  "priority_claim": false,
+  "independent_review_attached": false
+}

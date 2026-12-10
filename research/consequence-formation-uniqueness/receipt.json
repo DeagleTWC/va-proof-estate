@@ -1,0 +1,115 @@
+{
+  "schema": "va-consequence-formation-uniqueness/v1",
+  "record": "023-S5",
+  "date": "2026-12-10",
+  "graphs": 1024,
+  "label_configurations": 248832,
+  "start_cases": 1244160,
+  "exact_outcome_equivalence": 1244160,
+  "local_to_global_equivalence": 1244160,
+  "successful_uniqueness_equivalence": 1244160,
+  "join_sufficient_checks": 1039068,
+  "unique_success": 735828,
+  "refusal_only": 367914,
+  "ambiguous_outcome": 140418,
+  "mixed_refusal_and_success": 94854,
+  "multiple_histories_same_success": 158136,
+  "distinct_terminal_states_same_success": 43116,
+  "root_only_false_pass": 20952,
+  "terminal_paths_examined": 1881792,
+  "contradictions_to_tested_identities": 0,
+  "controls": [
+    {
+      "name": "distinct_terminal_states_same_consequence",
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "observed": [
+        1
+      ]
+    },
+    {
+      "name": "distinct_consequences",
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "observed": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "refusal_and_success",
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "observed": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "root_overlap_not_enough",
+      "paths": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "observed": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "joined_history_diamond",
+      "paths": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "observed": [
+        1
+      ]
+    }
+  ],
+  "scope": "All forward-edge graphs on five ordered states; all three labels per state, read only at terminals. Abstract well-founded outcome model, refusal is a separate terminal label. No protected native execution or physical validation."
+}
