@@ -1,0 +1,28 @@
+{
+  "schema": "va-dimensional-invariant-continuity/v1",
+  "record": "023-S6",
+  "date": "2026-12-10",
+  "configurations": 279936,
+  "completion_candidates_examined": 8957952,
+  "exact_completion_count": 279936,
+  "existence_equivalence": 279936,
+  "uniqueness_equivalence": 279936,
+  "consistent_configurations": 17352,
+  "inconsistent_configurations": 262584,
+  "unique_completions": 13968,
+  "multiple_completions": 3384,
+  "first_map_obstruction": 180144,
+  "additional_composite_obstruction": 44064,
+  "endpoint_only_false_pass": 38376,
+  "valid_completion_assignments": 20736,
+  "contradictions_to_tested_identities": 0,
+  "controls": {
+    "many_to_one_compatible": 1,
+    "many_to_one_conflict": 0,
+    "intermediate_anchor_conflict": 0,
+    "unanchored_component": 2,
+    "relation_not_function": 1,
+    "transitive_conflict": 0
+  },
+  "scope": "Abstract finite sets of sizes 4, 3, 2; all total maps, binary source labels and partial intermediate anchors; no physical dimension reduction, protected native execution or physical validation asserted."
+}
