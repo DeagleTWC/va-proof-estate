@@ -1,0 +1,14 @@
+{
+  "family_size": 52704,
+  "fixed_width_minimum": 16,
+  "fixture_packet": "0000100001011000",
+  "fixture_sha256": "acce1fe8c30e58fdb1c10058bb0d376b69f589d5e1cf5b07c81ba2f2964886ca",
+  "framed_minimax_width": 15,
+  "phases": 183,
+  "rank_roundtrips": 52704,
+  "rank_trace_sha256": "41c347e808c88aad8184c90df4017fd153db91289f9ba57348a0bf9fa8c4d3e5",
+  "raw_bits": 4320,
+  "schema": "scb-k1-public-fixed-family-v1",
+  "templates": 288,
+  "unused_rank_rejections": 12832
+}
