@@ -1,6 +1,6 @@
 {
   "schema": "deagle-mathematics-index/v1",
-  "updated": "2026-12-05",
+  "updated": "2026-12-10",
   "owner": "Terry Allen Snyder",
   "entries": [
     {
@@ -539,7 +539,23 @@
       "observed_checks": 12,
       "fixed_snapshot_cases": 4096,
       "changed_snapshot_cases": 4096,
-      "status": "Source equation (15): fixed admissible intersection and idempotence, additional characterization and changed-snapshot theorems. Capacity nonaggregation; reference replay separate; no physical or protected GEN claim."
+      "status": "Source equation (15): fixed admissible intersection and idempotence, additional characterization and changed-snapshot theorems. Capacity nonaggregation; reference replay separate; no physical or protected GEN claim.",
+      "supplements": [
+        {
+          "id": "cross-domain-resolution-2026-12-10",
+          "record": "023-S1",
+          "title": "Cross-Domain Resolution — Unification Without Dimensional Reduction",
+          "date": "2026-12-10",
+          "page": "cross-domain-resolution.html",
+          "formal_statement": "research/cross-domain-resolution/PROOF.md",
+          "manifest": "research/cross-domain-resolution/PUBLIC_RELEASE_MANIFEST.json",
+          "source_module": "research/cross-domain-resolution/verify.mjs",
+          "receipt": "research/cross-domain-resolution/receipt.json",
+          "cases": 65536,
+          "order_evaluations": 393216,
+          "status": "General finite fixed-mask intersection theorem with distinct domain spaces; exact finite examination; no protected native execution or physical unification proof."
+        }
+      ]
     },
     {
       "id": "fourier-phase-action-2026-12-05",

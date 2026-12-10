@@ -1,0 +1,42 @@
+{
+  "schema": "va-cross-domain-resolution/v1",
+  "record": "023-S1",
+  "date": "2026-12-10",
+  "candidate_atoms": 4,
+  "domain_masks": 3,
+  "cases": 65536,
+  "consistent": 65536,
+  "order_independent": 65536,
+  "repeated_resolution_stable": 65536,
+  "order_evaluations": 393216,
+  "distinct_three_mask_cases": 53760,
+  "contradictions_observed": 0,
+  "controls": {
+    "distinct_domains": {
+      "candidate_mask": 15,
+      "domain_masks": [
+        7,
+        11,
+        13
+      ],
+      "result": 1
+    },
+    "changed_conditions": {
+      "candidate_mask": 3,
+      "old_masks": [
+        1,
+        3,
+        3
+      ],
+      "new_masks": [
+        2,
+        3,
+        3
+      ],
+      "old_result": 1,
+      "new_result": 2,
+      "old_survivors_only": 0
+    }
+  },
+  "scope": "Public-safe finite set examination of Record 023 equation (15); no protected NEW K execution or physical unification proof."
+}

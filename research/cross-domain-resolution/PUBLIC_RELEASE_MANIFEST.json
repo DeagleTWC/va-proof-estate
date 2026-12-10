@@ -1,0 +1,40 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "023-S1",
+  "parent_record": "023",
+  "edition": "1.0",
+  "date": "2026-12-10",
+  "title": "Cross-Domain Resolution — Unification Without Dimensional Reduction",
+  "source": "Record 023 equation (15); 4 November 2026 Consolidated Three-Dimensional Harmonic–Heat Formalization, §7",
+  "parent_proof_git_blob_sha1": "0fdc07580dfba0c82506efda043f3d4c9f301615",
+  "private_source_sha256": "8423a98d2ec32dc250d5fa3672423dc085d3832c57df73742cd670962c350df0",
+  "files": [
+    {
+      "path": "research/cross-domain-resolution/PROOF.md",
+      "git_blob_sha1": "45125af39dd72fb31799f3d0eb02bf9d6ed84d4c"
+    },
+    {
+      "path": "research/cross-domain-resolution/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "9e4756b7c4fcc16f25f22226dd0c13d88a5858c3"
+    },
+    {
+      "path": "research/cross-domain-resolution/verify.mjs",
+      "git_blob_sha1": "c9e7b8e8ea54757b5bb1abb660745a2621bcebc1"
+    },
+    {
+      "path": "research/cross-domain-resolution/receipt.json",
+      "git_blob_sha1": "f193e1e6783c8b4f47edfb7dc4fe812b1b4ba77d"
+    },
+    {
+      "path": "cross-domain-resolution.html",
+      "git_blob_sha1": "185b75250e2db6566b28ab2c517df41ad54ce1e4"
+    }
+  ],
+  "cases": 65536,
+  "order_evaluations": 393216,
+  "contradictions_observed": 0,
+  "protected_gen_authenticated": false,
+  "physical_validation": false,
+  "priority_claim": false,
+  "independent_review_attached": false
+}
