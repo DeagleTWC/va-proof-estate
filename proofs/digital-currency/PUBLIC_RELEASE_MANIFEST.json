@@ -1,0 +1,29 @@
+{
+  "schema": "va-historical-public-release/v1",
+  "title": "V.A. — Digital Currency Infrastructure",
+  "edition": "1.0",
+  "published": "2026-12-10",
+  "historical_milestone": {
+    "month": "2026-06",
+    "version": "0.3.1",
+    "source_pages": 7,
+    "source_library_record_date": "2026-06-20",
+    "source_private": true,
+    "reported_passing_tests": 261,
+    "reported_nodes": 2,
+    "demonstration_testnet_units": 1
+  },
+  "standing": "HISTORICAL_SOURCE_REPORTED",
+  "new_execution": false,
+  "original_test_logs_attached": false,
+  "independent_reproduction": false,
+  "production_currency": false,
+  "protected_construction_disclosed": false,
+  "evidence_promoted": false,
+  "files": [
+    "digital-currency.html",
+    "proofs/digital-currency/HISTORICAL-TESTNET-RECORD.md"
+  ],
+  "navigation": "research-publication.html",
+  "source_custody": "Original preserved privately; public V.A. branding corrected."
+}
