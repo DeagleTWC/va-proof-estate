@@ -1,0 +1,81 @@
+{
+  "schema": "va-public-editorial-release/v1",
+  "title": "The Shift — One Governing Foundation",
+  "edition": "1.0",
+  "date": "2026-12-10",
+  "author": "Terry Allen Snyder",
+  "status": "Flagship editorial introduction; no change to evidence standing",
+  "article_source": "Approved LinkedIn article, adapted for web navigation and scoped operational-history attribution",
+  "cover": "Responsive SVG web adaptation of generated flagship cover; original raster not transferred",
+  "files": [
+    {
+      "path": "the-shift.html",
+      "git_blob_sha1": "7dda34c3a29a0216affbce160daffc725205a7ce"
+    },
+    {
+      "path": "publications/the-shift/flagship-cover.svg",
+      "git_blob_sha1": "a6fa22358c0d9a90e9103ba3cafe34eba0f5f097"
+    },
+    {
+      "path": "publications/the-shift/ARTICLE.md",
+      "git_blob_sha1": "b9b8d5a0876e15fc46e2fc6efdb162511da50279"
+    }
+  ],
+  "record_links": [
+    {
+      "record": "023-S1",
+      "title": "Cross-Domain Resolution",
+      "page": "cross-domain-resolution.html",
+      "proof": "research/cross-domain-resolution/PROOF.md",
+      "receipt": "research/cross-domain-resolution/receipt.json",
+      "manifest": "research/cross-domain-resolution/PUBLIC_RELEASE_MANIFEST.json"
+    },
+    {
+      "record": "023-S2",
+      "title": "Lawful Continuance Across Changing Conditions",
+      "page": "lawful-continuance-research.html",
+      "proof": "research/lawful-continuance/PROOF.md",
+      "receipt": "research/lawful-continuance/receipt.json",
+      "manifest": "research/lawful-continuance/PUBLIC_RELEASE_MANIFEST.json"
+    },
+    {
+      "record": "023-S3",
+      "title": "Cross-Domain Contradiction Integrity",
+      "page": "cross-domain-contradiction-integrity.html",
+      "proof": "research/cross-domain-contradiction/PROOF.md",
+      "receipt": "research/cross-domain-contradiction/receipt.json",
+      "manifest": "research/cross-domain-contradiction/PUBLIC_RELEASE_MANIFEST.json"
+    },
+    {
+      "record": "023-S4",
+      "title": "Conservation of Unresolved Burden Across Basin Transfers",
+      "page": "basin-transfer-conservation.html",
+      "proof": "research/basin-transfer-conservation/PROOF.md",
+      "receipt": "research/basin-transfer-conservation/receipt.json",
+      "manifest": "research/basin-transfer-conservation/PUBLIC_RELEASE_MANIFEST.json"
+    },
+    {
+      "record": "023-S5",
+      "title": "Consequence Formation Uniqueness",
+      "page": "consequence-formation-uniqueness.html",
+      "proof": "research/consequence-formation-uniqueness/PROOF.md",
+      "receipt": "research/consequence-formation-uniqueness/receipt.json",
+      "manifest": "research/consequence-formation-uniqueness/PUBLIC_RELEASE_MANIFEST.json"
+    },
+    {
+      "record": "023-S6",
+      "title": "Dimensional Invariant Continuity",
+      "page": "dimensional-invariant-continuity.html",
+      "proof": "research/dimensional-invariant-continuity/PROOF.md",
+      "receipt": "research/dimensional-invariant-continuity/receipt.json",
+      "manifest": "research/dimensional-invariant-continuity/PUBLIC_RELEASE_MANIFEST.json"
+    }
+  ],
+  "homepage": "index.html",
+  "navigation": [
+    "mathematics.html",
+    "research-publication.html"
+  ],
+  "protected_source_disclosed": false,
+  "evidence_promoted": false
+}
