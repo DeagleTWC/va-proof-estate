@@ -640,6 +640,23 @@
       "lattice_points_examined": 68920,
       "mode_cases": 768,
       "status": "Source Theorems 6.1–6.2 and Remark 6.3: cutoff-independent action, strong space-time Galerkin subsequence convergence, global weak solution and dissipation limitation. No unrestricted regularity or protected GEN authentication."
+    },
+    {
+      "id": "scb-k1-2026-12-10",
+      "catalog_number": "025",
+      "index_kind": "published_mathematical_research",
+      "title": "SCB-K1 — Safe Compression Bound",
+      "record": "scb-k1.html",
+      "formal_statement": "research/scb-k1/PROOF.md",
+      "manifest": "research/scb-k1/PUBLIC_RELEASE_MANIFEST.json",
+      "source_module": "research/scb-k1/verify.py",
+      "receipt": "research/scb-k1/receipt.json",
+      "date": "2026-12-10",
+      "family_size": 52704,
+      "fixed_width_minimum": 16,
+      "public_rank_roundtrips": 52704,
+      "source_recorded_checks": 318350,
+      "status": "Exact fixed-width capacity closure for declared family; 4,320 to 16 bits, 270:1, under shared decoder. No universal compression or protected native execution claim."
     }
   ],
   "release_correction": "Prior 28-page draft record superseded before public PDF upload; that draft contained native mathematical sections and was not published on Deagle.",
