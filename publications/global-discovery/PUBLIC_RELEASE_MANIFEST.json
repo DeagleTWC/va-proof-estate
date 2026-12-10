@@ -1,7 +1,7 @@
 {
   "schema": "va-public-educational-exhibition/v1",
   "title": "Global Discovery Exhibition",
-  "edition": "1.0",
+  "edition": "1.1",
   "date": "2026-12-10",
   "languages": [
     "en",
@@ -9,23 +9,31 @@
     "fr",
     "pt"
   ],
-  "translation_scope": "Editorial titles, summaries, control labels, result labels and metric descriptions; English original evidence, formulas and some navigation labels.",
+  "translation_scope": "Editorial titles, explanations, outcome messages, controls, metric descriptions, and selected navigation in four languages. Original proofs and some interface notation retain English.",
   "files": [
     {
       "path": "global-discovery.html",
-      "git_blob_sha1": "dc50fb3d6acfd5db1f59d8e5b6921b20725d3363"
+      "git_blob_sha1": "96719cddf1121af41aba2b889891d43ffcec4dad"
     },
     {
       "path": "global-discovery.css",
-      "git_blob_sha1": "30e78e468d9ea0cb426917b533a2953a52071da6"
+      "git_blob_sha1": "da1e7f8cd6b689208ba6536e981c33bb3e798948"
     },
     {
       "path": "global-discovery.js",
-      "git_blob_sha1": "1b4d7d6936323e8fddf741bab7b09ad500fe46ef"
+      "git_blob_sha1": "74df7a49458c1471d08469278b0add123c642a88"
+    },
+    {
+      "path": "scripts/test_global_discovery_browser.mjs",
+      "git_blob_sha1": "ad80f9bd05c7a90a06d30ebaa17e0d83852a39ea"
+    },
+    {
+      "path": ".github/workflows/global-discovery-browser.yml",
+      "git_blob_sha1": "61ed29531513951339e5eb9da525204e1b7e5f9c"
     },
     {
       "path": "publications/global-discovery/README.md",
-      "git_blob_sha1": "468edd971b587525d98fa9d6d7335ebd161fb81d"
+      "git_blob_sha1": "8aeabd7c4ff2656d249b4d3a755c8118e5274681"
     }
   ],
   "exhibits": [
@@ -104,5 +112,36 @@
   "evidence_promoted": false,
   "protected_source_disclosed": false,
   "native_execution": false,
-  "physical_validation": false
+  "physical_validation": false,
+  "previous_edition": {
+    "edition": "1.0",
+    "commit": "43947722fc90cdcfe3374e613e92527ecded85af",
+    "files": [
+      {
+        "path": "global-discovery.html",
+        "git_blob_sha1": "dc50fb3d6acfd5db1f59d8e5b6921b20725d3363"
+      },
+      {
+        "path": "global-discovery.css",
+        "git_blob_sha1": "30e78e468d9ea0cb426917b533a2953a52071da6"
+      },
+      {
+        "path": "global-discovery.js",
+        "git_blob_sha1": "1b4d7d6936323e8fddf741bab7b09ad500fe46ef"
+      },
+      {
+        "path": "publications/global-discovery/README.md",
+        "git_blob_sha1": "468edd971b587525d98fa9d6d7335ebd161fb81d"
+      }
+    ]
+  },
+  "revision": {
+    "date": "2026-12-10",
+    "scope": "Educational usability, accessibility, exact share-state links, parity visualization, localized explanations and browser QA; no change to scientific carriers.",
+    "preset_controls": 22,
+    "localized_outcome_strings": 72,
+    "automated_browser_test": "scripts/test_global_discovery_browser.mjs",
+    "browser_workflow": ".github/workflows/global-discovery-browser.yml",
+    "browser_result": "Verify against exact commit in GitHub Actions; configuration alone is not a pass."
+  }
 }

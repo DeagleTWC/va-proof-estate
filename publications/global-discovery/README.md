@@ -6,6 +6,8 @@ Ten results. One invitation.
 
 10 December 2026 · English, Spanish, French and Portuguese editorial summaries. Educational models only; no new evidence-standing claim.
 
+Edition 1.1 adds a joint-distribution visualization and all three pair marginals, 22 named presets, resets, translated result explanations, and exact share links carrying language and selected value. The model tests reject out-of-range or malformed share values. Real Chromium QA is defined in the linked repository workflow. Original mathematical sources remain unchanged.
+
 ## 1. Can every part agree while the whole differs?
 
 Record 026 · 104,817 probability tables
