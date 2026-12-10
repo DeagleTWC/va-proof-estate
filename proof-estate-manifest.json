@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "23025999a80ce9cdd47cb200b9e2b68ce7d8fed3efcec4bf164245160be2a9af",
+  "currentSiteIndexSHA256": "03d664319f7d29d81a9fc89df1ee94752795538ac475e685c114d16fecd3d095",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -421,11 +421,11 @@
   "libraryPublicReleasesCount": 9,
   "currentSiteIndexChecksumReconciliation": {
     "date": "2026-12-10",
-    "previousDeclaredMutableIndexSHA256": "2214e4caf509b8c043ed11740f2a98a298a77829b604bf09cd2dfaf2dc0bc138",
-    "verifiedCurrentIndexSourceCommit": "64bf979d0c809f9b778bcd1f1b521a4d4b490124",
-    "verifiedCurrentIndexBlob": "021cbb82994a1b375057a427a379e7736c9d1ffe",
-    "reason": "Reconcile mutable homepage digest after flagship and Record 026 navigation updates. Exact same index blob measured by GitHub Actions job 149515683750; sealed historical release identity remains unchanged.",
-    "observation": "https://github.com/DeagleTWC/va-proof-estate/actions/runs/48648094114/job/149515683750"
+    "previousDeclaredMutableIndexSHA256": "23025999a80ce9cdd47cb200b9e2b68ce7d8fed3efcec4bf164245160be2a9af",
+    "verifiedCurrentIndexBlob": "2a082b6dee20b4aae133b5fba071dbfd95c34409",
+    "verifiedCurrentIndexSourceCommit": "307adfeaf0442eb49ffc65daba7b3e3fc7ff4f51",
+    "sourceCommitRole": "parent before atomic update; new homepage identified by blob",
+    "reason": "Global Discovery Exhibition navigation added. Homepage SHA-256 computed from exact proposed bytes after independently matching previous digest. Original sealed release identity unchanged."
   },
   "discoveryStewardshipInvitation": {
     "date": "2026-12-06",

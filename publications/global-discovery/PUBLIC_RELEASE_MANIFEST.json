@@ -1,0 +1,108 @@
+{
+  "schema": "va-public-educational-exhibition/v1",
+  "title": "Global Discovery Exhibition",
+  "edition": "1.0",
+  "date": "2026-12-10",
+  "languages": [
+    "en",
+    "es",
+    "fr",
+    "pt"
+  ],
+  "translation_scope": "Editorial titles, summaries, control labels, result labels and metric descriptions; English original evidence, formulas and some navigation labels.",
+  "files": [
+    {
+      "path": "global-discovery.html",
+      "git_blob_sha1": "dc50fb3d6acfd5db1f59d8e5b6921b20725d3363"
+    },
+    {
+      "path": "global-discovery.css",
+      "git_blob_sha1": "30e78e468d9ea0cb426917b533a2953a52071da6"
+    },
+    {
+      "path": "global-discovery.js",
+      "git_blob_sha1": "1b4d7d6936323e8fddf741bab7b09ad500fe46ef"
+    },
+    {
+      "path": "publications/global-discovery/README.md",
+      "git_blob_sha1": "468edd971b587525d98fa9d6d7335ebd161fb81d"
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "parity",
+      "record": "026",
+      "record_page": "boundary-of-knowing.html",
+      "proof": "research/boundary-of-knowing/PROOF.md",
+      "receipt": "research/boundary-of-knowing/receipt.json"
+    },
+    {
+      "id": "compression",
+      "record": "025",
+      "record_page": "scb-k1.html",
+      "proof": "research/scb-k1/PROOF.md",
+      "receipt": "research/scb-k1/receipt.json"
+    },
+    {
+      "id": "intersection",
+      "record": "023-S1",
+      "record_page": "cross-domain-resolution.html",
+      "proof": "research/cross-domain-resolution/PROOF.md",
+      "receipt": "research/cross-domain-resolution/receipt.json"
+    },
+    {
+      "id": "continuance",
+      "record": "023-S2",
+      "record_page": "lawful-continuance-research.html",
+      "proof": "research/lawful-continuance/PROOF.md",
+      "receipt": "research/lawful-continuance/receipt.json"
+    },
+    {
+      "id": "common-witness",
+      "record": "023-S3",
+      "record_page": "cross-domain-contradiction-integrity.html",
+      "proof": "research/cross-domain-contradiction/PROOF.md",
+      "receipt": "research/cross-domain-contradiction/receipt.json"
+    },
+    {
+      "id": "conservation",
+      "record": "023-S4",
+      "record_page": "basin-transfer-conservation.html",
+      "proof": "research/basin-transfer-conservation/PROOF.md",
+      "receipt": "research/basin-transfer-conservation/receipt.json"
+    },
+    {
+      "id": "unique-outcome",
+      "record": "023-S5",
+      "record_page": "consequence-formation-uniqueness.html",
+      "proof": "research/consequence-formation-uniqueness/PROOF.md",
+      "receipt": "research/consequence-formation-uniqueness/receipt.json"
+    },
+    {
+      "id": "invariant",
+      "record": "023-S6",
+      "record_page": "dimensional-invariant-continuity.html",
+      "proof": "research/dimensional-invariant-continuity/PROOF.md",
+      "receipt": "research/dimensional-invariant-continuity/receipt.json"
+    },
+    {
+      "id": "termination",
+      "record": "015",
+      "record_page": "finite-termination.html",
+      "proof": "research/finite-termination/PROOF.md",
+      "receipt": "research/finite-termination/receipt.json"
+    },
+    {
+      "id": "zero-boundary",
+      "record": "021",
+      "record_page": "carryability-boundary.html",
+      "proof": "research/carryability-boundary/PROOF.md",
+      "receipt": "research/carryability-boundary/receipt.json"
+    }
+  ],
+  "scope": "Educational models of published mathematics; no new priority or scientific proof claim",
+  "evidence_promoted": false,
+  "protected_source_disclosed": false,
+  "native_execution": false,
+  "physical_validation": false
+}

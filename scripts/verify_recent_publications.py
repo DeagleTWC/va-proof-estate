@@ -83,6 +83,33 @@ def check_digital_currency(root):
                 "Missing digital currency navigation: " + path)
 
 
+def check_global_discovery(root):
+    directory = "publications/global-discovery"
+    m = read_json(root, directory + "/PUBLIC_RELEASE_MANIFEST.json")
+    check_bound_files(root, m, ["global-discovery.html", "global-discovery.css",
+                      "global-discovery.js", directory + "/README.md"])
+    require(m["languages"] == ["en", "es", "fr", "pt"], "Exhibition languages")
+    for flag in ("evidence_promoted", "protected_source_disclosed",
+                 "native_execution", "physical_validation"):
+        require(m[flag] is False, "Exhibition scope changed: " + flag)
+    exhibits = m["exhibits"]
+    require(len(exhibits) == 10 and len({e["id"] for e in exhibits}) == 10,
+            "Exhibition count or duplicate ID")
+    page = read_bytes(root, "global-discovery.html")
+    for exhibit in exhibits:
+        require(('id="' + exhibit["id"] + '"').encode() in page, "Missing exhibit")
+        for role in ("record_page", "proof", "receipt"):
+            path = exhibit[role]
+            read_bytes(root, path)
+            require(('href="' + path + '"').encode() in page, "Missing evidence link")
+    for path in ("index.html", "discover.html", "research-publication.html"):
+        require(b'href="global-discovery.html"' in read_bytes(root, path),
+                "Missing exhibition navigation: " + path)
+    subprocess.run(["node", "--check", str(root / "global-discovery.js")], check=True)
+    subprocess.run(["node", str(root / "global-discovery.js")], check=True, timeout=60)
+    print("PASS global discovery exhibition custody, models and translations", flush=True)
+
+
 def check_home(root):
     manifest = read_json(root, "proof-estate-manifest.json")
     check_digest(read_bytes(root, "index.html"), manifest["currentSiteIndexSHA256"],
@@ -179,6 +206,7 @@ def main():
         unittest.defaultTestLoader.loadTestsFromTestCase(NegativeControls))
     require(result.wasSuccessful(), "Negative-control failure")
     check_home(ROOT)
+    check_global_discovery(ROOT)
     check_digital_currency(ROOT)
     print("PASS digital currency derivative custody and navigation", flush=True)
     check_bound_files(ROOT, read_json(ROOT, "publications/the-shift/PUBLIC_RELEASE_MANIFEST.json"),
