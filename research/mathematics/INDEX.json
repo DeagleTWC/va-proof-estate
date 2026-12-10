@@ -554,6 +554,21 @@
           "cases": 65536,
           "order_evaluations": 393216,
           "status": "General finite fixed-mask intersection theorem with distinct domain spaces; exact finite examination; no protected native execution or physical unification proof."
+        },
+        {
+          "id": "lawful-continuance-2026-12-10",
+          "record": "023-S2",
+          "title": "Lawful Continuance Across Changing Conditions",
+          "date": "2026-12-10",
+          "page": "lawful-continuance-research.html",
+          "formal_statement": "research/lawful-continuance/PROOF.md",
+          "manifest": "research/lawful-continuance/PUBLIC_RELEASE_MANIFEST.json",
+          "source_module": "research/lawful-continuance/verify.mjs",
+          "receipt": "research/lawful-continuance/receipt.json",
+          "cases": 262144,
+          "complete_paths_examined": 2097152,
+          "endpoint_only_false_pass_cases": 108071,
+          "status": "General finite-history endpoint theorem and exact synthetic examination; supplied invariant predicates and transition relations; no protected native execution or physical validation."
         }
       ]
     },

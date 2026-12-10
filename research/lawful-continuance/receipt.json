@@ -1,0 +1,21 @@
+{
+  "schema": "va-lawful-continuance/v1",
+  "record": "023-S2",
+  "date": "2026-12-10",
+  "cases": 262144,
+  "exact_reachability": 262144,
+  "invariant_preservation": 262144,
+  "prefix_preservation": 262144,
+  "empty_history_absorption": 262144,
+  "endpoint_only_false_pass_cases": 108071,
+  "endpoint_only_false_pass_states": 121872,
+  "complete_paths_examined": 2097152,
+  "complete_paths_admitted": 10240,
+  "contradictions_to_tested_identities": 0,
+  "controls": {
+    "changed_state_with_connection": 2,
+    "changed_state_without_connection": 0,
+    "empty_history_remains_empty": true
+  },
+  "scope": "Exhaustive two-state, three-snapshot abstract examination; transition relations and invariant predicates supplied as hypotheses. Not protected native execution or a physical law."
+}

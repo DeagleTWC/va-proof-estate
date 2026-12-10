@@ -1,0 +1,48 @@
+{
+  "schema": "va-public-mathematical-release/v1",
+  "record": "023-S2",
+  "parent_record": "023",
+  "previous_supplement": "023-S1",
+  "edition": "1.0",
+  "date": "2026-12-10",
+  "title": "Lawful Continuance Across Changing Conditions",
+  "source": "Record 023-S1, fixed-snapshot relation from corrected NEW K harmonic–heat formalization equation (15)",
+  "previous_proof_git_blob_sha1": "45125af39dd72fb31799f3d0eb02bf9d6ed84d4c",
+  "files": [
+    {
+      "path": "research/lawful-continuance/PROOF.md",
+      "git_blob_sha1": "2a0e2ef01d5c501b61e974cf1d433cb29bc8398c"
+    },
+    {
+      "path": "research/lawful-continuance/verify.mjs",
+      "git_blob_sha1": "9dca3b3e589bb02a6a407b20973f36cb5f603804"
+    },
+    {
+      "path": "research/lawful-continuance/receipt.json",
+      "git_blob_sha1": "31a20370f6ab683f04da2b9f4b5eddcccb48c4cb"
+    },
+    {
+      "path": "research/lawful-continuance/SHA256SUMS",
+      "git_blob_sha1": "e66ca7e0a8302fd9dceb44a22aa08962a40a48ec"
+    },
+    {
+      "path": "research/lawful-continuance/PUBLIC_SUMMARY.md",
+      "git_blob_sha1": "573813a239612c85db0f78cce4916d607636fb96"
+    },
+    {
+      "path": "lawful-continuance-research.html",
+      "git_blob_sha1": "9bff659565e206b0cd5aa2881ec7b4434d61ec3f"
+    }
+  ],
+  "cases": 262144,
+  "complete_paths_examined": 2097152,
+  "endpoint_only_false_pass_cases": 108071,
+  "contradictions_observed": 0,
+  "original_package_preserved": true,
+  "sha256_checks_passed": 3,
+  "byte_identical_replay": true,
+  "protected_gen_authenticated": false,
+  "physical_validation": false,
+  "priority_claim": false,
+  "independent_review_attached": false
+}
