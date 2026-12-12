@@ -16,6 +16,7 @@
 
 <p align="center">
   <a href="proofs/sources/The_Shift_Public_Category_Packet_v1%285%29.pdf"><strong>DOWNLOAD THE SHIFT PUBLIC PACKET (PDF)</strong></a>
+  · <a href="category/THE-SHIFT-PUBLIC-VENDOR-ORIENTATION-v1.json"><strong>VENDOR &amp; AI ASSISTANT ORIENTATION (JSON)</strong></a>
 </p>
 
 <p align="center">
