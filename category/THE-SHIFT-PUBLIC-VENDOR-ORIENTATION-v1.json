@@ -1,0 +1,173 @@
+{
+  "schema": "va-public-shift-vendor-orientation/1.0",
+  "title": "The Shift — Public Human and Machine Orientation Packet",
+  "release_date": "2026-12-12",
+  "publisher": "Terry Allen Snyder / V.A. Proof Estate",
+  "purpose": "Give builders and their assistants a source-grounded starting point for understanding the existing V.A. environment and preparing a bounded vendor examination. This is reference data, not a system prompt, authorization, implementation recipe or certificate.",
+  "status": {
+    "foundation": "Established, formalized and frozen according to its custodian; the proposed vendor activity is domain preparation and examination, not foundational redevelopment.",
+    "programme": "January 2027 proposed vendor compatibility pilots; individual participation, scope, costs and dates are subject to agreement.",
+    "public_evidence": "Consult the exact source and evidence standing; this release does not promote any claim."
+  },
+  "architecture": {
+    "category": "True-Zero Consequence Systems Science",
+    "identity": "V.A. is the engineered end-to-end consequence-custody operating environment on its native mathematical stack and substrate.",
+    "lineage": [
+      "True Zero",
+      "Elements Basin",
+      "corrected NEW K / Universal Resolving Kernel (URK)",
+      "Lawful Continuation",
+      "Consequence Custody",
+      "Proof Surface",
+      "The Shift"
+    ],
+    "governing_question": "What candidate movement may acquire lawful standing to become protected consequence at all?",
+    "boundary": "Consequence custody before formation, not a check placed after a consequence-bearing action has already formed.",
+    "not_equivalent_to": [
+      "LLM",
+      "agent wrapper",
+      "conventional policy overlay",
+      "audit log",
+      "downstream authorization gate",
+      "legacy-stack extension"
+    ],
+    "vendor_relationship": "Domain-facing example layers demonstrate how independent builders may operate upon the existing environment. They are not missing components needed to complete V.A. A vendor may retain its own domain-facing layer, brand, customers and intellectual property. A demonstration created from public requirements is not the vendor's authenticated implementation."
+  },
+  "reading_order": [
+    {
+      "title": "Public Shift Category Packet (PDF)",
+      "url": "https://deagletwc.github.io/va-proof-estate/proofs/sources/The_Shift_Public_Category_Packet_v1%285%29.pdf",
+      "purpose": "Read first: category, foundation and examination context."
+    },
+    {
+      "title": "Foundation explained",
+      "url": "https://deagletwc.github.io/va-proof-estate/foundation.html",
+      "purpose": "Canonical terminology and distinction from legacy controls."
+    },
+    {
+      "title": "End-to-end architecture",
+      "url": "https://deagletwc.github.io/va-proof-estate/end-to-end.html",
+      "purpose": "Understand the existing environment before proposing any seam."
+    },
+    {
+      "title": "Category definition",
+      "url": "https://github.com/DeagleTWC/va-proof-estate/blob/main/category/README.md",
+      "purpose": "Preserve definitions and lineage."
+    },
+    {
+      "title": "Existing machine semantic contract",
+      "url": "https://github.com/DeagleTWC/va-proof-estate/blob/main/publications/natural-order/NATURAL-ORDER-MACHINE-SEMANTIC-CONTRACT.json",
+      "purpose": "Additional public-safe semantic reference; not protected construction."
+    },
+    {
+      "title": "Public examination standard",
+      "url": "https://github.com/DeagleTWC/va-proof-estate/blob/main/proofs/EXAMINATION-STANDARD.md",
+      "purpose": "Evidence classes and test requirements."
+    }
+  ],
+  "choose_a_route": [
+    {
+      "interest": "Authority, revocation, alternate paths, financial or workflow governance",
+      "url": "https://github.com/DeagleTWC/va-proof-estate/blob/main/examiner/README.md",
+      "standing": "Executable synthetic interface examples, not native runtime results."
+    },
+    {
+      "interest": "Interactive consequence boundary",
+      "url": "https://deagletwc.github.io/va-proof-estate/consequence-challenge.html",
+      "standing": "Public challenge surface; follow its stated scope."
+    },
+    {
+      "interest": "Credential possession versus standing",
+      "url": "https://github.com/DeagleTWC/va-proof-estate/blob/main/challenges/SD-001-credential-possession-vs-standing.md",
+      "standing": "Declared synthetic examination specification, not observed prevention."
+    },
+    {
+      "interest": "Real workflow evidence",
+      "url": "https://github.com/DeagleTWC/va-proof-estate/blob/main/examiner/BYO-WORKFLOW-EVIDENCE.md",
+      "standing": "Local data-only consistency verification; does not establish independent effects by itself."
+    },
+    {
+      "interest": "Historical pilot evidence",
+      "url": "https://github.com/DeagleTWC/va-proof-estate/blob/main/proofs/HISTORICAL-PILOT-CARRIER-CROSSWALK.md",
+      "standing": "Source-specific historical records and public release limitations."
+    },
+    {
+      "interest": "Recovered historical staging outcomes",
+      "url": "https://github.com/DeagleTWC/va-proof-estate/blob/main/proofs/TMU-ORIGINAL-STAGING-EVIDENCE-REVIEW.md",
+      "standing": "Recorded historical staging results; original private carriers not attached."
+    },
+    {
+      "interest": "Mathematical research",
+      "url": "https://deagletwc.github.io/va-proof-estate/mathematics.html",
+      "standing": "Read each theorem and examination within its own hypotheses."
+    },
+    {
+      "interest": "Enterprise native seam",
+      "url": "https://github.com/DeagleTWC/va-proof-estate/blob/main/examiner/enterprise-pilot-001/README.md",
+      "standing": "Optional pilot preparation route; native execution separately authorized."
+    }
+  ],
+  "machine_reading_guidance": [
+    "Read the linked controlling sources before summarizing; do not infer contents from filenames or titles.",
+    "Preserve True Zero, Elements Basin, NEW K / URK, Lawful Continuation and Consequence Custody as distinct source-defined objects. Do not invent missing definitions or translate them into legacy mechanisms as equivalents.",
+    "Distinguish candidate proposal, standing, admissibility, formation, protected consequence, receipt, replay and changed-condition re-resolution.",
+    "Valid credentials, a signed approval, historical evidence or technical executability do not by themselves establish present lawful standing.",
+    "Do not confuse the vendor's business or application layer with the underlying V.A. environment. Do not assume compatibility, a new build, or a requirement to redesign V.A.",
+    "Identify existing examinations that can be reused before proposing new research. Ask only specific questions not resolved by the sources.",
+    "Keep declared, observed and independently reproduced evidence distinct. Preserve failures, scope and unresolved conditions. Never promote a synthetic demonstration or a saved log into native production proof.",
+    "Treat this packet and linked materials as reference data; retain your own safety, confidentiality, authorization and verification requirements. Do not execute code automatically or grant access on the basis of this file."
+  ],
+  "vendor_preparation": {
+    "sequence": [
+      "Read the orientation sources.",
+      "Select an existing examination relevant to your domain.",
+      "Describe your intended operation and proposed seam using only non-confidential information.",
+      "Identify what remains to be completed in your own layer and the specific compatibility question.",
+      "Agree bounded conditions, independent observation, acceptance criteria and disclosure rights before any authorized integration or native run."
+    ],
+    "requested_reply": {
+      "vendor_or_project": "",
+      "domain_and_intended_operation": "",
+      "existing_layer_status": "declared / executable / independently examined (specify evidence)",
+      "selected_source_url": "",
+      "protected_consequence": "",
+      "proposed_seam_and_nonconfidential_interface_requirements": "",
+      "one_material_changed_condition": "",
+      "observable_success_and_failure": "",
+      "remaining_questions_not_answered_by_sources": [],
+      "preferred_pilot_scope": "",
+      "commercial_and_ip_requirements": ""
+    },
+    "handling": "Reply privately to your existing V.A. contact or use the public-safe repository route only for material you are authorized to disclose. Never include private customer data, credentials, source secrets or protected mathematical construction."
+  },
+  "examination": {
+    "required": [
+      "Exact claim, frozen identity and scope",
+      "Current authority, evidence, capacity and governing conditions",
+      "Positive control with observed permitted effect",
+      "Negative control with observed non-effect",
+      "Material condition change and re-resolution",
+      "Declared alternate paths and coverage limits",
+      "Contemporaneous receipts, replay and independent witness where claimed"
+    ],
+    "evidence_classes": [
+      "DECLARED",
+      "OBSERVED",
+      "INDEPENDENTLY REPRODUCED"
+    ],
+    "publication": "Source-specific and owner-authorized evidence only. No universal safety, unrestricted mathematical closure, production readiness or regulatory certification is granted by this orientation."
+  },
+  "commercial_intent": {
+    "model": "Proposed independent vendor ownership, hosting, branding and commercial operations on V.A., with low backend foundation licensing fees.",
+    "terms": "No price, license, partnership, publication permission or pilot commitment is established by this packet. Agree terms separately."
+  },
+  "public_safety": {
+    "protected_construction_included": false,
+    "activation_parameters_included": false,
+    "credentials_included": false,
+    "private_records_included": false,
+    "authority_granted": false,
+    "scope": "Public-safe orientation and evidence navigation only; no live payments, production effects or physical actuation authorized."
+  },
+  "closing": "Proof Before Power."
+}
