@@ -1,0 +1,41 @@
+name: Native Silicon Public Examination QA
+on:
+  push:
+    branches: [main]
+    paths:
+      - "native-silicon.*"
+      - "publications/native-silicon/**"
+      - "scripts/test_native_silicon.mjs"
+      - ".github/workflows/native-silicon-public.yml"
+      - "index.html"
+      - "research-publication.html"
+  pull_request:
+    paths:
+      - "native-silicon.*"
+      - "publications/native-silicon/**"
+      - "scripts/test_native_silicon.mjs"
+      - ".github/workflows/native-silicon-public.yml"
+      - "index.html"
+      - "research-publication.html"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-examination:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Exact accounting, custody and static public-surface checks
+        run: node scripts/test_native_silicon.mjs
+      - name: Install isolated pinned Chromium for CI
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Verify interactive browser cases and offline behavior
+        run: node scripts/test_native_silicon.mjs --browser

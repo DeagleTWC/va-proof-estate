@@ -1,0 +1,91 @@
+{
+  "schema": "va-native-silicon-public-examination/v1",
+  "edition": "1.0",
+  "date": "2026-12-12",
+  "title": "V.A. Native Silicon — Public Examination",
+  "scope": "Public educational derivative of the three synthetic dimensionless accounting records in the 11 December 2026 funding demonstration. Not native execution, device simulation or physical validation.",
+  "source_public_demonstration_sha256": "91926868b4b838046812b5644b774db9b28af9e26e0c00c19a31344333686d03",
+  "source_manifest_verification": {
+    "funding_package": "4/4",
+    "private_temporal_package": "7/7",
+    "private_archives_published": false
+  },
+  "recorded_milestones": {
+    "v027_native_source_tests": "71/71",
+    "v031_native_case_replays": "14/14",
+    "v032_temporal_tests": "9/9",
+    "standing": "Recorded development results quoted from funding brief; not independently rerun native tests in this publication."
+  },
+  "files": [
+    {
+      "path": "native-silicon.html",
+      "git_blob_sha1": "1d5dd580d4561ceaae767ad89157f2e4a98ff778"
+    },
+    {
+      "path": "native-silicon.js",
+      "git_blob_sha1": "a8eb5040aeefbd68e642d73a09d84840fdae0fb7"
+    },
+    {
+      "path": "publications/native-silicon/README.md",
+      "git_blob_sha1": "9be69a5ca97050a05f597389620123aed28e3d1b"
+    },
+    {
+      "path": "scripts/test_native_silicon.mjs",
+      "git_blob_sha1": "5ae40bf0c8880f5ed552de83492e020b19ae43df"
+    },
+    {
+      "path": ".github/workflows/native-silicon-public.yml",
+      "git_blob_sha1": "034146975c42d2b84d68a72c821e6be0a6e768c7"
+    }
+  ],
+  "fixtures": {
+    "matching": {
+      "expected_quarter_units": [
+        4,
+        2,
+        6
+      ],
+      "reported_quarter_units": [
+        4,
+        2,
+        6
+      ]
+    },
+    "compensating": {
+      "expected_quarter_units": [
+        4,
+        2,
+        6
+      ],
+      "reported_quarter_units": [
+        5,
+        1,
+        6
+      ]
+    },
+    "missing": {
+      "expected_quarter_units": [
+        4,
+        2,
+        6
+      ],
+      "reported_quarter_units": [
+        4,
+        0,
+        6
+      ]
+    }
+  },
+  "verification": {
+    "arithmetic": "node native-silicon.js",
+    "custody": "node scripts/test_native_silicon.mjs",
+    "browser": "node scripts/test_native_silicon.mjs --browser",
+    "workflow": ".github/workflows/native-silicon-public.yml",
+    "status": "Consult exact publication commit workflow results; configuration is not evidence of passage."
+  },
+  "evidence_promoted": false,
+  "protected_source_disclosed": false,
+  "native_execution": false,
+  "physical_validation": false,
+  "equipment_interface": false
+}
