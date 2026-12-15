@@ -1,0 +1,54 @@
+{
+  "title": "The Risk Between Us — Systemic Resilience Observatory",
+  "edition": "1.0",
+  "date": "2026-12-14",
+  "source_commit": "9152072bd9d7377dd14667f2a00f76fbb42aa19a",
+  "standing": "EXACT_SYNTHETIC_PUBLIC_DERIVATIVE",
+  "native_execution": false,
+  "physical_validation": false,
+  "independent_reproduction": false,
+  "evidence_promoted": false,
+  "protected_source_disclosed": false,
+  "files": [
+    {
+      "path": "systemic-resilience.html",
+      "sha256": "52a962924f8749691ade6568d3a826a18c1d2d35035ad71d9eb3d1b98429bc8c"
+    },
+    {
+      "path": "systemic-resilience.css",
+      "sha256": "31f07c1791018fce922f73232fee2ce1c5e49c6205072fbc654f716f503b03dd"
+    },
+    {
+      "path": "systemic-resilience-model.mjs",
+      "sha256": "b1f82c0d7263a4db7fa9e140ea66503bd408c67c0ece0cbf01e7b695c3e5699c"
+    },
+    {
+      "path": "systemic-resilience.js",
+      "sha256": "dd668aa41abceab087d56ecf182c1e85109c2d9343b1b3821b8cfa4d762c12de"
+    },
+    {
+      "path": "publications/systemic-resilience/README.md",
+      "sha256": "38ed11958a207b10a0ddb24fd0ba9fef13a04d17e9a2d360c976d7d1fe67d8fb"
+    },
+    {
+      "path": "publications/systemic-resilience/receipt.json",
+      "sha256": "5b34c2dd929fa5df0dba92705ace28dfccda58bdd84ba9c1424094f190e8495b"
+    },
+    {
+      "path": "publications/systemic-resilience/verify.mjs",
+      "sha256": "f84f0d07b776b5d3983697c4b30b6cb94116a2d10217693be9146d5628ff8efa"
+    },
+    {
+      "path": "publications/systemic-resilience/browser-test.mjs",
+      "sha256": "51d67d33b5f0709d8a11ad6fce8d4efe45f74e8bf12a035bf3f44758f93bc391"
+    },
+    {
+      "path": ".github/workflows/systemic-resilience.yml",
+      "sha256": "ab0f8b56b816e1feab072ac74669382dc15fa6363a724a08a7d4e19a6ecd4593"
+    }
+  ],
+  "navigation": [
+    "index.html",
+    "research-publication.html"
+  ]
+}

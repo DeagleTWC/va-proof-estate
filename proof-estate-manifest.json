@@ -413,19 +413,17 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "f27c1e2be4e4d84dbc92dd8ee2b7d1d45cd77affef4acf499ff5cae8b82a9753",
+  "currentSiteIndexSHA256": "0113791f20936eeaeb4ef17f0dfb701fcad94677a3d19ef15a7a8f1074d4ad9d",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
   "libraryPublicReleasesManifest": "proofs/sources/LIBRARY-PUBLIC-RELEASES-2026-11-16.json",
   "libraryPublicReleasesCount": 9,
   "currentSiteIndexChecksumReconciliation": {
-    "date": "2026-12-12",
-    "previousDeclaredMutableIndexSHA256": "03d664319f7d29d81a9fc89df1ee94752795538ac475e685c114d16fecd3d095",
-    "verifiedCurrentIndexSourceCommit": "313a4ceee4e72aa10a6e031367237c3a15b0d40c",
-    "verifiedCurrentIndexBlob": "59585b44144bcc59b0171345840a2b67797bb323",
-    "sourceCommitRole": "parent before atomic update; new homepage identified by blob",
-    "reason": "Add Native Silicon public educational examination to existing homepage. Exact previous digest verified; original sealed release identity unchanged."
+    "date": "2026-12-14",
+    "previousDeclaredMutableIndexSHA256": "f27c1e2be4e4d84dbc92dd8ee2b7d1d45cd77affef4acf499ff5cae8b82a9753",
+    "verifiedCurrentIndexSourceCommit": "9152072bd9d7377dd14667f2a00f76fbb42aa19a",
+    "reason": "Atomic addition of public systemic resilience observatory. Historical sealed mainFileSHA256 unchanged."
   },
   "discoveryStewardshipInvitation": {
     "date": "2026-12-06",
@@ -433,5 +431,15 @@
     "homeSection": "index.html#discover-with-us",
     "standing": "Public invitation and candidate questions only; no new proof or stewardship appointment.",
     "previousCurrentSiteIndexSHA256": "6d533b0c74d18e5252971ad2c57dc8217fc58bff2d5fc18dce726573b4d93fa2"
+  },
+  "systemicResilienceObservatory": {
+    "date": "2026-12-14",
+    "path": "systemic-resilience.html",
+    "manifest": "publications/systemic-resilience/PUBLIC_RELEASE_MANIFEST.json",
+    "standing": "EXACT_SYNTHETIC_PUBLIC_DERIVATIVE",
+    "nativeExecution": false,
+    "physicalValidation": false,
+    "protectedSourceDisclosed": false,
+    "evidencePromoted": false
   }
 }

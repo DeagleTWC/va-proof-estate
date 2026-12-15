@@ -1,0 +1,63 @@
+{
+  "schema": "VA-SRO-1",
+  "scope": "exact synthetic public derivative; no native execution or external effect",
+  "configurations": 2304,
+  "candidates": 288000,
+  "admitted": 11744,
+  "localOnly": 12352,
+  "concentrationOnly": 10984,
+  "conservationChecks": 1728000,
+  "presets": {
+    "balanced": {
+      "admissible": true,
+      "localPass": true,
+      "reasons": [],
+      "alternatives": 67
+    },
+    "incentives": {
+      "admissible": false,
+      "localPass": true,
+      "reasons": [
+        "SHARED_CAPACITY_0_1",
+        "SHARED_CAPACITY_0_2"
+      ],
+      "alternatives": 123
+    },
+    "concentration": {
+      "admissible": false,
+      "localPass": true,
+      "reasons": [
+        "CONCENTRATION"
+      ],
+      "alternatives": 67
+    },
+    "cyber": {
+      "admissible": false,
+      "localPass": false,
+      "reasons": [
+        "ORG0_EVIDENCE",
+        "ORG2_EVIDENCE"
+      ],
+      "alternatives": 26
+    },
+    "authority": {
+      "admissible": false,
+      "localPass": false,
+      "reasons": [
+        "ORG0_AUTHORITY"
+      ],
+      "alternatives": 38
+    },
+    "capacity": {
+      "admissible": false,
+      "localPass": true,
+      "reasons": [
+        "SHARED_CAPACITY_0_0"
+      ],
+      "alternatives": 40
+    }
+  },
+  "continuanceControls": 5,
+  "invalidControls": 3,
+  "contradictions": 0
+}
