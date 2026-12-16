@@ -1,11 +1,11 @@
-import {TOPICS} from './knowledge.mjs?v=20261216-natural-order-32';
-import {teach,publicHref} from './engine.mjs?v=20261216-natural-order-32';
-import {createOpenConversationKernel} from './open-conversation-kernel.mjs?v=20261216-natural-order-32';
-import {initFrankie,FRANKIE_GATEWAY_URL} from './frankie-client.mjs?v=20261216-natural-order-32';
-import {kernelForTopic,assessTeachingKernel,nextTeachingKernel} from './teaching-kernels.mjs?v=20261216-natural-order-32';
-import {definitionsForLesson,convertTermDefinitions} from './definition-kernel.mjs?v=20261216-natural-order-32';
-import {publicPlainLead} from './meaning-preserving-teaching-kernel.mjs?v=20261216-natural-order-32';
-import {exerciseFitsConversation} from './conversation-compatibility-kernel.mjs?v=20261216-natural-order-32';
+import {TOPICS} from './knowledge.mjs?v=20261216-natural-order-33';
+import {teach,publicHref} from './engine.mjs?v=20261216-natural-order-33';
+import {createOpenConversationKernel} from './open-conversation-kernel.mjs?v=20261216-natural-order-33';
+import {initFrankie,FRANKIE_GATEWAY_URL} from './frankie-client.mjs?v=20261216-natural-order-33';
+import {kernelForTopic,assessTeachingKernel,nextTeachingKernel} from './teaching-kernels.mjs?v=20261216-natural-order-33';
+import {definitionsForLesson,convertTermDefinitions} from './definition-kernel.mjs?v=20261216-natural-order-33';
+import {publicPlainLead} from './meaning-preserving-teaching-kernel.mjs?v=20261216-natural-order-33';
+import {exerciseFitsConversation} from './conversation-compatibility-kernel.mjs?v=20261216-natural-order-33';
 
 const byId = id => document.getElementById(id);
 const form=byId('learning-form');
