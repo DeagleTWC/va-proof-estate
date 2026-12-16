@@ -1,0 +1,16 @@
+name: Human Understanding and Contextual Navigation
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  human-bridge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate educational routes and evidence separation
+        run: python scripts/validate_human_bridge.py
+      - name: Check public navigation
+        run: python scripts/validate_public_links.py

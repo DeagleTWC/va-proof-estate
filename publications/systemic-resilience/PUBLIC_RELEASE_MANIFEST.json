@@ -12,7 +12,7 @@
   "files": [
     {
       "path": "systemic-resilience.html",
-      "sha256": "52a962924f8749691ade6568d3a826a18c1d2d35035ad71d9eb3d1b98429bc8c"
+      "sha256": "ce5a09b569389d59af4f143eeffd511fada39790f3133ec546ffb733734ec28f"
     },
     {
       "path": "systemic-resilience.css",
@@ -50,5 +50,14 @@
   "navigation": [
     "index.html",
     "research-publication.html"
-  ]
+  ],
+  "educational_bridge_addendum": {
+    "date": "2026-12-16",
+    "scope": "Additive public reading panel and contextual Teacher navigation; original technical content and evidence standing unchanged",
+    "prior_page": {
+      "path": "systemic-resilience.html",
+      "sha256": "52a962924f8749691ade6568d3a826a18c1d2d35035ad71d9eb3d1b98429bc8c"
+    },
+    "prior_commit": "88cd288a765b36529161c551b26026bf9ba4f203"
+  }
 }

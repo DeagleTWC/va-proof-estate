@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "d04c5ed49249b33d7e681d687f155a9bd3a76995877ef820294d4862aeb78a6a",
+  "currentSiteIndexSHA256": "46fa7e80f174cb5559e20dcd5440004012bce42c445e737610c71bcb3d1e3318",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -501,5 +501,35 @@
     "priorIndexSHA256": "7cfc99424d9023638e7c29a359104ab57ace1bd787b123a5eee8df1a7e654d02",
     "scope": "Public-safe editorial summary and historical release test reports; no protected construction or external approval promotion",
     "protectedConstructionReleased": false
+  },
+  "educationalBridge": {
+    "date": "2026-12-16",
+    "page": "understand.html",
+    "stylesheet": "human-bridge.css",
+    "register": "human-bridge-register.json",
+    "homepageSection": "index.html#human-bridge",
+    "readingPanels": [
+      "the-shift.html",
+      "kcd/index.html",
+      "rsif/index.html",
+      "native-silicon.html",
+      "mathematics.html",
+      "digital-currency.html",
+      "systemic-resilience.html",
+      "global-discovery.html",
+      "foundation.html",
+      "end-to-end.html"
+    ],
+    "teacher": "natural-order/index.html",
+    "readingDepths": [
+      "Human",
+      "Engineer",
+      "Scientist"
+    ],
+    "relationshipMapNotDependencyGraph": true,
+    "evidenceStandingUnchanged": true,
+    "protectedConstructionReleased": false,
+    "priorIndexCommit": "88cd288a765b36529161c551b26026bf9ba4f203",
+    "priorIndexSHA256": "d04c5ed49249b33d7e681d687f155a9bd3a76995877ef820294d4862aeb78a6a"
   }
 }

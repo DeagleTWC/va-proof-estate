@@ -10,7 +10,7 @@
   "files": [
     {
       "path": "the-shift.html",
-      "git_blob_sha1": "ed684fcc9463b9de324e398f93b065f35cffdc56"
+      "git_blob_sha1": "022bdc70608d3aeb417d6e76c53feb296f6bd2ec"
     },
     {
       "path": "publications/the-shift/flagship-cover.svg",
@@ -104,5 +104,14 @@
       "prior_page_commit": "267f32d1e6a300c3b7d0222df643b78d85fee99a"
     }
   ],
-  "maintenance_revision": "2026-12-10: direct historical financial evidence link; article text and standing unchanged."
+  "maintenance_revision": "2026-12-10: direct historical financial evidence link; article text and standing unchanged.",
+  "educational_bridge_addendum": {
+    "date": "2026-12-16",
+    "scope": "Additive public reading panel and contextual Teacher navigation; original technical content and evidence standing unchanged",
+    "prior_page": {
+      "path": "the-shift.html",
+      "git_blob_sha1": "ed684fcc9463b9de324e398f93b065f35cffdc56"
+    },
+    "prior_commit": "88cd288a765b36529161c551b26026bf9ba4f203"
+  }
 }

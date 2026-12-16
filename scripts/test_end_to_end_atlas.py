@@ -47,7 +47,7 @@ def main():
       ("evidence section removed",html.replace('id="evidence"','id="missing-evidence-section"',1)),
       ("unsafe local link added",html.replace('</main>','<a href="../not-public.txt">unsafe</a></main>',1)),
       ("superseded repo introduced as current route",html.replace('</main>','<a href="https://github.com/Kamanaka5502/fake">wrong current source</a></main>',1)),
-      ("archival register link disconnected",html.replace('href="proofs/END-TO-END-ESTATE-REGISTER.json"','href="proofs/SOURCE-ESTATE.md"',1)),
+      ("archival register link disconnected",html.replace('href="proofs/END-TO-END-ESTATE-REGISTER.json"','href="proofs/SOURCE-ESTATE.md"')),
       ("historic source list mislabeled current",html.replace("39 ARCHIVED SOURCE REFERENCES","39 PUBLIC SOURCE REPOSITORIES",1)),
       ("unsafe javascript URL injected",html.replace('</main>','<a href="javascript:alert(1)">unsafe</a></main>',1)),
       ("public scope qualification removed",html.replace("not a complete private mathematical or physical evidence release","complete independently verified native result",1)),
