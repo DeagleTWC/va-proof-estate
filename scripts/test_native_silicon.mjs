@@ -18,7 +18,12 @@ const html=await readFile("native-silicon.html","utf8");
 const script=await readFile("native-silicon.js","utf8");
 for(const path of ["index.html","research-publication.html"])assert((await readFile(path,"utf8")).includes('href="native-silicon.html"'));
 for(const match of html.matchAll(/(?:href|src)="([^"]+)"/g)){
-  const path=match[1];if(!path.startsWith("#")&&!path.includes("://"))await readFile(path);
+  const href=match[1];
+  if(!href.startsWith("#")&&!href.includes("://")){
+    const [path,fragment]=href.split("#",2);
+    const bytes=await readFile(path);
+    if(fragment&&path.endsWith(".html"))assert(bytes.toString("utf8").includes('id="'+decodeURIComponent(fragment)+'"'),"Missing linked HTML anchor: "+href);
+  }
 }
 assert(!/\b(?:fetch\s*\(|XMLHttpRequest|sendBeacon|WebSocket|EventSource|importScripts|new\s+Image\s*\()/i.test(script));
 assert(!/<(?:iframe|object|embed|form|base)\b/i.test(html));
