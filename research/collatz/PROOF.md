@@ -2,6 +2,9 @@
 
 12 December 2026 · V.A. Proof Estate · Consolidated public-safe research record
 
+> **16 December 2026 disposition:** This checkpoint is preserved as historical working state. Its E01 OPEN disposition is superseded by [E01 True-Zero Closure Formalization](E01_TRUE_ZERO_CLOSURE_FORMALIZATION.md), which correlates the subsequently consolidated NEW K / URK / Pre-Friction / Lawful Continuance relationships. The mathematics below is retained for lineage.
+
+
 **Status: partial mathematical results; the unrestricted Collatz conjecture remains open.** No new kernel, duplicate bank, or claim of mathematical priority. This note consolidates the established dimensional child results; the supplied NEW K v0.6 parent is unchanged. The arithmetic proofs below use exact integer and rational mathematics, not an authenticated native universal integer-formation operator.
 
 ## 1. One synchronized state
