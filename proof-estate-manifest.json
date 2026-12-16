@@ -489,6 +489,14 @@
     "priorIndexSHA256": "18cd99c1a3feec0222d950af70b89a942e95edb1a8f29241ed22583855464bc9",
     "scope": "Public-safe exhibition and application family; original source custody and evidence standing unchanged",
     "applicationDirections": 10,
+    "applicationGallery": {
+      "page": "kcd/gallery.html",
+      "register": "kcd/gallery-manifest.json",
+      "registerSHA256": "a9cd2ff75a7f99728a4236b9ba2e3cd01ff5855511f1c7c24610f576470f3b1f",
+      "originalIllustrations": 10,
+      "standing": "ILLUSTRATIONS ONLY; NO PHYSICAL PROOF PROMOTION",
+      "validationScript": "scripts/validate_kcd_gallery.py"
+    },
     "originalPhysicalRegister": "kcd/KCD-PROOF-REGISTER.json",
     "protectedConstructionReleased": false
   },

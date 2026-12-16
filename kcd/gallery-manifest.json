@@ -1,0 +1,76 @@
+{
+  "schema": "KCD-public-gallery/1.0",
+  "status": "Illustrations only; no physical proof promotion",
+  "images": [
+    {
+      "path": "kcd/gallery/01_KCD_Protected_Manufacturing_Cell.webp",
+      "title": "Protected manufacturing cell",
+      "sha256": "dbebe944a93cebf57744d5f476811f664238f3be140e588da5bf9b3dae9f0595",
+      "bytes": 130948,
+      "classification": "Engineering visualization; not a physical measurement or certification"
+    },
+    {
+      "path": "kcd/gallery/02_KCD_Adaptive_Shielding_Chamber.webp",
+      "title": "Adaptive shielding chamber",
+      "sha256": "decccdd52bb9ff72d38c3a5ba65c40eeebb65df85a55a6e80bc653a24d091b18",
+      "bytes": 138884,
+      "classification": "Engineering visualization; not a physical measurement or certification"
+    },
+    {
+      "path": "kcd/gallery/03_KCD_Protected_Transport_Platform.webp",
+      "title": "Protected transport platform",
+      "sha256": "abb45a780d2cd9bf272ae002184812e19c3c639f527cd40585a3135cbc208178",
+      "bytes": 83428,
+      "classification": "Engineering visualization; not a physical measurement or certification"
+    },
+    {
+      "path": "kcd/gallery/04_KCD_Fault_Tolerant_Laboratory_Bench.webp",
+      "title": "Fault-tolerant laboratory bench",
+      "sha256": "9260e242781d3d77fe5e156e8f5da15c8ce0900646db6ff0bbe8c535b287a815",
+      "bytes": 102204,
+      "classification": "Engineering visualization; not a physical measurement or certification"
+    },
+    {
+      "path": "kcd/gallery/05_KCD_Autonomous_Safety_Envelope.webp",
+      "title": "Autonomous safety envelope",
+      "sha256": "0874dce0015c30233ff5dceb03c76951e6f31edad5190fdc31c8c114433e422e",
+      "bytes": 94934,
+      "classification": "Engineering visualization; not a physical measurement or certification"
+    },
+    {
+      "path": "kcd/gallery/06_KCD_Protected_Environmental_Process_Chamber.png",
+      "title": "Protected environmental process chamber",
+      "sha256": "58486dadbc80c4ba6a1b6ee9ff0bddcda94125582f70cdbea6a51d3f16cc6230",
+      "bytes": 2595611,
+      "classification": "Engineering visualization; not a physical measurement or certification"
+    },
+    {
+      "path": "kcd/gallery/KCD_Composite_Multi_Field_System.webp",
+      "title": "Composite multi-field system",
+      "sha256": "8f98a7446c8154172aa231bd37bee6e2b44daeb053242604c1149eb0778a03e4",
+      "bytes": 46616,
+      "classification": "Engineering visualization; not a physical measurement or certification"
+    },
+    {
+      "path": "kcd/gallery/KCD_Vibration_Isolation_System.webp",
+      "title": "Vibration isolation system",
+      "sha256": "304d6176a96a3bae40cb0c30931b1f2a63d9e8f5bbdb447ad34d5bb0b9994986",
+      "bytes": 42766,
+      "classification": "Engineering visualization; not a physical measurement or certification"
+    },
+    {
+      "path": "kcd/gallery/KCD_Acoustic_Containment_System.webp",
+      "title": "Acoustic containment system",
+      "sha256": "d133c2472fd33053f9c927495357412cc115a7b5a86e2dfe488b8ff555e0e8dd",
+      "bytes": 22126,
+      "classification": "Engineering visualization; not a physical measurement or certification"
+    },
+    {
+      "path": "kcd/gallery/KCD_Electromagnetic_Container.webp",
+      "title": "Electromagnetic container system",
+      "sha256": "f160a7b538e58102b35687060e2dd307539291fd0cc0a8aed05f0e2f4f3198b8",
+      "bytes": 45280,
+      "classification": "Engineering visualization; not a physical measurement or certification"
+    }
+  ]
+}
