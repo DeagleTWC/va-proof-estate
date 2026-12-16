@@ -31,7 +31,7 @@
     },
     {
       "path": "lawful-continuance-research.html",
-      "git_blob_sha1": "9bff659565e206b0cd5aa2881ec7b4434d61ec3f"
+      "git_blob_sha1": "0fa8349890a331ea0307931d0700db12f460e2e9"
     }
   ],
   "cases": 262144,
@@ -44,5 +44,16 @@
   "protected_gen_authenticated": false,
   "physical_validation": false,
   "priority_claim": false,
-  "independent_review_attached": false
+  "independent_review_attached": false,
+  "social_share_presentation_addendum": {
+    "date": "2026-12-16",
+    "scope": "Additive static social-preview metadata only; public presentation bytes changed, governing mathematics, evidence carriers, original receipts and standing unchanged.",
+    "prior_commit": "12d9b593b0c0f6a34018f433a46bc46330a51edb",
+    "prior_pages": [
+      {
+        "path": "lawful-continuance-research.html",
+        "git_blob_sha1": "9bff659565e206b0cd5aa2881ec7b4434d61ec3f"
+      }
+    ]
+  }
 }

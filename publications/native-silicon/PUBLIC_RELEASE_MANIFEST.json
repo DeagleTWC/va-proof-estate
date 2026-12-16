@@ -19,7 +19,7 @@
   "files": [
     {
       "path": "native-silicon.html",
-      "git_blob_sha1": "8b03a48f489ce7d5bbf6781621358bdaa0927b2a"
+      "git_blob_sha1": "19d569344628eefcfeb31852977a6975837f5edf"
     },
     {
       "path": "native-silicon.js",
@@ -101,5 +101,16 @@
       "git_blob_sha1": "5ae40bf0c8880f5ed552de83492e020b19ae43df"
     },
     "test_scope": "Verify destination file plus HTML fragment; preserve original native arithmetic, evidence and negative controls."
+  },
+  "social_share_presentation_addendum": {
+    "date": "2026-12-16",
+    "scope": "Additive static social-preview metadata only; public presentation bytes changed, governing mathematics, evidence carriers, original receipts and standing unchanged.",
+    "prior_commit": "12d9b593b0c0f6a34018f433a46bc46330a51edb",
+    "prior_pages": [
+      {
+        "path": "native-silicon.html",
+        "git_blob_sha1": "8b03a48f489ce7d5bbf6781621358bdaa0927b2a"
+      }
+    ]
   }
 }

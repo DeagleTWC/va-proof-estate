@@ -10,7 +10,7 @@
   "files": [
     {
       "path": "the-shift.html",
-      "git_blob_sha1": "022bdc70608d3aeb417d6e76c53feb296f6bd2ec"
+      "git_blob_sha1": "47a8439bfcaa34581fb372bc60e60a7763893316"
     },
     {
       "path": "publications/the-shift/flagship-cover.svg",
@@ -113,5 +113,16 @@
       "git_blob_sha1": "ed684fcc9463b9de324e398f93b065f35cffdc56"
     },
     "prior_commit": "88cd288a765b36529161c551b26026bf9ba4f203"
+  },
+  "social_share_presentation_addendum": {
+    "date": "2026-12-16",
+    "scope": "Additive static social-preview metadata only; public presentation bytes changed, governing mathematics, evidence carriers, original receipts and standing unchanged.",
+    "prior_commit": "12d9b593b0c0f6a34018f433a46bc46330a51edb",
+    "prior_pages": [
+      {
+        "path": "the-shift.html",
+        "git_blob_sha1": "022bdc70608d3aeb417d6e76c53feb296f6bd2ec"
+      }
+    ]
   }
 }

@@ -27,7 +27,7 @@
     },
     {
       "path": "cross-domain-resolution.html",
-      "git_blob_sha1": "942238dc13deab10a114b6561a1ebef95d8fe3d1"
+      "git_blob_sha1": "18f7c141535d0db3aba0b0a69535a4dde31f9e08"
     }
   ],
   "cases": 65536,
@@ -46,5 +46,16 @@
       "date": "2026-12-10",
       "change": "Added next-examination navigation to Record 023-S2 only; exact source diff verified. Mathematical proof, verifier and receipt unchanged."
     }
-  ]
+  ],
+  "social_share_presentation_addendum": {
+    "date": "2026-12-16",
+    "scope": "Additive static social-preview metadata only; public presentation bytes changed, governing mathematics, evidence carriers, original receipts and standing unchanged.",
+    "prior_commit": "12d9b593b0c0f6a34018f433a46bc46330a51edb",
+    "prior_pages": [
+      {
+        "path": "cross-domain-resolution.html",
+        "git_blob_sha1": "942238dc13deab10a114b6561a1ebef95d8fe3d1"
+      }
+    ]
+  }
 }

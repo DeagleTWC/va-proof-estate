@@ -23,7 +23,7 @@
   "files": [
     {
       "path": "digital-currency.html",
-      "git_blob_sha1": "d2015ab584cb462949833ea1ead927804cd54561"
+      "git_blob_sha1": "9d0a5888083ac99116edb4cdab55cf8e7c9e2316"
     },
     {
       "path": "proofs/digital-currency/HISTORICAL-TESTNET-RECORD.md",
@@ -41,5 +41,16 @@
       "git_blob_sha1": "a2f853c32ae8d613cd9694953139d5cfac58b36d"
     },
     "prior_commit": "88cd288a765b36529161c551b26026bf9ba4f203"
+  },
+  "social_share_presentation_addendum": {
+    "date": "2026-12-16",
+    "scope": "Additive static social-preview metadata only; public presentation bytes changed, governing mathematics, evidence carriers, original receipts and standing unchanged.",
+    "prior_commit": "12d9b593b0c0f6a34018f433a46bc46330a51edb",
+    "prior_pages": [
+      {
+        "path": "digital-currency.html",
+        "git_blob_sha1": "d2015ab584cb462949833ea1ead927804cd54561"
+      }
+    ]
   }
 }

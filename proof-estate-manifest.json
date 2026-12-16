@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "46fa7e80f174cb5559e20dcd5440004012bce42c445e737610c71bcb3d1e3318",
+  "currentSiteIndexSHA256": "42f499096d6bd9f89fccd6f05904e498c84d9cb31081963c21907e3bb1b3088e",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -539,5 +539,21 @@
     "protectedConstructionReleased": false,
     "priorIndexCommit": "88cd288a765b36529161c551b26026bf9ba4f203",
     "priorIndexSHA256": "d04c5ed49249b33d7e681d687f155a9bd3a76995877ef820294d4862aeb78a6a"
+  },
+  "socialSharePresentationAddendum": {
+    "date": "2026-12-16",
+    "scope": "Static share metadata and missing icon references only; historical sealed mainFileSHA256 and currentIndexSourceCommit unchanged. Original artwork and evidence standing unchanged.",
+    "priorIndexCommit": "12d9b593b0c0f6a34018f433a46bc46330a51edb",
+    "priorIndexSHA256": "46fa7e80f174cb5559e20dcd5440004012bce42c445e737610c71bcb3d1e3318",
+    "updatedPageCount": 69,
+    "archivedResearchDocumentsPreserved": [
+      "research/navier-stokes/Snyder_Navier_Stokes_Generated_Formula_Proof_Correspondence_v1.1_2026-11-11.html",
+      "research/yang-mills/Snyder_Yang_Mills_Proposed_Answer_Generated_Formula_Proofs_v1.1_2026-11-11.html",
+      "research/yang-mills/Snyder_Yang_Mills_Proposed_Answer_and_Proofs_2026-11-11.html",
+      "research/yang-mills/auxiliary-examination-54-61.html",
+      "research/yang-mills/auxiliary-examination-stage62.html",
+      "research/yang-mills/auxiliary-examination-stage63.html",
+      "research/yang-mills/decisive-bridge-audit.html"
+    ]
   }
 }

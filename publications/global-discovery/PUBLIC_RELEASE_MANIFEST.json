@@ -13,7 +13,7 @@
   "files": [
     {
       "path": "global-discovery.html",
-      "git_blob_sha1": "572b2f31001ac2120a594771a51613e64fabc853"
+      "git_blob_sha1": "eceac7ac3fa1933bcadcfb574501cb54a3bf2b60"
     },
     {
       "path": "global-discovery.css",
@@ -152,5 +152,16 @@
       "git_blob_sha1": "96719cddf1121af41aba2b889891d43ffcec4dad"
     },
     "prior_commit": "88cd288a765b36529161c551b26026bf9ba4f203"
+  },
+  "social_share_presentation_addendum": {
+    "date": "2026-12-16",
+    "scope": "Additive static social-preview metadata only; public presentation bytes changed, governing mathematics, evidence carriers, original receipts and standing unchanged.",
+    "prior_commit": "12d9b593b0c0f6a34018f433a46bc46330a51edb",
+    "prior_pages": [
+      {
+        "path": "global-discovery.html",
+        "git_blob_sha1": "572b2f31001ac2120a594771a51613e64fabc853"
+      }
+    ]
   }
 }

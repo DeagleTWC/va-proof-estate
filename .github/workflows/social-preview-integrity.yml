@@ -1,0 +1,29 @@
+name: Social Preview Integrity
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/*.html"
+      - "social-card-1200x630.jpg"
+      - "challenge/*.png"
+      - "scripts/validate_social_previews.py"
+      - ".github/workflows/social-preview-integrity.yml"
+  pull_request:
+    paths:
+      - "**/*.html"
+      - "social-card-1200x630.jpg"
+      - "challenge/*.png"
+      - "scripts/validate_social_previews.py"
+      - ".github/workflows/social-preview-integrity.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python scripts/validate_social_previews.py
