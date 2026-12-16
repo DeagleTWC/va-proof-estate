@@ -1,0 +1,130 @@
+{
+  "schema": "VA-HUMAN-BRIDGE-1",
+  "date": "2026-12-16",
+  "scope": "Editorial teaching and navigation only",
+  "relationshipMapNotDependencyGraph": true,
+  "evidenceStandingUnchanged": true,
+  "protectedConstructionReleased": false,
+  "subjects": [
+    {
+      "id": "shift",
+      "path": "the-shift.html",
+      "title": "V.A. / The Shift",
+      "label": "Digital consequence",
+      "question": "Can a system prevent an unsupported action from forming?",
+      "human": "Imagine an authorization changes while a payment is being prepared. The question is not only whether the change is noticed, but whether an unsupported executable action can form.",
+      "engineering": "The declared native architecture resolves present standing before consequence-bearing formation, rather than adding a check to an already formed executable action.",
+      "science": "Examine governing conditions, original records and the distinction between native execution, public examination and independent reproduction.",
+      "evidence": "end-to-end.html",
+      "prompt": "What is V.A.?"
+    },
+    {
+      "id": "kcd",
+      "path": "kcd/index.html",
+      "title": "KCD",
+      "label": "Physical engineering",
+      "question": "Can surroundings change while an interior stays protected?",
+      "human": "Think about a delicate instrument that must stay protected as its surroundings change. Both the protected interior and the external relationship matter.",
+      "engineering": "KCD formalizes a protected-interior architecture and resolves candidate exterior relations under declared conditions.",
+      "science": "Read the formalized physical witness classes and their evidence limits. A software refusal is not a measured physical non-effect.",
+      "evidence": "kcd/KCD-PROOF-REGISTER.json",
+      "prompt": "What is the physical KCD examination?"
+    },
+    {
+      "id": "rsif",
+      "path": "rsif/index.html",
+      "title": "RSIF",
+      "label": "Structural evidence",
+      "question": "Does a pattern survive a different way of examining it?",
+      "human": "A photograph can be viewed in many ways. Repeated views may reveal a relationship, but they do not become independent photographs.",
+      "engineering": "RSIF preserves source identity, coordinates, deterministic witnesses, dependency correction, falsification and replay.",
+      "science": "Examine the recorded same-source recurrence. Independent acquisition, physical mechanism, semantic claims and production approval are separate questions.",
+      "evidence": "rsif/RSIF-PUBLIC-REGISTER.json",
+      "prompt": "What is the Natural Order repair evidence?"
+    },
+    {
+      "id": "silicon",
+      "path": "native-silicon.html",
+      "title": "Native Silicon",
+      "label": "Hardware research",
+      "question": "Is the overall total enough?",
+      "human": "Two errors can cancel in a total while individual entries remain wrong. Explore why a matching sum is not always enough.",
+      "engineering": "The public exercise compares dimensionless accounting entries against required correspondences.",
+      "science": "Inspect the synthetic carrier and recorded development lineage separately. The exercise is not a physical silicon measurement.",
+      "evidence": "publications/native-silicon/README.md",
+      "prompt": "Where is the proof?"
+    },
+    {
+      "id": "math",
+      "path": "mathematics.html",
+      "title": "Mathematics",
+      "label": "Formal examination",
+      "question": "When does an example become a proof?",
+      "human": "A correct example is useful, but does not establish every possible case. Distinguish a bounded result from a general theorem.",
+      "engineering": "Find the declared assumptions, exact checks, source identities and reproducibility records.",
+      "science": "Examine each named proof, domain, correspondence and remaining obligation without inferring unrestricted closure.",
+      "evidence": "research-directory.html",
+      "prompt": "What is corrected NEW K?"
+    },
+    {
+      "id": "currency",
+      "path": "digital-currency.html",
+      "title": "Digital Currency",
+      "label": "Financial infrastructure",
+      "question": "Can participants preserve a consistent transfer record?",
+      "human": "Different participants need to agree about what moved. Agreement is not permission to create another transfer.",
+      "engineering": "The historical source describes authenticated movement, peer synchronization and ledger convergence on a private testnet.",
+      "science": "Examine the reported June 2026 milestone and its scope, not a production currency or a new independent run.",
+      "evidence": "proofs/digital-currency/HISTORICAL-TESTNET-RECORD.md",
+      "prompt": "What happens when approval changes before a payment settles?"
+    },
+    {
+      "id": "resilience",
+      "path": "systemic-resilience.html",
+      "title": "Systemic Resilience",
+      "label": "Shared infrastructure",
+      "question": "What happens when a shared condition changes?",
+      "human": "One shared dependency can affect several organizations. Ask which relationships remain supported when that condition changes.",
+      "engineering": "The public observatory examines a bounded synthetic model of shared infrastructure, incentives and independent authority.",
+      "science": "Inspect the declared inputs, exact synthetic results and limitations; real-world causal performance is not established by the model.",
+      "evidence": "publications/systemic-resilience/README.md",
+      "prompt": "What does consequence custody mean?"
+    },
+    {
+      "id": "discovery",
+      "path": "global-discovery.html",
+      "title": "Global Discovery",
+      "label": "Interactive learning",
+      "question": "Can I experience a mathematical relationship?",
+      "human": "Change a condition in an interactive example and see what stays true. You need not begin by reading a paper.",
+      "engineering": "The exhibits connect public mathematical records to bounded interactive representations.",
+      "science": "Follow each exhibit to its proof and receipt. The display illustrates a named result without extending its scope.",
+      "evidence": "publications/global-discovery/PUBLIC_RELEASE_MANIFEST.json",
+      "prompt": "What is the Natural Order?"
+    },
+    {
+      "id": "foundation",
+      "path": "foundation.html",
+      "title": "Foundation",
+      "label": "Common governing account",
+      "question": "What is a foundation before movement?",
+      "human": "Begin with the conditions that must hold before a proposed movement can continue.",
+      "engineering": "The public foundation distinguishes True Zero, Elements Basin, corrected NEW K, URK, AHMR and lawful continuation.",
+      "science": "Read the declared relationships and source evidence separately. Discovery chronology is not a dependency graph.",
+      "evidence": "natural-order-principle.html",
+      "prompt": "What is the Natural Order?"
+    },
+    {
+      "id": "atlas",
+      "path": "end-to-end.html",
+      "title": "End-to-End Atlas",
+      "label": "Complete examination",
+      "question": "How do the different parts fit together?",
+      "human": "Follow one proposed consequence from its governing conditions to the result and preserved record.",
+      "engineering": "The atlas connects mathematical basis, authority, continuity, admissibility, custody, replay and evidence.",
+      "science": "Inspect each stage under its declared scope. The atlas is a reading route, not an inferred dependency sequence.",
+      "evidence": "proofs/END-TO-END-ESTATE-REGISTER.json",
+      "prompt": "Where is the proof?"
+    }
+  ]
+}

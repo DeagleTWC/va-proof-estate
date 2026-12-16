@@ -19,7 +19,7 @@
   "files": [
     {
       "path": "native-silicon.html",
-      "git_blob_sha1": "1d5dd580d4561ceaae767ad89157f2e4a98ff778"
+      "git_blob_sha1": "8b03a48f489ce7d5bbf6781621358bdaa0927b2a"
     },
     {
       "path": "native-silicon.js",
@@ -87,5 +87,14 @@
   "protected_source_disclosed": false,
   "native_execution": false,
   "physical_validation": false,
-  "equipment_interface": false
+  "equipment_interface": false,
+  "educational_bridge_addendum": {
+    "date": "2026-12-16",
+    "scope": "Additive public reading panel and contextual Teacher navigation; original technical content and evidence standing unchanged",
+    "prior_page": {
+      "path": "native-silicon.html",
+      "git_blob_sha1": "1d5dd580d4561ceaae767ad89157f2e4a98ff778"
+    },
+    "prior_commit": "88cd288a765b36529161c551b26026bf9ba4f203"
+  }
 }
