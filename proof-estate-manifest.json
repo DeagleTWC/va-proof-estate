@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "dd140d08d58bb5b422b591b5943db480779b7d1676e5947f1019bbc008854ec2",
+  "currentSiteIndexSHA256": "7e01466532f91a21dacdaf68b27b2687c2e9353dc7f06834f460953b8fa9bd9f",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -612,7 +612,7 @@
     "scope": "Public presentation and navigation only; no change to scientific evidence, original carriers, or native operation.",
     "priorIndexCommit": "722c2bf55388873c634329b92acc09d77c95c1e0",
     "priorIndexSHA256": "bec6a0817ff72f12fc9f49a7dd5c8463f6e860c27ff36a1ab4088ad3bf71de6a",
-    "currentIndexSHA256": "dd140d08d58bb5b422b591b5943db480779b7d1676e5947f1019bbc008854ec2",
+    "currentIndexSHA256": "7e01466532f91a21dacdaf68b27b2687c2e9353dc7f06834f460953b8fa9bd9f",
     "homepageSection": "index.html#research-discoveries",
     "featuredRoutes": [
       "reflexsigma-fusion.html",
@@ -622,6 +622,8 @@
       "research-directory.html"
     ],
     "allExistingRoutesRetained": true,
-    "sealedReleaseUnchanged": true
+    "sealedReleaseUnchanged": true,
+    "initialNavigationIndexSHA256": "dd140d08d58bb5b422b591b5943db480779b7d1676e5947f1019bbc008854ec2",
+    "originalNavigationMultiplicityPreserved": true
   }
 }
