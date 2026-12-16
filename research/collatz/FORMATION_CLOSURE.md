@@ -2,6 +2,9 @@
 
 **HH3–R4 continuation · Edition 1.2 · 13 December 2026 · V.A. Proof Estate**
 
+> **16 December 2026 disposition:** The unrestricted formation theorem below remains preserved. Its former separation of formation closure from E01 is superseded at the estate level by [E01 True-Zero Closure Formalization](E01_TRUE_ZERO_CLOSURE_FORMALIZATION.md), which correlates formation, joint residual, Pre-Friction capacity and Lawful Continuance in the completed True-Zero / NEW K formalization.
+
+
 Companion to [exact formation](HH3_R4_FORMATION_AND_CLOSURE.md), [GEN R1 joint formation and pullback](GEN_R1_JOINT_FORMATION_AND_PULLBACK.md), and [dimensional interaction](PROOF.md). This record formalizes the global formation closure already implicit in their local refinement theorem. It is not a new kernel, a claim of historical priority, or a proof of terminal convergence.
 
 ## 1. Complete formed-history domain
