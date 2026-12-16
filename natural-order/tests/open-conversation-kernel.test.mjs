@@ -507,3 +507,15 @@ test('short disbelief about the previous explanation invites patient reconsidera
   assert.equal(answer.originalQuestion,original);
   assert.match(answer.introduction,/still learning|listen better/i);
 });
+
+test('the discovery principle survives a conversational follow-up with its source custody',()=>{
+  const conversation=create();
+  const first=conversation.ask('What is the order of discovery versus the Natural Order?');
+  assert.equal(first.kind,'lesson');
+  assert.equal(first.topic.id,'discovery-order');
+  assert.match(first.conversation.summary,/Discovery reveals order\. It does not create it\./);
+  const follow=conversation.ask('Can you explain that simply?');
+  assert.equal(follow.topic.id,'discovery-order');
+  assert.deepEqual(follow.sources,first.sources);
+  assert.ok(follow.sources.some(s=>s.href==='../natural-order-principle.html'));
+});

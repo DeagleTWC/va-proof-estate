@@ -2,7 +2,8 @@
 // The entries below explain reviewed standard topic copy in ordinary language;
 // they do not generate facts, judge evidence, or select a different lesson.
 const PLAIN_LEADS=Object.freeze({
-  'natural-order':'The Natural Order is the public V.A. account of how starting conditions shape what changes are possible and which effects may legitimately happen. It is a framework to examine against evidence, not a claim that every physical question has been settled.',
+  'natural-order':'The Natural Order is the public V.A. account of how starting conditions shape what changes are possible and which effects may legitimately happen. It is a framework to examine against evidence, not a claim that every physical question has been settled. Discovery reveals order. It does not create it.',
+  'discovery-order':'Discovery reveals order. It does not create it. When we learn about a relationship is different from what governs it or what an engineered system depends on.',
   'va-identity':'V.A. — The Shift examines whether a proposed action can acquire the right conditions to produce a real effect before that effect forms. Its public records describe particular designs and tests, each with limits you can inspect.',
   'teacher-purpose':'This Teacher helps you explore a question in ordinary language and follow public evidence. It offers a path for learning, not an answer to every possible question or access to private construction.',
   'about-terry':'Terry Snyder describes himself as an explorer who worked to discover and share the Natural Order. He asks this Teacher to be patient, explain clearly, welcome questions and put proof before power.',

@@ -1,6 +1,6 @@
-import {createHumanInteractionKernel} from './human-interaction-kernel.mjs?v=20261122-natural-order-31';
-import {reviewCognitiveTurn} from './cognitive-reasoning-kernel.mjs?v=20261122-natural-order-31';
-import {reviewConversationCompatibility} from './conversation-compatibility-kernel.mjs?v=20261122-natural-order-31';
+import {createHumanInteractionKernel} from './human-interaction-kernel.mjs?v=20261216-natural-order-32';
+import {reviewCognitiveTurn} from './cognitive-reasoning-kernel.mjs?v=20261216-natural-order-32';
+import {reviewConversationCompatibility} from './conversation-compatibility-kernel.mjs?v=20261216-natural-order-32';
 
 // A bounded, in-page conversational layer. It is deliberately not a general
 // language model: only clear, short anaphoric follow-ups reuse a prior lesson.
