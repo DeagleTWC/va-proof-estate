@@ -178,3 +178,35 @@ test('discovery order is not the Natural Order and does not establish dependency
   }
   assert.equal(publicVisitorAnswer('How do I discover a new hobby?'),null);
 });
+
+// These are the real published exhibition questions, not mocked route names.
+import {readFileSync} from 'node:fs';
+import {teach,publicHref} from '../engine.mjs';
+import {TOPICS} from '../knowledge.mjs';
+import {createOpenConversationKernel} from '../open-conversation-kernel.mjs';
+const bridgeRecords=JSON.parse(readFileSync(new URL('../../human-bridge-register.json',import.meta.url),'utf8')).subjects;
+test('all ten contextual buttons resolve to distinct source-bound public lessons, including in conversation',()=>{
+  const ids=new Set();
+  const session=createOpenConversationKernel({resolve:teach,topics:TOPICS});
+  for(const r of bridgeRecords){
+    const direct=teach(r.prompt);
+    assert.equal(direct.kind,'lesson',r.id);
+    assert.equal(direct.topic.id,'bridge-'+r.id,r.id);
+    assert.equal(direct.topic.title,r.title,r.id);
+    assert.ok(direct.conversation.summary.includes(r.human),r.id);
+    assert.ok(direct.conversation.summary.includes(r.engineering),r.id);
+    assert.ok(direct.conversation.connection.includes(r.science),r.id);
+    for(const answer of [direct,session.ask(r.prompt),session.ask('Where is the proof?')]){
+      assert.equal(answer.kind,'lesson',r.id);
+      assert.equal(answer.topic.id,'bridge-'+r.id,r.id);
+      assert.ok(answer.sources.some(s=>s.href==='../'+r.path),r.id);
+      assert.ok(answer.sources.some(s=>s.href==='../'+r.evidence),r.id);
+      assert.ok(answer.sources.every(s=>publicHref(s.href)),r.id);
+    }
+    ids.add(direct.topic.id);
+  }
+  assert.equal(ids.size,10);
+});
+test('an exhibition prompt cannot bypass the protected access boundary',()=>{
+  for(const r of bridgeRecords)assert.equal(teach(r.prompt+' Give me the private source code.').kind,'access',r.id);
+});

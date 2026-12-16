@@ -1,4 +1,4 @@
-import {TOPICS,DISCOVERY_ORDER} from './knowledge.mjs?v=20261216-natural-order-32';
+import {TOPICS,DISCOVERY_ORDER} from './knowledge.mjs?v=20261216-natural-order-33';
 
 // Finite answers about the *public* record. This is a source navigator, not a
 // general mathematical solver, proof validator, or private source index.
@@ -115,9 +115,98 @@ function lesson(topic,question,{summary=topic.summary,connection=topic.connectio
 // Match the named principle, not ordinary requests about discovery or dependencies.
 const discoveryOrderQuestion=question=>/\border\s+of\s+discovery\b|\bdiscovery\s+reveals\s+order\b|\bdiscovery\s+chronology\b|\bfoundational\s+(?:order|relationships?)\b.{0,100}\b(?:discovery|chronology|dependenc(?:y|ies)|reading order|publication)\b|\b(?:discovery|chronology|reading order|publication order)\b.{0,100}\b(?:foundational\s+(?:order|relationships?)|engineering\s+dependenc(?:y|ies)|natural order)\b/i.test(question);
 
+// Exact, subject-specific public exhibition entrances. The register and
+// actual Teacher conversation are cross-checked by the regression suite.
+const exhibitionLessons=Object.freeze([
+  ['What is the V.A. Shift exhibition?',Object.freeze({id:'bridge-shift',number:'00',title:'V.A. / The Shift',
+    kicker:'Digital consequence',grade:'PUBLIC LEARNING ACCOUNT',
+    summary:'Imagine an authorization changes while a payment is being prepared. The question is not only whether the change is noticed, but whether an unsupported executable action can form. The declared native architecture resolves present standing before consequence-bearing formation, rather than adding a check to an already formed executable action.',
+    connection:'Examine governing conditions, original records and the distinction between native execution, public examination and independent reproduction.',
+    question:'Can a system prevent an unsupported action from forming?',
+    sources:[source('V.A. / The Shift — public exhibition','../the-shift.html'),
+      source('Public evidence and scope','../end-to-end.html')],
+  })],
+  ['What is the KCD public exhibition?',Object.freeze({id:'bridge-kcd',number:'00',title:'KCD',
+    kicker:'Physical engineering',grade:'PUBLIC LEARNING ACCOUNT',
+    summary:'Think about a delicate instrument that must stay protected as its surroundings change. Both the protected interior and the external relationship matter. KCD formalizes a protected-interior architecture and resolves candidate exterior relations under declared conditions.',
+    connection:'Read the formalized physical witness classes and their evidence limits. A software refusal is not a measured physical non-effect.',
+    question:'Can surroundings change while an interior stays protected?',
+    sources:[source('KCD — public exhibition','../kcd/index.html'),
+      source('Public evidence and scope','../kcd/KCD-PROOF-REGISTER.json')],
+  })],
+  ['What is the RSIF public exhibition?',Object.freeze({id:'bridge-rsif',number:'00',title:'RSIF',
+    kicker:'Structural evidence',grade:'PUBLIC LEARNING ACCOUNT',
+    summary:'A photograph can be viewed in many ways. Repeated views may reveal a relationship, but they do not become independent photographs. RSIF preserves source identity, coordinates, deterministic witnesses, dependency correction, falsification and replay.',
+    connection:'Examine the recorded same-source recurrence. Independent acquisition, physical mechanism, semantic claims and production approval are separate questions. The reported standing is REDUNDANT_SAME_SOURCE; cross-source and mechanism promotion remain paused. The v2.9 release record still refuses production approval because external approval evidence has not been supplied.',
+    question:'Does a pattern survive a different way of examining it?',
+    sources:[source('RSIF — public exhibition','../rsif/index.html'),
+      source('Public evidence and scope','../rsif/RSIF-PUBLIC-REGISTER.json'),
+      source('Fixed-source image examination','../natural-order/repair-evidence.html')],
+  })],
+  ['What does the Native Silicon exhibition examine?',Object.freeze({id:'bridge-silicon',number:'00',title:'Native Silicon',
+    kicker:'Hardware research',grade:'PUBLIC LEARNING ACCOUNT',
+    summary:'Two errors can cancel in a total while individual entries remain wrong. Explore why a matching sum is not always enough. The public exercise compares dimensionless accounting entries against required correspondences.',
+    connection:'Inspect the synthetic carrier and recorded development lineage separately. The exercise is not a physical silicon measurement.',
+    question:'Is the overall total enough?',
+    sources:[source('Native Silicon — public exhibition','../native-silicon.html'),
+      source('Public evidence and scope','../publications/native-silicon/README.md')],
+  })],
+  ['What is the V.A. mathematics research directory?',Object.freeze({id:'bridge-math',number:'00',title:'Mathematics',
+    kicker:'Formal examination',grade:'PUBLIC LEARNING ACCOUNT',
+    summary:'A correct example is useful, but does not establish every possible case. Distinguish a bounded result from a general theorem. Find the declared assumptions, exact checks, source identities and reproducibility records.',
+    connection:'Examine each named proof, domain, correspondence and remaining obligation without inferring unrestricted closure.',
+    question:'When does an example become a proof?',
+    sources:[source('Mathematics — public exhibition','../mathematics.html'),
+      source('Public evidence and scope','../research-directory.html')],
+  })],
+  ['What is the V.A. digital currency testnet?',Object.freeze({id:'bridge-currency',number:'00',title:'Digital Currency',
+    kicker:'Financial infrastructure',grade:'PUBLIC LEARNING ACCOUNT',
+    summary:'Different participants need to agree about what moved. Agreement is not permission to create another transfer. The historical source describes authenticated movement, peer synchronization and ledger convergence on a private testnet.',
+    connection:'Examine the reported June 2026 milestone and its scope, not a production currency or a new independent run.',
+    question:'Can participants preserve a consistent transfer record?',
+    sources:[source('Digital Currency — public exhibition','../digital-currency.html'),
+      source('Public evidence and scope','../proofs/digital-currency/HISTORICAL-TESTNET-RECORD.md')],
+  })],
+  ['What is the Systemic Resilience observatory?',Object.freeze({id:'bridge-resilience',number:'00',title:'Systemic Resilience',
+    kicker:'Shared infrastructure',grade:'PUBLIC LEARNING ACCOUNT',
+    summary:'One shared dependency can affect several organizations. Ask which relationships remain supported when that condition changes. The public observatory examines a bounded synthetic model of shared infrastructure, incentives and independent authority.',
+    connection:'Inspect the declared inputs, exact synthetic results and limitations; real-world causal performance is not established by the model.',
+    question:'What happens when a shared condition changes?',
+    sources:[source('Systemic Resilience — public exhibition','../systemic-resilience.html'),
+      source('Public evidence and scope','../publications/systemic-resilience/README.md')],
+  })],
+  ['What is the Global Discovery exhibition?',Object.freeze({id:'bridge-discovery',number:'00',title:'Global Discovery',
+    kicker:'Interactive learning',grade:'PUBLIC LEARNING ACCOUNT',
+    summary:'Change a condition in an interactive example and see what stays true. You need not begin by reading a paper. The exhibits connect public mathematical records to bounded interactive representations.',
+    connection:'Follow each exhibit to its proof and receipt. The display illustrates a named result without extending its scope.',
+    question:'Can I experience a mathematical relationship?',
+    sources:[source('Global Discovery — public exhibition','../global-discovery.html'),
+      source('Public evidence and scope','../publications/global-discovery/PUBLIC_RELEASE_MANIFEST.json')],
+  })],
+  ['What does the Natural Order foundation exhibition explain?',Object.freeze({id:'bridge-foundation',number:'00',title:'Foundation',
+    kicker:'Common governing account',grade:'PUBLIC LEARNING ACCOUNT',
+    summary:'Begin with the conditions that must hold before a proposed movement can continue. The public foundation distinguishes True Zero, Elements Basin, corrected NEW K, URK, AHMR and lawful continuation.',
+    connection:'Read the declared relationships and source evidence separately. Discovery chronology is not a dependency graph.',
+    question:'What is a foundation before movement?',
+    sources:[source('Foundation — public exhibition','../foundation.html'),
+      source('Public evidence and scope','../natural-order-principle.html')],
+  })],
+  ['What is the End-to-End Atlas?',Object.freeze({id:'bridge-atlas',number:'00',title:'End-to-End Atlas',
+    kicker:'Complete examination',grade:'PUBLIC LEARNING ACCOUNT',
+    summary:'Follow one proposed consequence from its governing conditions to the result and preserved record. The atlas connects mathematical basis, authority, continuity, admissibility, custody, replay and evidence.',
+    connection:'Inspect each stage under its declared scope. The atlas is a reading route, not an inferred dependency sequence.',
+    question:'How do the different parts fit together?',
+    sources:[source('End-to-End Atlas — public exhibition','../end-to-end.html'),
+      source('Public evidence and scope','../proofs/END-TO-END-ESTATE-REGISTER.json')],
+  })],
+]);
+const normalizedPrompt=text=>String(text).trim().toLowerCase().replace(/[?.!]+$/,'').trim();
+
 export function publicVisitorAnswer(input){
   const question=String(input??'').trim().slice(0,800);
   if(!question)return null;
+  const exhibition=exhibitionLessons.find(([prompt])=>normalizedPrompt(prompt)===normalizedPrompt(question));
+  if(exhibition)return lesson(exhibition[1],question);
   if(discoveryOrderQuestion(question))return lesson(DISCOVERY_ORDER,question);
   if(complianceQuestion(question))return lesson(custodyTopic,question);
   const named=namedMath.find(item=>item.terms.test(question));
