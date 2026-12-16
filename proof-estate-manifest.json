@@ -565,5 +565,46 @@
     "priorIndexSHA256": "42f499096d6bd9f89fccd6f05904e498c84d9cb31081963c21907e3bb1b3088e",
     "currentIndexSourceCommit": "77798033385bcb62e7cf73b4c5a125f1781c5f6e",
     "currentIndexSHA256": "bec6a0817ff72f12fc9f49a7dd5c8463f6e860c27ff36a1ab4088ad3bf71de6a"
+  },
+  "goldResearchPresentationAddendum": {
+    "date": "2026-12-16",
+    "scope": "Presentation-only Hologram and Fusion reading editions, branded navigation and social metadata; AAR examination and systemic resilience visual palette normalization. Original source records, mathematical content, model behavior and evidence standing unchanged.",
+    "priorCommit": "a77ad38562e22348b44b09a339302ecb8105c83e",
+    "readingEditions": [
+      {
+        "page": "governed-hologram-record.html",
+        "source": "research/hologram/README.md"
+      },
+      {
+        "page": "reflexsigma-fusion-record.html",
+        "source": "research/reflexsigma-fusion/README.md"
+      }
+    ],
+    "legacyPaletteRepairs": [
+      "aar-examination/index.html",
+      "systemic-resilience.css"
+    ],
+    "priorPresentationDigests": [
+      {
+        "path": "governed-hologram.html",
+        "sha256": "4f829475f7cf7b10595dd28030210ee1696c35bd8363fe58d9f61b382e3f654e"
+      },
+      {
+        "path": "mathematics.html",
+        "sha256": "48487c4ab0c789e794c24c3df70fdce2af54f8ddeb83161bd86cfa2e310b6ae4"
+      },
+      {
+        "path": "reflexsigma-fusion.html",
+        "sha256": "99f2138160f9a201b4a01509407201976e96a2adc82be17ecd561d9bc9ebfd96"
+      },
+      {
+        "path": "aar-examination/index.html",
+        "sha256": "249551753bc95a3a6698a56638029ca1dc367be7e59f1b0b1eef0367dcb2f097"
+      },
+      {
+        "path": "systemic-resilience.css",
+        "sha256": "31f07c1791018fce922f73232fee2ce1c5e49c6205072fbc654f716f503b03dd"
+      }
+    ]
   }
 }

@@ -16,7 +16,7 @@
     },
     {
       "path": "systemic-resilience.css",
-      "sha256": "31f07c1791018fce922f73232fee2ce1c5e49c6205072fbc654f716f503b03dd"
+      "sha256": "f4e8d4a65f03be528a2e10002f8128fa83457da064504d0c28414ed4d5270e2c"
     },
     {
       "path": "systemic-resilience-model.mjs",
@@ -70,5 +70,14 @@
         "sha256": "ce5a09b569389d59af4f143eeffd511fada39790f3133ec546ffb733734ec28f"
       }
     ]
+  },
+  "gold_presentation_addendum": {
+    "date": "2026-12-16",
+    "scope": "Palette-only update to match obsidian and antique-gold estate branding. Model, runtime behavior, original evidence and standing unchanged.",
+    "prior_commit": "a77ad38562e22348b44b09a339302ecb8105c83e",
+    "prior_css": {
+      "path": "systemic-resilience.css",
+      "sha256": "31f07c1791018fce922f73232fee2ce1c5e49c6205072fbc654f716f503b03dd"
+    }
   }
 }
