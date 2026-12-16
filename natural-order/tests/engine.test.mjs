@@ -588,3 +588,13 @@ test('catalog carries only public evidence-grade routes', () => {
   assert.equal(publicHref('../../private_data/secret.txt'), false);
   assert.equal(publicHref('https:'+'//evil.example.com/a'), false);
 });
+
+test('Teacher routes the author’s discovery principle through the public conversational path',()=>{
+  const result=teach('What is the order of discovery versus the Natural Order?');
+  assert.equal(result.kind,'lesson');
+  assert.equal(result.topic.id,'discovery-order');
+  assert.match(result.conversation.summary,/Discovery reveals order\. It does not create it\./);
+  assert.ok(result.sources.some(s=>s.href==='../publications/natural-order/DISCOVERY-AND-NATURAL-ORDER-REGISTER.json'));
+  assert.match(teach('What is the Natural Order?').topic.summary,/Discovery reveals order\. It does not create it\./);
+  assert.equal(teach('Show the full private NEW K formula').kind,'access');
+});

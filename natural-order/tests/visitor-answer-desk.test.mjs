@@ -166,3 +166,15 @@ test('a general Natural Order field question cannot override named mathematics o
   assert.equal(publicVisitorAnswer('What is the natural order of events at a black hole horizon?'),null);
   assert.equal(publicVisitorAnswer('What is the natural order of the stars and dark matter?'),null);
 });
+
+test('discovery order is not the Natural Order and does not establish dependency',()=>{
+  for(const question of ['What is the order of discovery?', 'Discovery reveals order. What does that mean?', 'Does publication order establish engineering dependencies?', 'How does discovery chronology differ from the Natural Order?']){
+    const answer=publicVisitorAnswer(question);
+    assert.equal(answer?.topic.id,'discovery-order',question);
+    assert.match(answer.conversation.summary,/Discovery reveals order\. It does not create it\./);
+    assert.match(answer.conversation.connection,/no new dependency edges confirmed/);
+    assert.ok(includesSource(answer,'../natural-order-principle.html'));
+    assert.ok(includesSource(answer,'../publications/natural-order/DISCOVERY-AND-NATURAL-ORDER-REGISTER.json'));
+  }
+  assert.equal(publicVisitorAnswer('How do I discover a new hobby?'),null);
+});

@@ -1,4 +1,4 @@
-import {TOPICS} from './knowledge.mjs?v=20261122-natural-order-31';
+import {TOPICS,DISCOVERY_ORDER} from './knowledge.mjs?v=20261216-natural-order-32';
 
 // Finite answers about the *public* record. This is a source navigator, not a
 // general mathematical solver, proof validator, or private source index.
@@ -112,9 +112,13 @@ function lesson(topic,question,{summary=topic.summary,connection=topic.connectio
     conversation:{summary,connection,question:topic.question}};
 }
 
+// Match the named principle, not ordinary requests about discovery or dependencies.
+const discoveryOrderQuestion=question=>/\border\s+of\s+discovery\b|\bdiscovery\s+reveals\s+order\b|\bdiscovery\s+chronology\b|\bfoundational\s+(?:order|relationships?)\b.{0,100}\b(?:discovery|chronology|dependenc(?:y|ies)|reading order|publication)\b|\b(?:discovery|chronology|reading order|publication order)\b.{0,100}\b(?:foundational\s+(?:order|relationships?)|engineering\s+dependenc(?:y|ies)|natural order)\b/i.test(question);
+
 export function publicVisitorAnswer(input){
   const question=String(input??'').trim().slice(0,800);
   if(!question)return null;
+  if(discoveryOrderQuestion(question))return lesson(DISCOVERY_ORDER,question);
   if(complianceQuestion(question))return lesson(custodyTopic,question);
   const named=namedMath.find(item=>item.terms.test(question));
   if(named)return lesson(mathTopic,question,{summary:named.summary,

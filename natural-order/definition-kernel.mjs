@@ -5,6 +5,15 @@ const define=(term,short,explanation,href,title,aliases=[])=>({
   term,short,explanation,aliases,source:{href,title},
 });
 export const DEFINITIONS=Object.freeze([
+  define('Discovery chronology','when a relationship was discovered or published',
+    'Historical dates preserve discovery and formalization, not the foundational order itself.',
+    '../natural-order-principle.html','Natural Order foundational principle'),
+  define('Foundational relationship','the governing relationship itself',
+    'Its controlling scientific source establishes its scope; publication order does not establish a dependency.',
+    '../natural-order-principle.html','Natural Order foundational principle',['foundational relationships']),
+  define('Engineering dependency','a source-confirmed relationship between engineered components',
+    'Identify the controlling engineering source, version and direction. Do not infer a dependency from reading or discovery order.',
+    '../natural-order-principle.html','Natural Order foundational principle',['engineering dependencies']),
   define('V.A.','the system called The Shift',
     'V.A. — The Shift is the name of the system and proof estate described by Terry Snyder. The public record presents its proposed foundation and bounded engineering evidence; each application must be examined at its documented scope.',
     '../foundation.html','V.A. foundation',['V.A. — The Shift']),

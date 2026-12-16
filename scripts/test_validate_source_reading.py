@@ -10,7 +10,7 @@ class ReaderTests(unittest.TestCase):
         tmp=tempfile.TemporaryDirectory(prefix="va-reader-")
         self.addCleanup(tmp.cleanup)
         self.root=Path(tmp.name)
-        for n in ("source-reading.html","foundation.html","reviewer-route.html"):
+        for n in ("source-reading.html","foundation.html","reviewer-route.html","natural-order-principle.html"):
             shutil.copy2(ROOT/n,self.root/n)
         for n in ROOT.rglob("*"):
             if n.is_file() and n.suffix in (".md",".json") and n.is_relative_to(ROOT):
@@ -23,6 +23,10 @@ class ReaderTests(unittest.TestCase):
 
     def test_current_reader(self):
         self.assertEqual(validate(self.root), [])
+
+    def test_missing_principle_is_detected(self):
+        (self.root/"natural-order-principle.html").unlink()
+        self.assertTrue(any("natural-order-principle.html" in e and "missing or unsafe" in e for e in validate(self.root)))
 
     def test_missing_original_is_detected(self):
         (self.root/"proofs/CLAIM-TO-CARRIER.json").unlink()
