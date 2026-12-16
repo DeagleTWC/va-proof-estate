@@ -1,0 +1,79 @@
+{
+  "schema": "VA-RSIF-PUBLIC-EXHIBITION-1",
+  "issued": "2026-12-16",
+  "owners": [
+    "Terry Allen Snyder",
+    "Samantha Revita"
+  ],
+  "category": "Portable Evidence and Replay Infrastructure for Image-Based Research",
+  "parent": "Universal Resolving Kernel Generator v0.1 (as named in formal statement)",
+  "chronologyNotNaturalOrder": true,
+  "scientificStanding": "REDUNDANT_SAME_SOURCE",
+  "crossSourcePromotion": "PAUSED",
+  "mechanismPromotion": "PAUSED",
+  "release": {
+    "id": "RSIF-2.9.0-EXTERNAL-APPROVAL-CAMPAIGN-OPERATIONS",
+    "status": "EXTERNAL_APPROVAL_EXECUTION",
+    "approval": "PRODUCTION_APPROVAL_REFUSED",
+    "externalApprovalEvidenceSupplied": false
+  },
+  "history": [
+    {
+      "version": "0.8",
+      "name": "Portable Click-and-Go",
+      "reportedTestsPassed": 22,
+      "record": "PORTABLE_TEST_RESULTS.txt",
+      "scope": "Portable source-bound analytical evidence and replay.",
+      "testEvidence": "Historical package report; not independently reproduced by this exhibition"
+    },
+    {
+      "version": "2.0",
+      "name": "Discovery Campaign",
+      "reportedTestsPassed": 41,
+      "record": "PORTABLE_TEST_RESULTS.txt",
+      "scope": "Governed discovery campaigns with controls and bounded claims.",
+      "testEvidence": "Historical package report; not independently reproduced by this exhibition"
+    },
+    {
+      "version": "2.1.0",
+      "name": "Team Evidence and Replay",
+      "reportedTestsPassed": 44,
+      "record": "TEST_RESULTS_v2_1_0.txt",
+      "scope": "Team evidence, coordination and replay.",
+      "testEvidence": "Historical package report; not independently reproduced by this exhibition"
+    },
+    {
+      "version": "2.7.0",
+      "name": "Production Activation and Lifecycle",
+      "reportedTestsPassed": 67,
+      "record": "TEST_RESULTS_v2_7_0.txt",
+      "scope": "Controlled production admission and lifecycle capability.",
+      "testEvidence": "Historical package report; not independently reproduced by this exhibition"
+    },
+    {
+      "version": "2.9.0",
+      "name": "External Approval Campaign Operations",
+      "reportedTestsPassed": 72,
+      "record": "TEST_RESULTS_v2_9_0.txt",
+      "scope": "External approval operations with final approval withheld until verified external evidence is supplied.",
+      "testEvidence": "Historical package report; not independently reproduced by this exhibition"
+    }
+  ],
+  "sourceIdentities": [
+    {
+      "title": "Redundant Structural Information Field — Formal Statement v1.0",
+      "documentId": "RSIF-URK-FS-001",
+      "date": "2026-07-18",
+      "sha256": "4b2504f7c494597b8b4a62f0ea33ec5c2cb9a7383cb5d520da244f80ffd914b4",
+      "custody": "Original retained; public-safe summary published here"
+    },
+    {
+      "title": "RSIF Public Overview v1.0",
+      "sha256": "1d3af55603bad11ea25170c67e7de20ae63436f5f2b6f7b7630e7f7df96c7abc",
+      "custody": "Original retained; public-safe summary published here"
+    }
+  ],
+  "protectedConstructionReleased": false,
+  "commercialTermsReleased": false,
+  "controlledArchivesReleased": false
+}
