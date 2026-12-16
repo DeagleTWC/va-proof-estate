@@ -1,0 +1,102 @@
+{
+  "schema": "va-public-lineage-interpretation/1.0",
+  "id": "VA-NO-PRINCIPLE-001",
+  "issued": "2026-12-16",
+  "authority": "Terry Allen Snyder — author-supplied foundational interpretation",
+  "statement": {
+    "title": "The Order of Discovery Is Not the Natural Order",
+    "paragraphs": [
+      "The sequence in which humanity discovers, formalizes and expresses a governing relationship does not determine its foundational order.",
+      "Historical records preserve the order of discovery. The Natural Order establishes the governing relationships themselves.",
+      "Discovery reveals order. It does not create it."
+    ],
+    "author": "Terry Allen Snyder"
+  },
+  "recognition": {
+    "label": "THE NATURAL ORDER · FOUNDATIONAL PRINCIPLE",
+    "short": "Discovery reveals order. It does not create it.",
+    "rule": "The order of discovery must never be confused with the Natural Order."
+  },
+  "interpretation": {
+    "discovery_chronology": "The dated sequence in which a relationship was discovered, formalized, recorded or published. Preserve original dates and attribution.",
+    "foundational_relationship": "A governing relationship itself, established by its controlling scientific source and applicable scope, not by publication chronology.",
+    "engineering_dependency": "A source-confirmed dependency in an engineered system. Identify its source, version and direction rather than inferring it from reading order."
+  },
+  "governing_rule": "Do not infer foundational relationships or engineering dependencies from discovery chronology, publication numbering, presentation order, or an explanatory sequence. Do not infer discovery chronology from a dependency graph. Refer to the applicable original controlling source.",
+  "dependency_confirmation": {
+    "status": "NOT REVISED — SOURCE CONFIRMATION REQUIRED",
+    "existing_lineage_preserved": true,
+    "confirmed_new_edges": [],
+    "rule": "Any exact dependency addition, removal or direction change requires custodian confirmation and an identified controlling source; preserve the prior record."
+  },
+  "existing_semantic_contract": "publications/natural-order/NATURAL-ORDER-MACHINE-SEMANTIC-CONTRACT.json",
+  "original_scientific_publication": "publications/natural-order/NATURAL-ORDER-ONE-GOVERNING-RELATION.md",
+  "existing_engineering_atlas": "end-to-end.html",
+  "original_records_unchanged": true,
+  "evidence_standing_unchanged": true,
+  "native_engineering_unchanged": true,
+  "reference_page": "natural-order-principle.html",
+  "reference_points": [
+    {
+      "path": "index.html",
+      "placement": "prominent homepage",
+      "footer": true
+    },
+    {
+      "path": "foundation.html",
+      "placement": "complete explanation",
+      "footer": true
+    },
+    {
+      "path": "the-shift.html",
+      "placement": "opening editorial clarification",
+      "footer": true
+    },
+    {
+      "path": "mathematics.html",
+      "placement": "publication and lineage",
+      "footer": true
+    },
+    {
+      "path": "natural-order/index.html",
+      "placement": "permanent teaching principle",
+      "footer": true
+    },
+    {
+      "path": "end-to-end.html",
+      "placement": "reading order versus dependency",
+      "footer": true
+    },
+    {
+      "path": "research-publication.html",
+      "placement": "editorial reference for historical publications",
+      "footer": true
+    },
+    {
+      "path": "source-reading.html",
+      "placement": "editorial reference for historical publications",
+      "footer": true
+    },
+    {
+      "path": "reviewer-route.html",
+      "placement": "public navigation",
+      "footer": true
+    },
+    {
+      "path": "research-directory.html",
+      "placement": "public navigation",
+      "footer": true
+    },
+    {
+      "path": "partner-review.html",
+      "placement": "public navigation",
+      "footer": true
+    },
+    {
+      "path": "discover.html",
+      "placement": "public navigation",
+      "footer": true
+    }
+  ],
+  "archive_policy": "Original PDFs, manuscripts, receipts, source archives and frozen historical release pages are not edited. The publication map and reading desk carry the editorial reference."
+}
