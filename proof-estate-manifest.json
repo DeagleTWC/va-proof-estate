@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "5f2f38e6d16bc179518e9ed8ce6a989cec438805bdc5e19fcee073cdabb34f3e",
+  "currentSiteIndexSHA256": "6fdd190e4ec8d700386f381a2e7ab16bf6f2c02abaa01aa9cb7a7e3d989d507e",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -631,7 +631,7 @@
     "scope": "Presentation and navigation only. Original scientific records, mathematical formulas, historical milestone text and evidence standing remain unchanged.",
     "priorIndexCommit": "c300726fd0531debf041179f4744e10d4d55b0d6",
     "priorIndexSHA256": "7e01466532f91a21dacdaf68b27b2687c2e9353dc7f06834f460953b8fa9bd9f",
-    "currentIndexSHA256": "5f2f38e6d16bc179518e9ed8ce6a989cec438805bdc5e19fcee073cdabb34f3e",
+    "currentIndexSHA256": "6fdd190e4ec8d700386f381a2e7ab16bf6f2c02abaa01aa9cb7a7e3d989d507e",
     "numberedMathematicsSourceIndexEntries": 26,
     "namedMathematicsPresentationExhibits": 33,
     "researchDirectoryRoutes": 46,
@@ -639,7 +639,7 @@
     "rc4DigestSource": "reflexsigma-rc4/README.md",
     "historicalMilestoneArchive": {
       "page": "historical-milestones.html",
-      "sha256": "217f3fa4de0564350b4424c3f9699916dc41d30199b3d8adfdf21ba5435c5f93",
+      "sha256": "a722b16c6a6eca5e6e2c50e635cf9d47780c65543d94db76e4dd0f9115a0770f",
       "originalSectionCount": 13,
       "firstMilestone": 7,
       "lastMilestone": 19,
@@ -662,6 +662,7 @@
     },
     "sourceStandingUnchanged": true,
     "protectedConstructionReleased": false,
-    "sealedReleaseUnchanged": true
+    "sealedReleaseUnchanged": true,
+    "priorTypographyIndexSHA256": "5f2f38e6d16bc179518e9ed8ce6a989cec438805bdc5e19fcee073cdabb34f3e"
   }
 }
