@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "7e01466532f91a21dacdaf68b27b2687c2e9353dc7f06834f460953b8fa9bd9f",
+  "currentSiteIndexSHA256": "5f2f38e6d16bc179518e9ed8ce6a989cec438805bdc5e19fcee073cdabb34f3e",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -625,5 +625,43 @@
     "sealedReleaseUnchanged": true,
     "initialNavigationIndexSHA256": "dd140d08d58bb5b422b591b5943db480779b7d1676e5947f1019bbc008854ec2",
     "originalNavigationMultiplicityPreserved": true
+  },
+  "researchUXRefinement": {
+    "date": "2026-12-16",
+    "scope": "Presentation and navigation only. Original scientific records, mathematical formulas, historical milestone text and evidence standing remain unchanged.",
+    "priorIndexCommit": "c300726fd0531debf041179f4744e10d4d55b0d6",
+    "priorIndexSHA256": "7e01466532f91a21dacdaf68b27b2687c2e9353dc7f06834f460953b8fa9bd9f",
+    "currentIndexSHA256": "5f2f38e6d16bc179518e9ed8ce6a989cec438805bdc5e19fcee073cdabb34f3e",
+    "numberedMathematicsSourceIndexEntries": 26,
+    "namedMathematicsPresentationExhibits": 33,
+    "researchDirectoryRoutes": 46,
+    "excludedPlaceholderCount": 1,
+    "rc4DigestSource": "reflexsigma-rc4/README.md",
+    "historicalMilestoneArchive": {
+      "page": "historical-milestones.html",
+      "sha256": "217f3fa4de0564350b4424c3f9699916dc41d30199b3d8adfdf21ba5435c5f93",
+      "originalSectionCount": 13,
+      "firstMilestone": 7,
+      "lastMilestone": 19,
+      "legacyHomeAnchors": [
+        "historical-carrier-admission",
+        "offline-historical-inventory",
+        "multi-pilot-evidence",
+        "third-party-byo-workflow",
+        "historical-source-reconciliation",
+        "historic-original-source-bytes",
+        "original-v12-build-evidence",
+        "historical-connected-run-lineage",
+        "independent-effect-qualification",
+        "historic-third-party-review-originals",
+        "historic-differential-source-recovery",
+        "native-witness-original-release-seal",
+        "original-preserving-review-reissue"
+      ],
+      "sourceTextAndLinksPreserved": true
+    },
+    "sourceStandingUnchanged": true,
+    "protectedConstructionReleased": false,
+    "sealedReleaseUnchanged": true
   }
 }
