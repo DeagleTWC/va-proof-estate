@@ -2,6 +2,9 @@
 
 **HH3–R4 continuation · Edition 1.1 · 12 December 2026 · V.A. Proof Estate**
 
+> **16 December 2026 disposition:** This working checkpoint is preserved for lineage. Its E01 OPEN disposition is superseded by [E01 True-Zero Closure Formalization](E01_TRUE_ZERO_CLOSURE_FORMALIZATION.md), which correlates these exact joint-formation and pullback results with the completed NEW K / URK / Pre-Friction / Lawful Continuance framework.
+
+
 Companion to [dimensional interaction](PROOF.md) and [the two formal questions](HH3_R4_FORMATION_AND_CLOSURE.md). All earlier mathematics remains preserved. This supplement consolidates the latest Dimensional GEN R1 examinations. The unrestricted E01 conclusion remains open; no claim of novelty over previously established families is made.
 
 ## 1. Complete dimensional difference
