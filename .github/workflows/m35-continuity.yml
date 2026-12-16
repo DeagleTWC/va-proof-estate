@@ -21,6 +21,9 @@ on:
       - 'reviewer-route.html'
       - 'source-reading.html'
       - 'proof-estate-manifest.json'
+      - 'publications/natural-order/**'
+      - 'natural-order/index.html'
+      - 'natural-order-principle.css'
       - '*.png'
       - '*.jpg'
       - '*.svg'
@@ -46,6 +49,9 @@ on:
       - 'reviewer-route.html'
       - 'source-reading.html'
       - 'proof-estate-manifest.json'
+      - 'publications/natural-order/**'
+      - 'natural-order/index.html'
+      - 'natural-order-principle.css'
       - '*.png'
       - '*.jpg'
       - '*.svg'
@@ -82,6 +88,8 @@ jobs:
         run: python3 scripts/validate_m34_continuity.py
       - name: Run tampering and stale-status negative controls
         run: python3 scripts/test_validate_m34_continuity.py
+      - name: Verify Natural Order foundational interpretation and negative controls
+        run: python3 scripts/validate_natural_order_principle.py
       - name: Verify local links and anchor navigation across public estate
         run: python3 scripts/validate_public_links.py
       - name: Validate accessible public reviewer route and source-bound evidence standings
