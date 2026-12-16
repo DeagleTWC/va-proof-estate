@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "18cd99c1a3feec0222d950af70b89a942e95edb1a8f29241ed22583855464bc9",
+  "currentSiteIndexSHA256": "7cfc99424d9023638e7c29a359104ab57ace1bd787b123a5eee8df1a7e654d02",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -481,5 +481,15 @@
     "priorIndexCommit": "267f32d1e6a300c3b7d0222df643b78d85fee99a",
     "priorIndexSHA256": "63b38f1c5f420474df49a0b75c58d171b094c9e1fdb1da63fc36e577c27a0050",
     "reference_points": 12
+  },
+  "kcdExhibition": {
+    "date": "2026-12-16",
+    "page": "kcd/index.html",
+    "priorIndexCommit": "4a777bffb958ed7c317a731793e9aed5144a4f11",
+    "priorIndexSHA256": "18cd99c1a3feec0222d950af70b89a942e95edb1a8f29241ed22583855464bc9",
+    "scope": "Public-safe exhibition and application family; original source custody and evidence standing unchanged",
+    "applicationDirections": 10,
+    "originalPhysicalRegister": "kcd/KCD-PROOF-REGISTER.json",
+    "protectedConstructionReleased": false
   }
 }
