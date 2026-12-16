@@ -2,35 +2,8 @@ name: Recent Mathematical Publication Custody and Replay
 on:
   push:
     branches: [main]
-    paths:
-      - "index.html"
-      - "proof-estate-manifest.json"
-      - "research/**"
-      - "publications/the-shift/**"
-      - "publications/global-discovery/**"
-      - "global-discovery.js"
-      - "global-discovery.css"
-      - "proofs/digital-currency/**"
-      - "scripts/validate_static_public_safety.py"
-      - "scripts/test_validate_static_public_safety.py"
-      - "*.html"
-      - "scripts/verify_recent_publications.py"
-      - ".github/workflows/recent-publication-integrity.yml"
   pull_request:
-    paths:
-      - "index.html"
-      - "proof-estate-manifest.json"
-      - "research/**"
-      - "publications/the-shift/**"
-      - "publications/global-discovery/**"
-      - "global-discovery.js"
-      - "global-discovery.css"
-      - "proofs/digital-currency/**"
-      - "scripts/validate_static_public_safety.py"
-      - "scripts/test_validate_static_public_safety.py"
-      - "*.html"
-      - "scripts/verify_recent_publications.py"
-      - ".github/workflows/recent-publication-integrity.yml"
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -52,5 +25,7 @@ jobs:
         run: |
           python scripts/validate_static_public_safety.py
           python scripts/test_validate_static_public_safety.py
+      - name: Discover all public release manifests and verify their custody coverage
+        run: python scripts/validate_publication_coverage.py
       - name: Verify publication custody, negative controls and exact archived receipts
         run: python scripts/verify_recent_publications.py
