@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "6fdd190e4ec8d700386f381a2e7ab16bf6f2c02abaa01aa9cb7a7e3d989d507e",
+  "currentSiteIndexSHA256": "e4f186de63c72a3b9cb56b078729e99a890afa6cb6c32a54b52f53756bf6ab85",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -639,7 +639,7 @@
     "rc4DigestSource": "reflexsigma-rc4/README.md",
     "historicalMilestoneArchive": {
       "page": "historical-milestones.html",
-      "sha256": "a722b16c6a6eca5e6e2c50e635cf9d47780c65543d94db76e4dd0f9115a0770f",
+      "sha256": "63c028746c981bff80e42b5325f9eaa22885d76c4e69bf5db1531b6818f3e237",
       "originalSectionCount": 13,
       "firstMilestone": 7,
       "lastMilestone": 19,
@@ -658,7 +658,8 @@
         "native-witness-original-release-seal",
         "original-preserving-review-reissue"
       ],
-      "sourceTextAndLinksPreserved": true
+      "sourceTextAndLinksPreserved": true,
+      "priorSharedNavigationSHA256": "a722b16c6a6eca5e6e2c50e635cf9d47780c65543d94db76e4dd0f9115a0770f"
     },
     "sourceStandingUnchanged": true,
     "protectedConstructionReleased": false,
@@ -674,5 +675,40 @@
     "releaseRecord": "publications/natural-order/TERMINOLOGY-RELEASE.json",
     "pdfSHA256": "70822e00e9ae7c2369e9ecc41ad2f854f39818fcbc30dea3ffd113d51a18622c",
     "scope": "public explanatory guide; unchanged evidence standing and protected construction"
+  },
+  "estatePresentationAccuracyRefinement": {
+    "date": "2026-12-16",
+    "scope": "Public navigation, typography, HTML heading hierarchy, explanatory labels, and accurate publication status only; original scientific/formal statements, original PDF bytes, historical milestone bodies and evidence standings remain unchanged.",
+    "priorIndexCommit": "d17e1fe8ae4cebf714534b5d3c520713daea2793",
+    "priorIndexSHA256": "6fdd190e4ec8d700386f381a2e7ab16bf6f2c02abaa01aa9cb7a7e3d989d507e",
+    "currentIndexSHA256": "e4f186de63c72a3b9cb56b078729e99a890afa6cb6c32a54b52f53756bf6ab85",
+    "originalPublicPdfManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
+    "originalPublicPdfCount": 4,
+    "researchDirectoryRoutes": 48,
+    "addedDiscoveryRoutes": [
+      "natural-order-terminology.html",
+      "historical-milestones.html"
+    ],
+    "commonResearchNavigation": "research-navigation.css",
+    "sharedNavigationPages": [
+      "research-directory.html",
+      "natural-order-terminology.html",
+      "hodge.html",
+      "mathematics.html",
+      "research-publication.html",
+      "understand.html",
+      "reflexsigma-fusion.html",
+      "governed-hologram.html",
+      "quantum.html",
+      "historical-milestones.html",
+      "quantum-record.html",
+      "reflexsigma-fusion-record.html",
+      "governed-hologram-record.html"
+    ],
+    "hodgeHeadingHierarchy": "PRESENTATION_ONLY__SOURCE_WORDING_AND_ANCHORS_PRESERVED",
+    "historicalMilestonePresentationSHA256": "63c028746c981bff80e42b5325f9eaa22885d76c4e69bf5db1531b6818f3e237",
+    "terminologyInterpretationScopeUnchanged": true,
+    "scientificStandingUnchanged": true,
+    "priorSealedReleaseUnchanged": true
   }
 }

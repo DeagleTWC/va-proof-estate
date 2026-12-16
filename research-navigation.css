@@ -1,0 +1,21 @@
+/* Shared presentation-only navigation for principal public research routes. */
+header.research-header,body.va-gold-site header.research-header{
+ max-width:1180px;width:min(100%,1180px);margin:auto;padding:18px 28px;
+ display:flex;justify-content:space-between;align-items:center;gap:16px 24px;flex-wrap:wrap;
+ border:0;border-bottom:1px solid #70502e;box-sizing:border-box;background:transparent;
+}
+header.research-header .brand.va-brand,body.va-gold-site header.research-header .brand.va-brand{
+ display:inline-flex;align-items:center;gap:12px;min-width:0;
+ font-weight:400;letter-spacing:normal;color:#f5ebdb;text-decoration:none;
+}
+header.research-header .va-sigil{width:45px;height:45px;flex:none;object-fit:contain;display:block}
+header.research-header .va-name{display:block;color:#f6dfb3;font:500 17px/1.15 Georgia,"Times New Roman",serif;letter-spacing:.025em}
+header.research-header .va-tagline{display:block;margin-top:5px;color:#c9a16b;font:600 9px/1.3 ui-monospace,Consolas,monospace;letter-spacing:.16em;text-transform:uppercase}
+header.research-header nav{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px;padding:0;border:0;margin:0;max-width:100%}
+header.research-header nav a,body.va-gold-site header.research-header nav a{font:650 11px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.035em;color:#e0c7a2;white-space:normal;text-decoration:none;text-underline-offset:4px}
+header.research-header nav a:hover,header.research-header nav a:focus-visible{color:#ffe1a3;text-decoration:underline}
+header.research-header a:focus-visible{outline:2px solid #f3cb80;outline-offset:4px}
+@media(max-width:650px){header.research-header,body.va-gold-site header.research-header{padding:15px 18px;gap:14px}header.research-header nav{gap:10px 15px}header.research-header .va-sigil{width:38px;height:38px}header.research-header .va-name{font-size:15px}}
+@media print{header.research-header{display:none!important}}
+
+.research-skip{position:absolute;top:-100px;left:16px;background:#f3cb80;color:#090807;padding:10px;z-index:10}.research-skip:focus{top:12px}
