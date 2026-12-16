@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "755e5b0918768cdcd155bbaa1bb7edf30091f541fb3fe7bb026b5656482f4132",
+  "currentSiteIndexSHA256": "63b38f1c5f420474df49a0b75c58d171b094c9e1fdb1da63fc36e577c27a0050",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -458,5 +458,18 @@
       "reviewer-route.html"
     ],
     "sealedReleaseUnchanged": true
+  },
+  "publicNavigationAndDueDiligence": {
+    "date": "2026-12-16",
+    "priorIndexSHA256": "755e5b0918768cdcd155bbaa1bb7edf30091f541fb3fe7bb026b5656482f4132",
+    "priorIndexCommit": "9099c9915af3deb2825dc12567965c469181dc08",
+    "scope": "Public presentation, source-bound accomplishments, local research search, partner orientation and Markdown link-checker repair; no native or scientific standing change",
+    "achievements": "index.html#achievements",
+    "researchDirectory": "research-directory.html",
+    "indexedMathematicsRecords": 26,
+    "additionalDiscoveryRoutes": 14,
+    "partnerEntrance": "partner-review.html",
+    "linkChecker": "scripts/validate_public_links.py",
+    "historicalReleaseUnchanged": true
   }
 }

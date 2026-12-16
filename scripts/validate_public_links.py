@@ -41,6 +41,9 @@ class LinkParser(HTMLParser):
 def remove_fenced_code(text):
     result = []
     fence = None
+    indented_code = False
+    list_context = False
+    previous_blank = True
     for line in text.splitlines():
         match = FENCE.match(line)
         if match:
@@ -50,8 +53,27 @@ def remove_fenced_code(text):
             elif delim[0] == fence[0] and len(delim) >= fence[1]:
                 fence = None
             result.append("")
-        else:
-            result.append("" if fence else line)
+            previous_blank = False
+            continue
+        if fence:
+            result.append("")
+            continue
+        # A four-space/tab code block starts after a blank line (or at the
+        # start of a document). Preserve indented list content: indentation
+        # there can be legitimate Markdown links rather than literal code.
+        blank = not line.strip()
+        indented = line.startswith(("    ", "\t"))
+        if indented_code and not blank and not indented:
+            indented_code = False
+        if not blank and not indented:
+            if re.match(r"^ {0,3}(?:[-+*]|\d+[.)])\s+", line):
+                list_context = True
+            elif previous_blank and not line.startswith(" "):
+                list_context = False
+        if indented and previous_blank and not list_context:
+            indented_code = True
+        result.append("" if indented_code else line)
+        previous_blank = blank
     return "\n".join(result)
 
 
@@ -136,10 +158,32 @@ def inspect(root=ROOT, scope=None):
     return errors
 
 
+
+def regression_checks():
+    """Keep literal math/code out of link parsing; retain actual links."""
+    from tempfile import TemporaryDirectory
+    with TemporaryDirectory() as directory:
+        root = Path(directory)
+        doc = root / "proof.md"
+        (root / "present.md").write_text("# Existing\n", encoding="utf-8")
+        doc.write_text("Equation:\n\n    E = Σ ([h_S](P−Q))².\n\n[real](present.md)\n\n- List item\n\n    [nested](present.md)\n\nEnd.\n\n```\n[fenced](missing.md)\n```\n", encoding="utf-8")
+        if inspect(root, [doc]):
+            raise AssertionError("Literal code or valid links rejected")
+        doc.write_text(doc.read_text(encoding="utf-8").replace("[nested](present.md)", "[nested](missing-nested.md)") + "\n[broken](missing.md)\n", encoding="utf-8")
+        errors = inspect(root, [doc])
+        if len(errors) != 2 or not all(any(name in error for error in errors) for name in ("missing-nested.md", "missing.md")):
+            raise AssertionError(f"Real broken links missed: {errors}")
+        html = root / "page.html"
+        html.write_text('<a href="#missing">bad anchor</a>', encoding="utf-8")
+        if not any("missing HTML anchor" in x for x in inspect(root, [html])):
+            raise AssertionError("Missing HTML anchor not rejected")
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--root", type=Path, default=ROOT)
     args = p.parse_args()
+    regression_checks()
+    print("PASS: indented equation, nested-link, missing-file and anchor controls")
     faults = inspect(args.root)
     for fault in faults:
         print("LINK ERROR:", fault)
