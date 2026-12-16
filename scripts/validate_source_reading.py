@@ -5,7 +5,20 @@ import re
 from html.parser import HTMLParser
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE_LINK = re.compile(r'href="(?:https://github.com/DeagleTWC/va-proof-estate/blob/main/)?([^"]+\.(?:md|json|html))"')
+SOURCE_LINK = re.compile(r'(?:https://github.com/DeagleTWC/va-proof-estate/blob/main/)?([^"]+\.(?:md|json|html))')
+
+class SourceAnchorParser(HTMLParser):
+    """A canonical link is metadata, not an examinable source anchor."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.sources = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            href = dict(attrs).get("href")
+            match = SOURCE_LINK.fullmatch(href or "")
+            if match:
+                self.sources.append(match.group(1))
 
 def validate(root=ROOT):
     root=Path(root).resolve()
@@ -27,7 +40,9 @@ def validate(root=ROOT):
         if 'href="source-reading.html"' not in (foundation if name=="foundation" else reviewer):
             faults.append(f"{name} page has no source reader navigation")
     sources=set()
-    for rel in SOURCE_LINK.findall(reader):
+    parser = SourceAnchorParser()
+    parser.feed(reader)
+    for rel in parser.sources:
         if rel in ("source-reading.html","reviewer-route.html","index.html","foundation.html","end-to-end.html"):
             continue
         sources.add(rel)

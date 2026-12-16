@@ -24,6 +24,15 @@ class ReaderTests(unittest.TestCase):
     def test_current_reader(self):
         self.assertEqual(validate(self.root), [])
 
+    def test_canonical_metadata_is_not_a_source_anchor(self):
+        p=self.root/"source-reading.html"
+        s=p.read_text(encoding="utf-8")
+        s=s.replace("</head>", '<link rel="canonical" href="https://example.invalid/missing.html"></head>', 1)
+        p.write_text(s,encoding="utf-8")
+        self.assertEqual(validate(self.root), [])
+        p.write_text(s.replace("</main>", '<a href="missing-source.html">Missing source</a></main>', 1),encoding="utf-8")
+        self.assertTrue(any("missing-source.html" in e and "missing or unsafe" in e for e in validate(self.root)))
+
     def test_missing_principle_is_detected(self):
         (self.root/"natural-order-principle.html").unlink()
         self.assertTrue(any("natural-order-principle.html" in e and "missing or unsafe" in e for e in validate(self.root)))
