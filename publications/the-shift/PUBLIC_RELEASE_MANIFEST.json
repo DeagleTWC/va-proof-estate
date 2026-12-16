@@ -10,7 +10,7 @@
   "files": [
     {
       "path": "the-shift.html",
-      "git_blob_sha1": "3d583b72ef699665b37d746f6f0c6ec21fbee564"
+      "git_blob_sha1": "ed684fcc9463b9de324e398f93b065f35cffdc56"
     },
     {
       "path": "publications/the-shift/flagship-cover.svg",
@@ -92,6 +92,16 @@
       "source": "publications/the-shift/THE-LAW-OF-DESTINY.md",
       "placement": "the-shift.html#law-of-destiny",
       "artwork_added": false
+    },
+    {
+      "date": "2026-12-16",
+      "title": "The Order of Discovery Is Not the Natural Order",
+      "author": "Terry Allen Snyder",
+      "kind": "Opening editorial clarification; original article unchanged",
+      "source": "publications/natural-order/DISCOVERY-AND-NATURAL-ORDER-REGISTER.json",
+      "placement": "the-shift.html opening",
+      "prior_page_git_blob_sha1": "3d583b72ef699665b37d746f6f0c6ec21fbee564",
+      "prior_page_commit": "267f32d1e6a300c3b7d0222df643b78d85fee99a"
     }
   ],
   "maintenance_revision": "2026-12-10: direct historical financial evidence link; article text and standing unchanged."
