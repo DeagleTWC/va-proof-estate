@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "0113791f20936eeaeb4ef17f0dfb701fcad94677a3d19ef15a7a8f1074d4ad9d",
+  "currentSiteIndexSHA256": "755e5b0918768cdcd155bbaa1bb7edf30091f541fb3fe7bb026b5656482f4132",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -441,5 +441,22 @@
     "physicalValidation": false,
     "protectedSourceDisclosed": false,
     "evidencePromoted": false
+  },
+  "publicReaderEntrance": {
+    "date": "2026-12-16",
+    "scope": "Presentation, public orientation and navigation only; no scientific milestone, evidence promotion, runtime change or protected construction release.",
+    "previousIndexCommit": "716f1d429d9838ccc0228dfbe847338c88120753",
+    "previousIndexSHA256": "0113791f20936eeaeb4ef17f0dfb701fcad94677a3d19ef15a7a8f1074d4ad9d",
+    "originalRoutesPreserved": true,
+    "paths": [
+      "foundation.html",
+      "zero-x/",
+      "evidence-hall.html",
+      "mathematics.html",
+      "discover.html",
+      "end-to-end.html",
+      "reviewer-route.html"
+    ],
+    "sealedReleaseUnchanged": true
   }
 }
