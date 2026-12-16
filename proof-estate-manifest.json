@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "7cfc99424d9023638e7c29a359104ab57ace1bd787b123a5eee8df1a7e654d02",
+  "currentSiteIndexSHA256": "d04c5ed49249b33d7e681d687f155a9bd3a76995877ef820294d4862aeb78a6a",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -490,6 +490,16 @@
     "scope": "Public-safe exhibition and application family; original source custody and evidence standing unchanged",
     "applicationDirections": 10,
     "originalPhysicalRegister": "kcd/KCD-PROOF-REGISTER.json",
+    "protectedConstructionReleased": false
+  },
+  "rsifExhibition": {
+    "date": "2026-12-16",
+    "page": "rsif/index.html",
+    "register": "rsif/RSIF-PUBLIC-REGISTER.json",
+    "publicScienceRecord": "rsif/PUBLIC-SCIENCE-RECORD.md",
+    "priorIndexCommit": "46ccde027c1522acb18dcb100de4f036c567216e",
+    "priorIndexSHA256": "7cfc99424d9023638e7c29a359104ab57ace1bd787b123a5eee8df1a7e654d02",
+    "scope": "Public-safe editorial summary and historical release test reports; no protected construction or external approval promotion",
     "protectedConstructionReleased": false
   }
 }
