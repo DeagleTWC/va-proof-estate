@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "42f499096d6bd9f89fccd6f05904e498c84d9cb31081963c21907e3bb1b3088e",
+  "currentSiteIndexSHA256": "bec6a0817ff72f12fc9f49a7dd5c8463f6e860c27ff36a1ab4088ad3bf71de6a",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -555,5 +555,15 @@
       "research/yang-mills/auxiliary-examination-stage63.html",
       "research/yang-mills/decisive-bridge-audit.html"
     ]
+  },
+  "reflexSigmaFusionPublicationAddendum": {
+    "date": "2026-12-16",
+    "scope": "Public ReflexSigma Fusion bounded software engineering evidence navigation; existing source custody and evidence standings unchanged.",
+    "publicPage": "reflexsigma-fusion.html",
+    "record": "research/reflexsigma-fusion/README.md",
+    "priorIndexCommit": "52518a0b25f390ead6beffb6266ae2f4a004897d",
+    "priorIndexSHA256": "42f499096d6bd9f89fccd6f05904e498c84d9cb31081963c21907e3bb1b3088e",
+    "currentIndexSourceCommit": "77798033385bcb62e7cf73b4c5a125f1781c5f6e",
+    "currentIndexSHA256": "bec6a0817ff72f12fc9f49a7dd5c8463f6e860c27ff36a1ab4088ad3bf71de6a"
   }
 }
