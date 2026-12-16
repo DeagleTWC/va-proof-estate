@@ -664,5 +664,15 @@
     "protectedConstructionReleased": false,
     "sealedReleaseUnchanged": true,
     "priorTypographyIndexSHA256": "5f2f38e6d16bc179518e9ed8ce6a989cec438805bdc5e19fcee073cdabb34f3e"
+  },
+  "naturalOrderTerminologyPublication": {
+    "id": "VA-NO-TERMINOLOGY-001",
+    "version": "1.0",
+    "publicationDate": "2026-12-16",
+    "readingPage": "natural-order-terminology.html",
+    "pdf": "publications/natural-order/The_Language_of_the_Natural_Order.pdf",
+    "releaseRecord": "publications/natural-order/TERMINOLOGY-RELEASE.json",
+    "pdfSHA256": "70822e00e9ae7c2369e9ecc41ad2f854f39818fcbc30dea3ffd113d51a18622c",
+    "scope": "public explanatory guide; unchanged evidence standing and protected construction"
   }
 }
