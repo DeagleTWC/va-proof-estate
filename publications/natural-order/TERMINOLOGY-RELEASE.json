@@ -1,0 +1,22 @@
+{
+  "id": "VA-NO-TERMINOLOGY-001",
+  "title": "The Language of the Natural Order",
+  "version": "1.0",
+  "published": "2026-12-16",
+  "scope": "Public explanatory reading guide; physical interpretations and computational definitions are distinguished. No change to evidence standing, governing mathematics, or protected construction.",
+  "pdf": "publications/natural-order/The_Language_of_the_Natural_Order.pdf",
+  "bytes": 68988,
+  "pages": 5,
+  "sha256": "70822e00e9ae7c2369e9ecc41ad2f854f39818fcbc30dea3ffd113d51a18622c",
+  "readingPage": "natural-order-terminology.html",
+  "sourceBaseline": "c300726fd0531debf041179f4744e10d4d55b0d6",
+  "sourceRecords": [
+    "foundation.html",
+    "publications/natural-order/NATURAL-ORDER-ONE-GOVERNING-RELATION.md",
+    "natural-order/index.html",
+    "proofs/EXAMINATION-STANDARD.md",
+    "natural-order-principle.html",
+    "research/gravity-observational/OBSERVATIONAL-CORRESPONDENCE.md"
+  ],
+  "timeTerminology": "Author-stated interpretive vocabulary; not a validated replacement for relativistic proper time."
+}
