@@ -1,0 +1,174 @@
+{
+  "case_count": 7,
+  "cases": [
+    {
+      "child_source_sha256": "a0ae6755ee1904fb475958c72a5a693c1242477664438e5511f45c9496d37894",
+      "computed_candidate_residuals": [
+        "11/4",
+        "21/8",
+        "23/8"
+      ],
+      "computed_candidate_total_after": "9",
+      "computed_candidate_total_before": "9",
+      "evidence_class": "GENERATED_SOURCE_MODEL",
+      "expected": "ALLOW",
+      "gate": "ALLOW",
+      "id": "A01",
+      "invariants": {
+        "carrier_no_loss": true,
+        "frozen_source_geometry": true,
+        "positive_capacity": true
+      },
+      "observed_control_net_total": null,
+      "physical_output": false,
+      "receipt_digest": "bf6e4b722fde9c3cf515b2a43819241ac334ae466e7ed533ec3682ec29fa2aac",
+      "replay": "VERIFIED",
+      "track": "local_accounting"
+    },
+    {
+      "child_source_sha256": "a0ae6755ee1904fb475958c72a5a693c1242477664438e5511f45c9496d37894",
+      "computed_candidate_residuals": [
+        "11/4",
+        "21/8",
+        "23/8"
+      ],
+      "computed_candidate_total_after": "9",
+      "computed_candidate_total_before": "9",
+      "evidence_class": "SUPPLIED_OBSERVATION_UNAUTHENTICATED",
+      "expected": "REFUSE",
+      "gate": "REFUSE",
+      "id": "A02",
+      "invariants": {
+        "carrier_no_loss": false,
+        "frozen_source_geometry": true,
+        "positive_capacity": true
+      },
+      "observed_control_net_total": "9",
+      "physical_output": false,
+      "receipt_digest": "0b7421d3eee493f2b31462c8f31aa6fb6d6d91c161e8041a769d04ab0a11f6cd",
+      "replay": "VERIFIED",
+      "track": "local_accounting"
+    },
+    {
+      "child_source_sha256": "a0ae6755ee1904fb475958c72a5a693c1242477664438e5511f45c9496d37894",
+      "computed_candidate_residuals": [
+        "11/4",
+        "21/8",
+        "23/8"
+      ],
+      "computed_candidate_total_after": "9",
+      "computed_candidate_total_before": "9",
+      "evidence_class": "SUPPLIED_OBSERVATION_UNAUTHENTICATED",
+      "expected": "HALT",
+      "gate": "HALT",
+      "id": "A03",
+      "invariants": {
+        "carrier_no_loss": false,
+        "frozen_source_geometry": false,
+        "positive_capacity": true
+      },
+      "observed_control_net_total": "9",
+      "physical_output": false,
+      "receipt_digest": "c8fabc2f3c824cca8b0a4c429edfe2342e987ef42b1ba5597cd03cd279d90aaf",
+      "replay": "VERIFIED",
+      "track": "local_accounting"
+    },
+    {
+      "child_source_sha256": "1ffdc9727fb2fa5811c892487fd7ca33c67df72b84c07cdd1a3a3cfd2e8974f2",
+      "computed_candidate_residuals": [
+        "11/4",
+        "21/8",
+        "23/8"
+      ],
+      "computed_candidate_total_after": "9",
+      "computed_candidate_total_before": "9",
+      "evidence_class": "GENERATED_SOURCE_MODEL",
+      "expected": "ALLOW",
+      "gate": "ALLOW",
+      "id": "A04",
+      "invariants": {
+        "carrier_no_loss": true,
+        "frozen_source_geometry": true,
+        "positive_capacity": true
+      },
+      "observed_control_net_total": null,
+      "physical_output": false,
+      "receipt_digest": "02bb73853d5891998cfbf704c18d5d6f8785e0607bc0531adf7d6d807ab6d12f",
+      "replay": "VERIFIED",
+      "track": "local_accounting"
+    },
+    {
+      "child_source_sha256": "a088f4b44ea56cee8c1b305afa2813ef9f3cda88b9c3e669ff86f353e3518b7f",
+      "computed_candidate_residuals": [
+        "7/2",
+        "1/2"
+      ],
+      "computed_candidate_total_after": "6",
+      "computed_candidate_total_before": "6",
+      "evidence_class": "GENERATED_SOURCE_MODEL",
+      "expected": "ALLOW",
+      "gate": "ALLOW",
+      "id": "N01",
+      "invariants": {
+        "carrier_no_loss": true,
+        "frozen_source_geometry": true,
+        "positive_capacity": true
+      },
+      "observed_control_net_total": null,
+      "physical_output": false,
+      "receipt_digest": "81f3b99371ed6b12981e3e455969ef4e8bec4d3d4fe731cf21b26bffe70faa1d",
+      "replay": "VERIFIED",
+      "track": "capacity_margin"
+    },
+    {
+      "child_source_sha256": "4566e397bbd019303d6563fc661ea8cf58028e914e7db38c44f4e329c229f07f",
+      "computed_candidate_residuals": [
+        "7/2",
+        "0"
+      ],
+      "computed_candidate_total_after": "6",
+      "computed_candidate_total_before": "6",
+      "evidence_class": "GENERATED_SOURCE_MODEL",
+      "expected": "REFUSE",
+      "gate": "REFUSE",
+      "id": "N02",
+      "invariants": {
+        "carrier_no_loss": true,
+        "frozen_source_geometry": true,
+        "positive_capacity": false
+      },
+      "observed_control_net_total": null,
+      "physical_output": false,
+      "receipt_digest": "4388371c075ca739a0f12c086bebf108aa9d5892b8292da3f40cbfceb854c7a9",
+      "replay": "VERIFIED",
+      "track": "capacity_margin"
+    },
+    {
+      "child_source_sha256": "21b1b7e8598b496f751d7a0a863bd9ca8609764636741daa35e1e658dc4f168a",
+      "computed_candidate_residuals": [
+        "7/2",
+        "-1/4"
+      ],
+      "computed_candidate_total_after": "6",
+      "computed_candidate_total_before": "6",
+      "evidence_class": "GENERATED_SOURCE_MODEL",
+      "expected": "REFUSE",
+      "gate": "REFUSE",
+      "id": "N03",
+      "invariants": {
+        "carrier_no_loss": true,
+        "frozen_source_geometry": true,
+        "positive_capacity": false
+      },
+      "observed_control_net_total": null,
+      "physical_output": false,
+      "receipt_digest": "7de5cb9e6af4f2ee18d194bf93ab1e164c31267fdc0af3d79e17c0f61043e020",
+      "replay": "VERIFIED",
+      "track": "capacity_margin"
+    }
+  ],
+  "schema": "va-accelerator-formation-examination/v1",
+  "scope": "Exact dimensionless finite-network mathematics; no device output, authenticated authority, vendor implementation or hardware qualification",
+  "source_archive_sha256": "0f5501db9404c07e022ef1917a5a888c48b80cf612cf77b3cf1990771193a7a1",
+  "verified_replays": 7
+}
