@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "3dc74f10d3e7e55991010231078ee663df25802be90a00e22e9a87f8764c6e25",
+  "currentSiteIndexSHA256": "85a55b3139a3701a8b176652c947771641ea6ba988c7618c7d6d313f8b89a03f",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -710,5 +710,17 @@
     "terminologyInterpretationScopeUnchanged": true,
     "scientificStandingUnchanged": true,
     "priorSealedReleaseUnchanged": true
+  },
+  "acceleratorFormationPublication": {
+    "date": "2026-12-17",
+    "scope": "Additive accelerator formation mathematical examination and public discovery links; existing proof standing and sealed release identities unchanged",
+    "page": "accelerator-formation.html",
+    "releaseManifest": "publications/accelerator-formation/manifest.json",
+    "priorIndexSHA256": "3dc74f10d3e7e55991010231078ee663df25802be90a00e22e9a87f8764c6e25",
+    "currentIndexSHA256": "85a55b3139a3701a8b176652c947771641ea6ba988c7618c7d6d313f8b89a03f",
+    "sourceGeneratedCaseReplays": "7/7",
+    "protectedSourcePublished": false,
+    "physicalQualification": false,
+    "independentReproduction": false
   }
 }
