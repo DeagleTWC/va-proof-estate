@@ -3,12 +3,18 @@ on:
   push:
     paths:
       - 'accelerator-formation.html'
+      - 'accelerator-formation-explorer.mjs'
+      - 'scripts/test_accelerator_formation_explorer.mjs'
+      - 'scripts/test_accelerator_formation_browser.mjs'
       - 'publications/accelerator-formation/**'
       - 'scripts/verify_accelerator_formation.py'
       - '.github/workflows/accelerator-formation-public.yml'
   pull_request:
     paths:
       - 'accelerator-formation.html'
+      - 'accelerator-formation-explorer.mjs'
+      - 'scripts/test_accelerator_formation_explorer.mjs'
+      - 'scripts/test_accelerator_formation_browser.mjs'
       - 'publications/accelerator-formation/**'
       - 'scripts/verify_accelerator_formation.py'
       - '.github/workflows/accelerator-formation-public.yml'
@@ -16,8 +22,21 @@ permissions:
   contents: read
 jobs:
   public-integrity:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
       - name: Verify publication bytes and record structure (not private source replay)
         run: python3 scripts/verify_accelerator_formation.py
+      - name: Public variable-input arithmetic controls (not native source replay)
+        run: node --test scripts/test_accelerator_formation_explorer.mjs
+      - name: Install isolated pinned Chromium for browser QA
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Exercise real browser navigation and variable inputs
+        run: node scripts/test_accelerator_formation_browser.mjs

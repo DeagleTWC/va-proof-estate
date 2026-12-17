@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "9f331c1ba6e27ad6af9c5c0931b62c817263ffa13cdce07f6b59104e39f134c9",
+  "currentSiteIndexSHA256": "d520a60bae63efd897976a64ca687800e69ad41bc6082914af91ffb7ba01a104",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -739,5 +739,16 @@
       "README.md"
     ],
     "scope": "Owner-directed public technical description and navigation; prior sealed release, native system version, protected construction and evidence standing unchanged."
+  },
+  "acceleratorFormationEngineeringPortal": {
+    "date": "2026-12-17",
+    "page": "accelerator-formation.html",
+    "officialSystemReference": "vaos-system-description.html",
+    "priorIndexSHA256": "9f331c1ba6e27ad6af9c5c0931b62c817263ffa13cdce07f6b59104e39f134c9",
+    "currentIndexSHA256": "d520a60bae63efd897976a64ca687800e69ad41bc6082914af91ffb7ba01a104",
+    "scope": "Flagship portal architecture and engineering entrances; nine public teaching controls; original seven source-bound cases and historical evidence unchanged",
+    "protectedSourcePublished": false,
+    "physicalQualification": false,
+    "independentReproduction": false
   }
 }

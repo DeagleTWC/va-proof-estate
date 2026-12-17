@@ -2,10 +2,13 @@
   "date": "2026-12-17",
   "examined_v06_archive_sha256": "0f5501db9404c07e022ef1917a5a888c48b80cf612cf77b3cf1990771193a7a1",
   "files": {
-    "accelerator-formation.html": "9c5d783436fed156c7203c3ca66627ac4e8e49eddd324987d92a3036cba7447f",
-    "publications/accelerator-formation/README.md": "6f9aabc0f2fd7a25aef538532991ba353d4937eeabe5e8c1c3fa79798cd093a2",
+    "accelerator-formation-explorer.mjs": "f7f8bfdeac1856d48475e2363600b93d18c480b746e32458c2bc42c4cc8e6203",
+    "accelerator-formation.html": "ed77d9969299dda4fb0ea87709e615d956fc12bd6510171a8cb99a9acb45caa5",
+    "publications/accelerator-formation/README.md": "5161fcdd817a73f015da52a10186f58508cfd1f5e4f08bb79d00d7bfcd27290e",
     "publications/accelerator-formation/receipt.json": "f646d956cb840fbeae9b6db5d9eeb85b574588258617e4fe05de88a6e74c95f7",
-    "publications/accelerator-formation/replay.py": "39f0cafcc13f348a191847d9eff1254b2711772e6643ecfd06bab32082418b15"
+    "publications/accelerator-formation/replay.py": "39f0cafcc13f348a191847d9eff1254b2711772e6643ecfd06bab32082418b15",
+    "scripts/test_accelerator_formation_browser.mjs": "89c190d59af2ef5c068bf7cccc7b5879bd1d21211333ad2972b3f86d7810667d",
+    "scripts/test_accelerator_formation_explorer.mjs": "825f6524a8dd165f1fbeb14043b551fcaece7d66f14a2a25312ee2ae6aab0c58"
   },
   "historical_hh3_archive_sha256": "1e1fba6a7b738e61f35e409ad2f28030e9c51b727a3ed12d9d408c5439f490b2",
   "independent_reproduction": false,
@@ -15,7 +18,18 @@
     "v06": "71/71"
   },
   "physical_output": false,
+  "portal_addendum": {
+    "date": "2026-12-17",
+    "hardware_qualification": false,
+    "native_source_rerun_in_portal_upgrade": false,
+    "official_system_description": "vaos-system-description.html",
+    "original_receipt_and_replay_unchanged": true,
+    "prior_page_sha256": "9c5d783436fed156c7203c3ca66627ac4e8e49eddd324987d92a3036cba7447f",
+    "prior_readme_sha256": "6f9aabc0f2fd7a25aef538532991ba353d4937eeabe5e8c1c3fa79798cd093a2",
+    "public_arithmetic_tests": "9/9 local PASS",
+    "scope": "Additive engineering presentation and public variable-input arithmetic teaching example, separate from unchanged source-bound examination"
+  },
   "private_source_published": false,
-  "public_automation_scope": "integrity and record checks only; native replay requires owner-held source archive",
+  "public_automation_scope": "publication integrity, record checks and public arithmetic teaching controls; source-bound replay requires owner-held archive",
   "schema": "va-publication-integrity/v1"
 }
