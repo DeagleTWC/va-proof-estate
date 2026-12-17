@@ -169,3 +169,27 @@ body.va-gold-site :is(select,input){
   body.va-gold-site :is(.hero,section.hero){background:#fff!important}
   body.va-gold-site :is(h1,h2,h3){color:#111!important}
 }
+
+/* 2026 seasonal presentation layer — decorative only; remove this block after the holiday season. */
+body.va-gold-site{position:relative}
+body.va-gold-site::after{
+  content:"✦  SEASON'S GREETINGS  ·  2026  ✦";
+  position:fixed;right:18px;bottom:18px;z-index:90;
+  padding:8px 12px;border:1px solid rgba(211,166,92,.58);border-radius:999px;
+  background:rgba(8,19,13,.92);color:#f3d59a;
+  box-shadow:0 8px 28px rgba(0,0,0,.34),inset 0 0 0 1px rgba(255,230,176,.05);
+  font:650 9px/1.2 ui-monospace,Consolas,monospace;letter-spacing:.12em;
+  pointer-events:none;backdrop-filter:blur(8px)
+}
+body.va-gold-site header::before{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:3px;pointer-events:none;
+  background:radial-gradient(circle at 8px 50%,#f6d27e 0 2px,transparent 3px) 0 0/28px 3px repeat-x;
+  filter:drop-shadow(0 0 4px rgba(246,210,126,.72));opacity:.72
+}
+body.va-gold-site .va-brand::after{
+  content:"✦";display:grid;place-items:center;width:27px;height:27px;margin-left:2px;
+  border:3px double #b99550;border-radius:50%;color:#d5b66f;background:#15301f;
+  box-shadow:0 0 0 3px #203d28,0 0 12px rgba(211,166,92,.20);font-size:11px
+}
+@media(max-width:680px){body.va-gold-site::after{right:9px;bottom:9px;font-size:8px;padding:7px 9px}body.va-gold-site .va-brand::after{display:none}}
+@media print{body.va-gold-site::after,body.va-gold-site header::before,body.va-gold-site .va-brand::after{display:none!important}}
