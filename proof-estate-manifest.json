@@ -413,7 +413,7 @@
     "preservedOriginalReleaseIdentity": "2.7 / edition 09 — prior release hash preserved above, extended site surface identified as an addendum.",
     "verificationMethod": "Historical pinned release 2.7 digest remains sealed in mainFileSHA256; mutable deployed-site index is verified independently via currentSiteIndexSHA256."
   },
-  "currentSiteIndexSHA256": "3dc74f10d3e7e55991010231078ee663df25802be90a00e22e9a87f8764c6e25",
+  "currentSiteIndexSHA256": "75c597f78651d15c8be3cabc0fc16ceda613d0e0c5f49326b203c74c1173c0a1",
   "sourceOriginalPdfPublicManifest": "proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json",
   "additionalPublicOriginalPdfManifest": "proofs/sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json",
   "additionalPublicOriginalPdfCount": 5,
@@ -710,5 +710,22 @@
     "terminologyInterpretationScopeUnchanged": true,
     "scientificStandingUnchanged": true,
     "priorSealedReleaseUnchanged": true
+  },
+  "vaosSystemDescriptionPublication": {
+    "id": "VAOS-SD-001",
+    "edition": "1.1",
+    "publicationDate": "2026-12-17",
+    "readingPage": "vaos-system-description.html",
+    "pdf": "publications/vaos/VAOS_System_Description_v1_1.pdf",
+    "releaseRecord": "publications/vaos/PUBLIC_RELEASE_MANIFEST.json",
+    "pdfSHA256": "35dbc20fddf815f77623766083730e742cad14d6e2b55809f40720b7a67fa4af",
+    "priorSiteIndexSHA256": "3dc74f10d3e7e55991010231078ee663df25802be90a00e22e9a87f8764c6e25",
+    "currentSiteIndexSHA256": "75c597f78651d15c8be3cabc0fc16ceda613d0e0c5f49326b203c74c1173c0a1",
+    "navigation": [
+      "index.html",
+      "end-to-end.html",
+      "README.md"
+    ],
+    "scope": "Owner-directed public technical description and navigation; prior sealed release, native system version, protected construction and evidence standing unchanged."
   }
 }

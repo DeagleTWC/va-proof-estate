@@ -26,6 +26,10 @@
 
 V.A. is presented here through its **True-Zero foundation, corrected NEW K / URK mathematics, native consequence formation, and evidence-based examination**. This repository is the **public proof and review surface**, not a release of the protected native kernel or the entirety of the historical pilot record.
 
+## Official V.A.O.S. system description
+
+[**Veritas Aegis Operating System — System Description, Edition 1.1**](https://deagletwc.github.io/va-proof-estate/vaos-system-description.html) · [Read or download the original PDF](publications/vaos/VAOS_System_Description_v1_1.pdf) · [Publication custody manifest](publications/vaos/PUBLIC_RELEASE_MANIFEST.json). Published 17 December 2026 at the owner's direction. Public technical description of the end-to-end True-Zero operating environment, Woven Stack, formation governance and engineering benefit pathways; it does not promote the standing of evidence or disclose protected construction.
+
 ## The Natural Order — foundational principle
 
 **Discovery reveals order. It does not create it.** — Terry Allen Snyder. [Understanding foundational relationships](natural-order-principle.html) · [Authoritative lineage interpretation register](publications/natural-order/DISCOVERY-AND-NATURAL-ORDER-REGISTER.json). Historical discovery chronology, foundational relationships and engineering dependencies are distinct; existing source records remain unchanged.

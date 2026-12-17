@@ -1,0 +1,34 @@
+{
+  "schema": "va-public-system-description/v1",
+  "document": "VAOS-SD-001",
+  "edition": "1.1",
+  "publication_date": "2026-12-17",
+  "title": "V.A.O.S. — Veritas Aegis Operating System — System Description",
+  "publication_standing": "PUBLIC TECHNICAL DESCRIPTION; DECLARED ARCHITECTURE AND SCOPED EVIDENCE REFERENCES",
+  "owner_directed_publication": true,
+  "new_native_execution": false,
+  "new_independent_reproduction": false,
+  "evidence_promoted": false,
+  "protected_construction_disclosed": false,
+  "document_status_note": "Prepared-for-owner-approval wording preserved in the exact originally supplied PDF; public release authorized by the owner.",
+  "files": [
+    {
+      "path": "vaos-system-description.html",
+      "bytes": 11470,
+      "sha256": "e9c5bc36c462440782ec2ae8240f869cd1edaab38024ad155b4d25e17833e2d7",
+      "git_blob_sha1": "63e661688e9142ebfc58e9d4f3709586dd818cb5"
+    },
+    {
+      "path": "publications/vaos/VAOS_System_Description_v1_1.pdf",
+      "bytes": 694921,
+      "sha256": "35dbc20fddf815f77623766083730e742cad14d6e2b55809f40720b7a67fa4af",
+      "git_blob_sha1": "b62ccaebfc58d4e936d9a8ef8c8b938cffdf613f"
+    },
+    {
+      "path": "publications/vaos/VAOS_System_Description_v1_1_cover.jpg",
+      "bytes": 74337,
+      "sha256": "97b96b9cbd765f9fef1da0eb2fbabe28b07e5af0e744e47da05726588eee95ae",
+      "git_blob_sha1": "3df325df44e56349c71fe92ee684a4494764f2a0"
+    }
+  ]
+}
