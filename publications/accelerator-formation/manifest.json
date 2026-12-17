@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-17",
+  "examined_v06_archive_sha256": "0f5501db9404c07e022ef1917a5a888c48b80cf612cf77b3cf1990771193a7a1",
+  "files": {
+    "accelerator-formation.html": "9c5d783436fed156c7203c3ca66627ac4e8e49eddd324987d92a3036cba7447f",
+    "publications/accelerator-formation/README.md": "6f9aabc0f2fd7a25aef538532991ba353d4937eeabe5e8c1c3fa79798cd093a2",
+    "publications/accelerator-formation/receipt.json": "f646d956cb840fbeae9b6db5d9eeb85b574588258617e4fe05de88a6e74c95f7",
+    "publications/accelerator-formation/replay.py": "39f0cafcc13f348a191847d9eff1254b2711772e6643ecfd06bab32082418b15"
+  },
+  "historical_hh3_archive_sha256": "1e1fba6a7b738e61f35e409ad2f28030e9c51b727a3ed12d9d408c5439f490b2",
+  "independent_reproduction": false,
+  "local_regression_counts": {
+    "hh3": "13/13",
+    "new_exact_replays": "7/7",
+    "v06": "71/71"
+  },
+  "physical_output": false,
+  "private_source_published": false,
+  "public_automation_scope": "integrity and record checks only; native replay requires owner-held source archive",
+  "schema": "va-publication-integrity/v1"
+}
