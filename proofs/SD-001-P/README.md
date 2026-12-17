@@ -16,6 +16,10 @@ A focused extension of [SD-001](../../challenges/SD-001-credential-possession-vs
 
 **5/5 scenarios, 10/10 classifications, 5/5 exact intra-run replay comparisons.** Two complete executions also produced byte-identical reports.
 
+## Continuous frozen-evidence verification
+
+The [repository workflow](../../.github/workflows/paired-export-evidence.yml) automatically replays the fixture on relevant pushes and pull requests affecting the evidence directory or workflow itself. It compares the entire output byte-for-byte with the frozen report and verifies the source, report and all ten receipt SHA-256 digests. A mismatch fails CI. Inspect the [first successful run](https://github.com/DeagleTWC/va-proof-estate/actions/runs/49954002062) and [current workflow runs](https://github.com/DeagleTWC/va-proof-estate/actions/workflows/paired-export-evidence.yml). This verifies reproducibility and integrity of the bounded synthetic fixture, not independent native V.A. execution.
+
 ## Reproduce
 
 Python 3.9+ standard library; no network, credentials, real records or external service.
