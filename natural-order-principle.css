@@ -8,3 +8,11 @@
 .va-natural-principle a:focus-visible,.va-principle-footer a:focus-visible{outline:3px solid #f3cb80;outline-offset:4px}
 @media(max-width:680px){.va-natural-principle{margin:18px 16px;padding:16px}.va-principle-footer{padding:10px 16px}}
 @media print{.va-natural-principle{background:#fff;color:#111;break-inside:avoid}.va-natural-principle p,.va-natural-principle h2,.va-natural-principle a,.va-principle-footer,.va-principle-footer a{color:#111}}
+
+/* Shared photographic holiday decoration; no change to official marks. */
+body.va-holiday-home .holiday-wreath{background:url("holiday-wreath.webp") center/contain no-repeat;border:0;box-shadow:none;border-radius:0;width:96px;height:96px}
+body.va-holiday-home .holiday-wreath::before,body.va-holiday-home .holiday-wreath::after{display:none}
+body.va-gold-site .va-brand::after{content:"";background:url("holiday-wreath.webp") center/contain no-repeat;border:0;box-shadow:none;border-radius:0;width:44px;height:44px;flex:none}
+body:not(.va-gold-site):not(.va-holiday-home) .site-header .header-inner::after{content:"";background:url("holiday-wreath.webp") center/contain no-repeat;width:44px;height:44px;flex:none;pointer-events:none}
+@media(max-width:680px){body.va-holiday-home .holiday-wreath{width:68px;height:68px}body.va-gold-site .va-brand::after{display:block;width:30px;height:30px}body:not(.va-gold-site):not(.va-holiday-home) .site-header .header-inner::after{display:none}}
+@media print{body.va-gold-site .va-brand::after,body:not(.va-gold-site):not(.va-holiday-home) .site-header .header-inner::after{display:none!important}}
