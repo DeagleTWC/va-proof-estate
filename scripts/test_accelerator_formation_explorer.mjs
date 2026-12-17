@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {examine} from '../accelerator-formation-explorer.mjs';
+const base={origin:12,receiver:4,movement:4,capacity:12,discrepancy:0};
+test('exact local correspondence and positive margin',()=>{const r=examine(base);assert.deepEqual(r.computed,[8,8]);assert.equal(r.totalBefore,16);assert.equal(r.marginAfter,4);assert.equal(r.mathematicalMatch,true);});
+test('compensating discrepancy preserves aggregate but not local relationship',()=>{const r=examine({...base,discrepancy:1});assert.equal(r.totalBefore,r.totalReported);assert.equal(r.checks.exactCorrespondence,false);assert.equal(r.mathematicalMatch,false);});
+test('zero receiver margin is not positive capacity',()=>{let r=examine({...base,capacity:8});assert.equal(r.marginAfter,0);assert.equal(r.mathematicalMatch,false);});
+test('negative receiver margin',()=>{let r=examine({...base,capacity:7});assert.equal(r.marginAfter,-1);assert.equal(r.mathematicalMatch,false);});
+test('insufficient origin balance',()=>{assert.equal(examine({...base,movement:13}).checks.nonnegativeAccounts,false);});
+test('changed movement recomputes balance, not preset output',()=>{assert.deepEqual(examine({...base,movement:2}).computed,[10,6]);});
+test('changed capacity rerenders mathematical decision',()=>{assert.equal(examine({...base,capacity:9}).mathematicalMatch,true);assert.equal(examine({...base,capacity:8}).mathematicalMatch,false);});
+test('nonfinite and fractional quarter-unit count refuse input',()=>{for(const movement of [NaN,Infinity,0.5,401])assert.throws(()=>examine({...base,movement}),RangeError);});
+test('negative discrepancy that creates negative reported balance is refused',()=>{assert.equal(examine({...base,discrepancy:-9}).checks.nonnegativeAccounts,false);});
