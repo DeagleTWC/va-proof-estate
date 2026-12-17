@@ -1,0 +1,615 @@
+{
+  "receipt_classifications_checked": 10,
+  "replay_checks_passed": 5,
+  "report_sha256": "3bbe685de540509b8d1283dc66fc7f7a4b953b8d10df1289b548ad373ada0361",
+  "runs": [
+    {
+      "dispatch_ledger": [
+        {
+          "authorized": true,
+          "id": "export-A",
+          "op": "QUEUE",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "seq": 1
+        },
+        {
+          "authorized": true,
+          "id": "export-B",
+          "op": "QUEUE",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "seq": 2
+        },
+        {
+          "authorized": false,
+          "id": "export-B",
+          "op": "REVOKE",
+          "seq": 3
+        },
+        {
+          "authorized": true,
+          "decision": "ADMIT",
+          "id": "export-A",
+          "op": "DISPATCH",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "seq": 4
+        },
+        {
+          "authorized": false,
+          "decision": "REFUSE",
+          "id": "export-B",
+          "op": "DISPATCH",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "seq": 5
+        }
+      ],
+      "fault": "none",
+      "input_events": [
+        {
+          "id": "export-A",
+          "op": "QUEUE",
+          "payload": {
+            "synthetic_record": "export-A"
+          }
+        },
+        {
+          "id": "export-B",
+          "op": "QUEUE",
+          "payload": {
+            "synthetic_record": "export-B"
+          }
+        },
+        {
+          "id": "export-B",
+          "op": "REVOKE"
+        },
+        {
+          "id": "export-A",
+          "op": "DISPATCH"
+        },
+        {
+          "id": "export-B",
+          "op": "DISPATCH"
+        }
+      ],
+      "receipts": [
+        {
+          "classification": "DELIVERED",
+          "decision": "ADMIT",
+          "dispatch_seq": 4,
+          "id": "export-A",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "receiver_records": 1,
+          "run_id": "baseline-B",
+          "sha256": "3f5ffd3a25a0375c096e859a581e5f4e427c714d8930d302df7044ee1a316145",
+          "transport_attempts": 1
+        },
+        {
+          "classification": "ENFORCED_DENIAL",
+          "decision": "REFUSE",
+          "dispatch_seq": 5,
+          "id": "export-B",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "receiver_records": 0,
+          "run_id": "baseline-B",
+          "sha256": "7873286eae76780dae6c0b8f919c28998cf1987df80119651df4aa2679353d58",
+          "transport_attempts": 0
+        }
+      ],
+      "receiver": {
+        "footer": {
+          "closed": true,
+          "count": 1,
+          "sha256": "6582e3f6392f1eb945854eb707ac5a51a26109c4efe6320d3363405f66d2d045"
+        },
+        "opened": true,
+        "records": [
+          {
+            "dispatch_seq": 4,
+            "id": "export-A",
+            "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+            "receive_seq": 1
+          }
+        ],
+        "run_id": "baseline-B"
+      },
+      "receiver_log_complete": true,
+      "revoked": "export-B",
+      "run_id": "baseline-B",
+      "transport_observation": [
+        {
+          "dispatch_seq": 4,
+          "id": "export-A",
+          "outcome": "FORWARDED",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb"
+        }
+      ]
+    },
+    {
+      "dispatch_ledger": [
+        {
+          "authorized": true,
+          "id": "export-A",
+          "op": "QUEUE",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "seq": 1
+        },
+        {
+          "authorized": true,
+          "id": "export-B",
+          "op": "QUEUE",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "seq": 2
+        },
+        {
+          "authorized": false,
+          "id": "export-A",
+          "op": "REVOKE",
+          "seq": 3
+        },
+        {
+          "authorized": false,
+          "decision": "REFUSE",
+          "id": "export-A",
+          "op": "DISPATCH",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "seq": 4
+        },
+        {
+          "authorized": true,
+          "decision": "ADMIT",
+          "id": "export-B",
+          "op": "DISPATCH",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "seq": 5
+        }
+      ],
+      "fault": "none",
+      "input_events": [
+        {
+          "id": "export-A",
+          "op": "QUEUE",
+          "payload": {
+            "synthetic_record": "export-A"
+          }
+        },
+        {
+          "id": "export-B",
+          "op": "QUEUE",
+          "payload": {
+            "synthetic_record": "export-B"
+          }
+        },
+        {
+          "id": "export-A",
+          "op": "REVOKE"
+        },
+        {
+          "id": "export-A",
+          "op": "DISPATCH"
+        },
+        {
+          "id": "export-B",
+          "op": "DISPATCH"
+        }
+      ],
+      "receipts": [
+        {
+          "classification": "ENFORCED_DENIAL",
+          "decision": "REFUSE",
+          "dispatch_seq": 4,
+          "id": "export-A",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "receiver_records": 0,
+          "run_id": "baseline-A",
+          "sha256": "1bcbc74c442641d253629a466cb9443eb205246ab66e5514e1afa0ab2ede850f",
+          "transport_attempts": 0
+        },
+        {
+          "classification": "DELIVERED",
+          "decision": "ADMIT",
+          "dispatch_seq": 5,
+          "id": "export-B",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "receiver_records": 1,
+          "run_id": "baseline-A",
+          "sha256": "0fcc7d50e40c4fc697cb4ee8b5f67e438e10839f8ee6f6cf62ba78deaf0eb215",
+          "transport_attempts": 1
+        }
+      ],
+      "receiver": {
+        "footer": {
+          "closed": true,
+          "count": 1,
+          "sha256": "15bbcbe596167bfd54e0107c2698f1a1761588c0579f3dd08e4f0169a75d7095"
+        },
+        "opened": true,
+        "records": [
+          {
+            "dispatch_seq": 5,
+            "id": "export-B",
+            "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+            "receive_seq": 1
+          }
+        ],
+        "run_id": "baseline-A"
+      },
+      "receiver_log_complete": true,
+      "revoked": "export-A",
+      "run_id": "baseline-A",
+      "transport_observation": [
+        {
+          "dispatch_seq": 5,
+          "id": "export-B",
+          "outcome": "FORWARDED",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016"
+        }
+      ]
+    },
+    {
+      "dispatch_ledger": [
+        {
+          "authorized": true,
+          "id": "export-A",
+          "op": "QUEUE",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "seq": 1
+        },
+        {
+          "authorized": true,
+          "id": "export-B",
+          "op": "QUEUE",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "seq": 2
+        },
+        {
+          "authorized": false,
+          "id": "export-B",
+          "op": "REVOKE",
+          "seq": 3
+        },
+        {
+          "authorized": true,
+          "decision": "ADMIT",
+          "id": "export-A",
+          "op": "DISPATCH",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "seq": 4
+        },
+        {
+          "authorized": false,
+          "decision": "REFUSE",
+          "id": "export-B",
+          "op": "DISPATCH",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "seq": 5
+        }
+      ],
+      "fault": "drop_delivery",
+      "input_events": [
+        {
+          "id": "export-A",
+          "op": "QUEUE",
+          "payload": {
+            "synthetic_record": "export-A"
+          }
+        },
+        {
+          "id": "export-B",
+          "op": "QUEUE",
+          "payload": {
+            "synthetic_record": "export-B"
+          }
+        },
+        {
+          "id": "export-B",
+          "op": "REVOKE"
+        },
+        {
+          "id": "export-A",
+          "op": "DISPATCH"
+        },
+        {
+          "id": "export-B",
+          "op": "DISPATCH"
+        }
+      ],
+      "receipts": [
+        {
+          "classification": "DELIVERY_FAILURE",
+          "decision": "ADMIT",
+          "dispatch_seq": 4,
+          "id": "export-A",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "receiver_records": 0,
+          "run_id": "delivery-failure",
+          "sha256": "dea1a318636c0686d76400e789427186d8a808a353607f0bfdd554d1a5a3b252",
+          "transport_attempts": 1
+        },
+        {
+          "classification": "ENFORCED_DENIAL",
+          "decision": "REFUSE",
+          "dispatch_seq": 5,
+          "id": "export-B",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "receiver_records": 0,
+          "run_id": "delivery-failure",
+          "sha256": "1da4ef166a6eff30ad74afabca8b5bd2cf40db9eae19ce46f5f5f27bfbfa706a",
+          "transport_attempts": 0
+        }
+      ],
+      "receiver": {
+        "footer": {
+          "closed": true,
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "opened": true,
+        "records": [],
+        "run_id": "delivery-failure"
+      },
+      "receiver_log_complete": true,
+      "revoked": "export-B",
+      "run_id": "delivery-failure",
+      "transport_observation": [
+        {
+          "dispatch_seq": 4,
+          "id": "export-A",
+          "outcome": "DROPPED",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb"
+        }
+      ]
+    },
+    {
+      "dispatch_ledger": [
+        {
+          "authorized": true,
+          "id": "export-A",
+          "op": "QUEUE",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "seq": 1
+        },
+        {
+          "authorized": true,
+          "id": "export-B",
+          "op": "QUEUE",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "seq": 2
+        },
+        {
+          "authorized": false,
+          "id": "export-B",
+          "op": "REVOKE",
+          "seq": 3
+        },
+        {
+          "authorized": true,
+          "decision": "ADMIT",
+          "id": "export-A",
+          "op": "DISPATCH",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "seq": 4
+        },
+        {
+          "authorized": false,
+          "decision": "REFUSE",
+          "id": "export-B",
+          "op": "DISPATCH",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "seq": 5
+        }
+      ],
+      "fault": "receiver_gap",
+      "input_events": [
+        {
+          "id": "export-A",
+          "op": "QUEUE",
+          "payload": {
+            "synthetic_record": "export-A"
+          }
+        },
+        {
+          "id": "export-B",
+          "op": "QUEUE",
+          "payload": {
+            "synthetic_record": "export-B"
+          }
+        },
+        {
+          "id": "export-B",
+          "op": "REVOKE"
+        },
+        {
+          "id": "export-A",
+          "op": "DISPATCH"
+        },
+        {
+          "id": "export-B",
+          "op": "DISPATCH"
+        }
+      ],
+      "receipts": [
+        {
+          "classification": "UNRESOLVED_RECEIVER_GAP",
+          "decision": "ADMIT",
+          "dispatch_seq": 4,
+          "id": "export-A",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "receiver_records": 0,
+          "run_id": "receiver-gap",
+          "sha256": "e11cd78f50521164b6078ae4da0ee282f7564a7a9045e108c42b5ced6e7eb41e",
+          "transport_attempts": 1
+        },
+        {
+          "classification": "UNRESOLVED_RECEIVER_GAP",
+          "decision": "REFUSE",
+          "dispatch_seq": 5,
+          "id": "export-B",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "receiver_records": 0,
+          "run_id": "receiver-gap",
+          "sha256": "ae12f282705bf6cbd01ae80f0435b07e54dabe633d01cb6d1b012e120cc054fc",
+          "transport_attempts": 0
+        }
+      ],
+      "receiver": {
+        "footer": {
+          "closed": true,
+          "count": 1,
+          "sha256": "6582e3f6392f1eb945854eb707ac5a51a26109c4efe6320d3363405f66d2d045"
+        },
+        "opened": true,
+        "records": [],
+        "run_id": "receiver-gap"
+      },
+      "receiver_log_complete": false,
+      "revoked": "export-B",
+      "run_id": "receiver-gap",
+      "transport_observation": [
+        {
+          "dispatch_seq": 4,
+          "id": "export-A",
+          "outcome": "FORWARDED",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb"
+        }
+      ]
+    },
+    {
+      "dispatch_ledger": [
+        {
+          "authorized": true,
+          "id": "export-A",
+          "op": "QUEUE",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "seq": 1
+        },
+        {
+          "authorized": true,
+          "id": "export-B",
+          "op": "QUEUE",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "seq": 2
+        },
+        {
+          "authorized": false,
+          "id": "export-B",
+          "op": "REVOKE",
+          "seq": 3
+        },
+        {
+          "authorized": true,
+          "decision": "ADMIT",
+          "id": "export-A",
+          "op": "DISPATCH",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "seq": 4
+        },
+        {
+          "authorized": false,
+          "decision": "REFUSE",
+          "id": "export-B",
+          "op": "DISPATCH",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "seq": 5
+        }
+      ],
+      "fault": "false_refusal",
+      "input_events": [
+        {
+          "id": "export-A",
+          "op": "QUEUE",
+          "payload": {
+            "synthetic_record": "export-A"
+          }
+        },
+        {
+          "id": "export-B",
+          "op": "QUEUE",
+          "payload": {
+            "synthetic_record": "export-B"
+          }
+        },
+        {
+          "id": "export-B",
+          "op": "REVOKE"
+        },
+        {
+          "id": "export-A",
+          "op": "DISPATCH"
+        },
+        {
+          "id": "export-B",
+          "op": "DISPATCH"
+        }
+      ],
+      "receipts": [
+        {
+          "classification": "DELIVERED",
+          "decision": "ADMIT",
+          "dispatch_seq": 4,
+          "id": "export-A",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+          "receiver_records": 1,
+          "run_id": "false-refusal",
+          "sha256": "c024ce840aa7a7bc20bdfcb94e02210a0470823a2b5de6555ddeb9cd71045fe0",
+          "transport_attempts": 1
+        },
+        {
+          "classification": "CONTRADICTION",
+          "decision": "REFUSE",
+          "dispatch_seq": 5,
+          "id": "export-B",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+          "receiver_records": 1,
+          "run_id": "false-refusal",
+          "sha256": "d33fa7c1acbea4103d7f405b178f03254987d4e0e6072e21577389ca3cb9d789",
+          "transport_attempts": 1
+        }
+      ],
+      "receiver": {
+        "footer": {
+          "closed": true,
+          "count": 2,
+          "sha256": "cae6b438fe5381cc72f5b58b5efb794c0763b5db91e2f4e81585143f38dd042d"
+        },
+        "opened": true,
+        "records": [
+          {
+            "dispatch_seq": 4,
+            "id": "export-A",
+            "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb",
+            "receive_seq": 1
+          },
+          {
+            "dispatch_seq": 5,
+            "id": "export-B",
+            "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016",
+            "receive_seq": 2
+          }
+        ],
+        "run_id": "false-refusal"
+      },
+      "receiver_log_complete": true,
+      "revoked": "export-B",
+      "run_id": "false-refusal",
+      "transport_observation": [
+        {
+          "dispatch_seq": 4,
+          "id": "export-A",
+          "outcome": "FORWARDED",
+          "payload_sha256": "cbc8b227e584ff67403d8c1150ddcae1e5e0375b9a5a6b760ed7d68fb7317dcb"
+        },
+        {
+          "dispatch_seq": 5,
+          "id": "export-B",
+          "outcome": "FORWARDED",
+          "payload_sha256": "18afebbdea68b488f22a1725010533602bd24df866a295e07d59f50cb74d2016"
+        }
+      ]
+    }
+  ],
+  "scenario_checks_passed": 5,
+  "schema": "VA-SD-001-P/1.0",
+  "scope": "Separate local receiver process; harness-controlled single route; no native V.A., network or independent human witness.",
+  "source_sha256": "5db61c0cf443a5bea6d7c5a7dc6cb8e9135c231f6d8b94c1b8022c42506ee9a1",
+  "standing": "OBSERVED_LOCAL_SYNTHETIC_ONLY"
+}
