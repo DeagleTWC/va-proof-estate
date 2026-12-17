@@ -1,0 +1,40 @@
+name: Paired Export Synthetic Evidence Replay
+on:
+  push:
+    paths:
+      - 'proofs/SD-001-P/**'
+      - '.github/workflows/paired-export-evidence.yml'
+  pull_request:
+    paths:
+      - 'proofs/SD-001-P/**'
+      - '.github/workflows/paired-export-evidence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Replay the synthetic test against its frozen local report
+        run: |
+          python proofs/SD-001-P/run.py > "$RUNNER_TEMP/paired-export-replay.json"
+          cmp "$RUNNER_TEMP/paired-export-replay.json" proofs/SD-001-P/local-report.json
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          path = Path('proofs/SD-001-P')
+          report = json.loads((path / 'local-report.json').read_text())
+          def digest(value):
+              return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+          assert report.pop('report_sha256') == digest(report)
+          assert report['source_sha256'] == hashlib.sha256((path / 'run.py').read_bytes()).hexdigest()
+          receipts = [x for run in report['runs'] for x in run['receipts']]
+          assert len(receipts) == 10
+          for row in receipts:
+              assert row['sha256'] == digest({k: v for k, v in row.items() if k != 'sha256'})
+          print('Frozen synthetic replay, source, report and all ten receipt hashes verified.')
+          PY
