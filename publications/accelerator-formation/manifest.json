@@ -3,7 +3,7 @@
   "examined_v06_archive_sha256": "0f5501db9404c07e022ef1917a5a888c48b80cf612cf77b3cf1990771193a7a1",
   "files": {
     "accelerator-formation-explorer.mjs": "f7f8bfdeac1856d48475e2363600b93d18c480b746e32458c2bc42c4cc8e6203",
-    "accelerator-formation.html": "ed77d9969299dda4fb0ea87709e615d956fc12bd6510171a8cb99a9acb45caa5",
+    "accelerator-formation.html": "e35f9a8798f72b942e6f281b0f8070610c00d599f01d839378782062ff45b1f3",
     "publications/accelerator-formation/README.md": "5161fcdd817a73f015da52a10186f58508cfd1f5e4f08bb79d00d7bfcd27290e",
     "publications/accelerator-formation/receipt.json": "f646d956cb840fbeae9b6db5d9eeb85b574588258617e4fe05de88a6e74c95f7",
     "publications/accelerator-formation/replay.py": "39f0cafcc13f348a191847d9eff1254b2711772e6643ecfd06bab32082418b15",
@@ -31,5 +31,11 @@
   },
   "private_source_published": false,
   "public_automation_scope": "publication integrity, record checks and public arithmetic teaching controls; source-bound replay requires owner-held archive",
-  "schema": "va-publication-integrity/v1"
+  "schema": "va-publication-integrity/v1",
+  "efficiency_protocol": {
+    "date": "2026-12-17",
+    "standing": "PROPOSED_MATCHED_BENCHMARK_PROTOCOL",
+    "native_rerun": false,
+    "hardware_measurements": false
+  }
 }
