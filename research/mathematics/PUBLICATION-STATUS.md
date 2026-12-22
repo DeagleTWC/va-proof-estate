@@ -63,7 +63,7 @@ These names identify research **publication/indexing tracks**, not claims of unr
 
 | Research line | Public Deagle index status | Evidence and publication boundary |
 | --- | --- | --- |
-| Riemann Hypothesis (RH) | Public landing/index entry; source packet not mirrored in this repository's mathematics directory | Identify the authorized public edition, exact artifact, SHA-256, its already-recorded mathematical claim scope and its reproducibility/review record |
+| Riemann Hypothesis (RH) | [Recovered restricted mathematical branch](../../riemann-hypothesis.html); later original source packet not mirrored | Recovered March 2026 conditional formulation and separately identified November continuity record. Original later archive and reproducibility carrier remain unmirrored; no new unrestricted disposition. |
 | P versus NP | [Native Examination 91 public-safe status](../../p-versus-np.html) now available; original nested archive not mirrored | 2026-11-09 source: all declared hashes matched, locally reproduced 65,795/65,795 bounded Boolean/source-custody checks; restricted-domain coverage, successor-preservation obligations and an abstract countermodel. Original archive custody retained; no unrestricted P-versus-NP resolution. [Exact status and archive SHA-256](../p-versus-np/EXAMINATION-91-PUBLIC-STATUS.md) |
 
 **Later P-versus-NP publication (13 November 2026):** [Author-proposed native decision formulation and proof-carrying auxiliary kernel](../p-versus-np/PROPOSED-ANSWER-URK-DECISION-AND-PROOFS-2026-11-13.md) is public for examination. It is separate from Examination 91 and does not establish an unrestricted complexity result.
