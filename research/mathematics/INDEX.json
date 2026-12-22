@@ -704,9 +704,10 @@
     {
       "id": "riemann-hypothesis",
       "title": "Riemann Hypothesis",
-      "index_state": "public navigation only — original mathematical carrier not yet linked in this repository",
-      "carrier_status": "not represented by a public PDF/source/replay manifest in this mathematics index",
+      "index_state": "recovered restricted conditional mathematical branch linked; later native carrier not mirrored",
+      "carrier_status": "historical public-facing formulation recovered; later original mathematical and replay carrier still unmirrored",
       "scope_note": "Indexing does not regrade or negate existing examination lineage; no unrestricted RH proof is certified by this index entry.",
+      "record": "riemann-hypothesis.html",
       "public_status_document": "research/mathematics/PUBLICATION-STATUS.md",
       "index_kind": "named_research_examination_lineage"
     },
