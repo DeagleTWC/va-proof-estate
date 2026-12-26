@@ -2,7 +2,7 @@
 
 **Mathematics Record 021 · Edition 1.0 · 5 December 2026 · V.A. Proof Estate**
 
-Source: URK Formal Validation Campaign v1.1, preserved within VERITA NEW K Tool v2.1; `formal/CarryabilityCollapse.lean`, source README, Formal Trust Ledger, and public consequence resolver. This record formalizes the public-safe binding consequences, not the protected mechanism that computes carryability. The original source is unchanged, held in custody. The source credits Terry Allen Snyder and Samantha Revita for the underlying source custody; this record is presented in the V.A. mathematics estate.
+Source: URK Formal Validation Campaign v1.1, preserved within VERITA NEW K Tool v2.1; `formal/CarryabilityCollapse.lean`, source README, Formal Trust Ledger, and public consequence resolver. This record formalizes the public-safe binding consequences, not the protected mechanism that computes carryability. The original source is unchanged, held in custody. The source credits Terry Allen Snyder and [name redacted] for the underlying source custody; this record is presented in the V.A. mathematics estate.
 
 ## 1. Declared predicate
 

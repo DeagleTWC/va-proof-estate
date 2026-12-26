@@ -164,7 +164,7 @@ def compute(data):
     return {
         "title":"URK Harmonic Edge Numerical Rates — Continuation 77 specialization",
         "provenance":{
-            "original_URK_source":"UNIVERSAL RESOLVING KERNEL GENERATOR v0.1 (Samantha Revita & Terry Snyder)",
+            "original_URK_source":"UNIVERSAL RESOLVING KERNEL GENERATOR v0.1 ([name redacted] & Terry Snyder)",
             "quantitative_law":"NAV–URK Continuation 77, equations (77.1),(77.2),(77.5)–(77.7)",
             "not_claimed":"Native protected NEW-K law, universal URK generator, unrestricted 3D regularity proof, or certified real-world consequence"
         },

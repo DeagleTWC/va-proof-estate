@@ -31,9 +31,9 @@ SOURCE_SHA256 = {
     "04_PUBLIC_COMPANION/urk_harmonic_edge_input.json":
         "9ed1612238f7685cdf250fe2e79191279d84974665c37120b52dccf8f1fa9692",
     "04_PUBLIC_COMPANION/urk_harmonic_edge_rates.py":
-        "baad535857070231eabcadcbb13b5b44f365fee2568fb2cbf75a4eaf1ad167e8",
+        "35dbf31909ebc6be8ab4a10a08e7e46e411ea47d1722736bd7e8f530c275e538",
     "04_PUBLIC_COMPANION/urk_harmonic_edge_rates_example.json":
-        "3be2cad99b8b66441b9ca62a3db7dfec53a59bc56201f8636556076282496258",
+        "b19a720944f9e2b5ba837ce306e8c92c3d86a3665832485583f96418870d01bd",
     "05_REPRODUCIBILITY/independent_midpoint_replay.py":
         "541d51c98b486d48f0240faa63d6ecca7821887a64efd33963d9e0c3d3e149b3",
     "05_REPRODUCIBILITY/original_edge_rate_input_unmodified.json":
@@ -43,7 +43,7 @@ SOURCE_SHA256 = {
     "05_REPRODUCIBILITY/urk_movement_kernel_v1.py":
         "8ef5bd1cc9a653d64ac5372dc87c7c0e1c0000ae8901a6d1aac0f540472f0fca",
     "VERIFY_PUBLIC_EDGE_WITNESS.py":
-        "e2b9ec5f7ebd78e732cfb75f66e2342de1c777e267a77ace45e6487188596f38",
+        "77603d535b7e83ae96c534315e608e46e6ea2890a2e1bc88e6c4ac11c1ea02bf",
     "refinement_countermodel.py":
         "fcda9ffd0d50408215e3c2d87f464253f2fba203c8cfac25b0b8b155873e4f1c",
     "test_refinement_countermodel.py":

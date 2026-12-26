@@ -1,7 +1,7 @@
 # KCD Physical Proof Series 01 — Examination Plan and Standing Gates
 
 **Program:** KCD Program A · protected interior / surrounding-relation consequence resolution  
-**Source identity:** *KCD Unified Mechanism and Application Architecture v2.0* (corrected, Snyder / Revita)  
+**Source identity:** *KCD Unified Mechanism and Application Architecture v2.0* (corrected, Snyder / [name redacted])
 **Status:** PUBLIC-SAFE PROOF OBJECTS REGISTERED; NEW PHYSICAL TEST RESULTS NOT ATTACHED  
 **Publication date:** 24 October 2026  
 **Protected construction:** retained under custody; not published here

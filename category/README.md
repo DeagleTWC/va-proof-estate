@@ -64,7 +64,7 @@ Evidence tiers must not merge: **FORMALIZED** is not **MEASURED**; **MEASURED** 
 
 ## Public record and private custody
 
-Publicly inspected original source lineage: *True-Zero Consequence Systems Science — Founding Declaration* and the public scientific record v1.2.3. Controlling original KCD architecture: *KCD Unified Mechanism and Application Architecture v2.0* (Snyder / Revita), corrected and protected. Earlier KCD-A1 electromagnetic blueprints and Phase 0B engineering records are subordinate, embodiment-specific sources, not the total formalization.
+Publicly inspected original source lineage: *True-Zero Consequence Systems Science — Founding Declaration* and the public scientific record v1.2.3. Controlling original KCD architecture: *KCD Unified Mechanism and Application Architecture v2.0* (Snyder / [name redacted]), corrected and protected. Earlier KCD-A1 electromagnetic blueprints and Phase 0B engineering records are subordinate, embodiment-specific sources, not the total formalization.
 
 No protected source code, mathematical operators, invariant-generation procedures, actuator construction, controlled plans, private pilot materials or customer evidence are transferred here. **The right to challenge function does not confer possession of construction.**
 

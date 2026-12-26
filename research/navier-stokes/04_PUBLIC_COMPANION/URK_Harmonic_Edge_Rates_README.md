@@ -4,7 +4,7 @@
 
 ## Source continuity
 
-- *UNIVERSAL RESOLVING KERNEL GENERATOR v0.1* (Samantha Revita & Terry Snyder) supplies candidate generation, truth, conservation, capacity/remaining margin, lawful shape, harmonic coherence, and the distinction **generation is not promotion**. It **does not specify a numerical harmonic edge-rate function**.
+- *UNIVERSAL RESOLVING KERNEL GENERATOR v0.1* ([name redacted] & Terry Snyder) supplies candidate generation, truth, conservation, capacity/remaining margin, lawful shape, harmonic coherence, and the distinction **generation is not promotion**. It **does not specify a numerical harmonic edge-rate function**.
 - *NAV–URK Continuation 77* supplies an explicitly specialized 3D periodic phase lattice. Every directed pair of phases `ell, m` generates a child `k = ell + m`. We calculate a rate from its explicit formula, rather than introduce an arbitrary tuning coefficient.
 
 ## Numeric definitions

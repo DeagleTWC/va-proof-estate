@@ -1,7 +1,7 @@
 # WHAT IF REALITY IS SIMPLER THAN HUMANITY HAS MADE IT?
 
 **NATURAL ORDER · ONE GOVERNING RELATION · MANY EXPRESSIONS**  
-V.A. / The Shift · Snyder–Revita scientific corpus · Public discovery exhibition v1.0 · 5 December 2026
+V.A. / The Shift · Snyder–[name redacted] scientific corpus · Public discovery exhibition v1.0 · 5 December 2026
 
 > Nature precedes our description of it.
 

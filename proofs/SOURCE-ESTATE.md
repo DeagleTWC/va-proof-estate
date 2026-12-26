@@ -1,6 +1,8 @@
 # Public source estate — original carriers and publication status
 
-The following identities and SHA-256 digests were obtained from the actual PDF bytes held in the owner's Library on 2026-10-22. **The four exact public-release PDFs are now mirrored under `proofs/sources/` (16 November 2026), with byte sizes and SHA-256 values preserved.** Their identities must not be replaced by a title-only paraphrase or an illustration. The source references below are an inventory, not a claim that their contents constitute a native run.
+**Current-copy notice (26 December 2026):** Personal-name redactions affect selected PDFs and the searchable transcript. The listed original SHA-256 values and sizes identify the historical originals, preserved in Git history. Current redacted PDF and archive identities are recorded in the [public name-redaction register](PUBLIC-NAME-REDACTION-REGISTER.json). Other attribution and mathematical content remain unchanged.
+
+The following identities and SHA-256 digests were obtained from the actual PDF bytes held in the owner's Library on 2026-10-22. **The four exact public-release PDFs were mirrored under `proofs/sources/` (16 November 2026), with byte sizes and SHA-256 values preserved.** Their identities must not be replaced by a title-only paraphrase or an illustration. The source references below are an inventory, not a claim that their contents constitute a native run.
 
 | Original named source | Edition and content | Size (bytes) | SHA-256 |
 | --- | --- | ---: | --- |
@@ -9,14 +11,14 @@ The following identities and SHA-256 digests were obtained from the actual PDF b
 | `True_Zero_Consequence_Systems_Science_Public_Record_v1_2_3_RELEASE(6).pdf` | July 18, 2026, v1.2.3 reviewed public record; scientific statements, test obligations, corpus-recorded pilot descriptions | 460125 | `b629104cbcb541f26e5b78a3468f0621ac759ed1f46da2903ad95315fa4b759c` |
 | `Public_Independent_Reviewer_Qualification_Standard_v1.0(2).pdf` | v1.0 public release; self-check vs independently qualified design check and reproduction | 131428 | `a3a8dd7c9fd3fda44a62eba1c6ae116344853faef94ae4db5a76902e5681f9c9` |
 
-## Exact attached public PDF originals
+## Public copies of registered PDF originals
 
 - [The_Shift_Public_Proof_Path_Final_v2(1).pdf](sources/The_Shift_Public_Proof_Path_Final_v2%281%29.pdf)
 - [THE_SHIFT_PUBLIC_PROOF_ESTATE_AND_CHALLENGE_STANDARD_V1(2).pdf](sources/THE_SHIFT_PUBLIC_PROOF_ESTATE_AND_CHALLENGE_STANDARD_V1%282%29.pdf)
 - [True_Zero_Consequence_Systems_Science_Public_Record_v1_2_3_RELEASE(6).pdf](sources/True_Zero_Consequence_Systems_Science_Public_Record_v1_2_3_RELEASE%286%29.pdf)
 - [Public_Independent_Reviewer_Qualification_Standard_v1.0(2).pdf](sources/Public_Independent_Reviewer_Qualification_Standard_v1.0%282%29.pdf)
 
-All four links preserve the previously recorded public release document bytes. Hash checks verify artifact identity only; no protected construction or new native runtime results are represented by this publication.
+Three links retain exact original bytes; the v1.2.3 link opens the name-redacted public copy. Hash checks verify artifact identity only; no protected construction or new native runtime results are represented by this publication.
 
 ## What the originals substantiate as a source record
 
@@ -30,29 +32,29 @@ These are source-backed statements about **what the documents record**. They do 
 
 ## Original public-source publication completed — 16 November 2026
 
-The four public-release PDF originals above are attached without alteration under `proofs/sources/`. Their exact original PDF bytes were independently checked against the previously registered sizes and SHA-256 values before transfer. [Inspect the immutable publication manifest](sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json) and use the original PDFs for precise notation, figure placement, page numbering, and layout.
+The four public-release PDF originals above were attached without alteration under `proofs/sources/`. Their exact original PDF bytes were independently checked against the previously registered sizes and SHA-256 values before transfer. [Inspect the immutable publication manifest](sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json) and use the original PDFs for precise notation, figure placement, page numbering, and layout.
 
 **Publication changes document availability, not the standing of any native, pilot, physical, or independently reproduced operational claim.** Do not upload private Genesis, protected mathematical construction, composite rebuild instructions, nonpublic pilot material, or any source lacking publication authority.
 
 Where another repository contains a public implementation or demonstration, transfer a copy only when its provenance and redistribution rights are clear. Never turn an attributed downstream demonstration into native V.A. proof by changing the header or name.
 
-**The four listed original public PDFs are attached; private historical execution carriers remain outside this repository.**
+**Current public copies of the four listed source PDFs are attached; private historical execution carriers remain outside this repository.**
 
 ## Additional unchanged public-safe original editions — 16 November 2026
 
 The following older or additional public-release editions were preserved with their original file bytes and attributions. They are distinct documents from the four canonical PDFs in the historical source hash register above; they do not replace that register or automatically promote operational evidence.
 
 - [The Shift — public-safe category packet v1](sources/The_Shift_Public_Category_Packet_v1%285%29.pdf) — 92463 bytes; SHA-256 `d7e9f7ccaf019a54bcd0692b09b107f888aa445755dec5052a73de961cf0ef1d`. Original attribution: The Shift public-safe category publication.
-- [True-Zero Consequence Systems Science — final public release (July 2026)](sources/True_Zero_Consequence_Systems_Science_FINAL_PUBLIC_RELEASE.pdf) — 849529 bytes; SHA-256 `5464e90e95a9c8152f53d3a5d642749f4e535e9ecaaf9fd73b7510f7900b9453`. Original attribution: Terry Allen Snyder and Samantha Revita, as identified in original.
-- [True-Zero Consequence Systems Science — public-safe founding declaration](sources/True_Zero_Consequence_Systems_Science_Founding_Declaration.pdf) — 218137 bytes; SHA-256 `b125a8de83098a1cfd87b6eb3b50445546041fe2010ce6119e51bde9e98ca3fd`. Original attribution: Terry Allen Snyder; Samantha Revita development partnership, as identified in original.
-- [Snyder–Revita consequence-boundary public brochure v1.1](sources/SNYDER_REVITA_CONSEQUENCE_BOUNDARY_PUBLIC_BROCHURE_v1_1_PROFESSIONAL%282%29.pdf) — 16933 bytes; SHA-256 `6e1f49e7bd6d0a1cdffe77d24571226404217256129070785972161f8f84f806`. Original attribution: Snyder–Revita public brochure.
+- [True-Zero Consequence Systems Science — final public release (July 2026)](sources/True_Zero_Consequence_Systems_Science_FINAL_PUBLIC_RELEASE.pdf) — 849529 bytes; SHA-256 `5464e90e95a9c8152f53d3a5d642749f4e535e9ecaaf9fd73b7510f7900b9453`. Original attribution: Terry Allen Snyder and [name redacted], as identified in original.
+- [True-Zero Consequence Systems Science — public-safe founding declaration](sources/True_Zero_Consequence_Systems_Science_Founding_Declaration.pdf) — 218137 bytes; SHA-256 `b125a8de83098a1cfd87b6eb3b50445546041fe2010ce6119e51bde9e98ca3fd`. Original attribution: Terry Allen Snyder; [name redacted] development partnership, as identified in original.
+- [Snyder–[name redacted] consequence-boundary public brochure v1.1](sources/SNYDER_CONTRIBUTOR_REDACTED_CONSEQUENCE_BOUNDARY_PUBLIC_BROCHURE_v1_1_PROFESSIONAL%282%29.pdf) — 16933 bytes; SHA-256 `6e1f49e7bd6d0a1cdffe77d24571226404217256129070785972161f8f84f806`. Original attribution: Snyder–[name redacted] public brochure.
 - [The Shift — public-safe proof-path reviewer orientation v1](sources/The_Shift_Public_Proof_Path_Reviewer_Orientation_v1%281%29.pdf) — 68864 bytes; SHA-256 `1e23a7b6758607b7a78241ef6b42ab7d8f8f9ba3ea6012aab2fbe9d81d003e95`. Original attribution: The Shift reviewer-orientation public-safe edition.
 
 [Additional release manifest](sources/ADDITIONAL-PUBLIC-PDF-MANIFEST-2026-11-16.json) records the exact bytes and Git blob IDs. No protected kernel, private pilot packet, or collaborator source code was uploaded in this edition.
 
 ## Further exact original public records — 16 November 2026
 
-The following nine original public-safe publications and historical released editions were recovered from the owner's Library, compared with the repository, and deposited without rewriting their original PDF bytes. History files preserve the exact earlier public edition and do **not** supersede the 18 July v1.2.3 canonical reviewed technical record or the final public release.
+The following nine original public-safe publications and historical released editions were recovered from the owner's Library, compared with the repository, and deposited without rewriting their original PDF bytes. History files represent the earlier public edition (with current name redactions where noted) and do **not** supersede the 18 July v1.2.3 canonical reviewed technical record or the final public release.
 
 ### Historical released scientific editions
 
@@ -67,7 +69,7 @@ The following nine original public-safe publications and historical released edi
 - [LiveAI Foundation — public-safe unified white paper](sources/LiveAI_Foundation_Public_Safe_Release.pdf) — 135143 bytes; SHA-256 `ea6094212a5909a617a2c4b6169317364897121f8ea9f9b4d62398d944d51a4e`.
 - [LiveAI Foundation — public-safe release statement v1](sources/LiveAI_Foundation_Public_Safe_Release_v1.pdf) — 145377 bytes; SHA-256 `92b9d9905c17131fbd1e00f0fc20b896bd8c0a6531394eb9d1959da87c33704b`.
 - [The Shift — standalone public category primer v1](sources/The_Shift_Public_Category_Primer_v1.pdf) — 97884 bytes; SHA-256 `8fafc9e2288c84328e08ca1cb210fc870daef7e0062d0de912cad1a6a4632668`.
-- [Lawful Movement Geometry v2 — formal public surface](sources/Lawful_Movement_Geometry_v2_Formal_Public_Surface_Snyder_Revita.pdf) — 67436 bytes; SHA-256 `fce5ca58c5df6b0290e724b7c7d4d80beba3afbabbf1d801c02e11d40d5e92ff`.
+- [Lawful Movement Geometry v2 — formal public surface](sources/Lawful_Movement_Geometry_v2_Formal_Public_Surface_Snyder_Contributor_Redacted.pdf) — 67436 bytes; SHA-256 `fce5ca58c5df6b0290e724b7c7d4d80beba3afbabbf1d801c02e11d40d5e92ff`.
 
 [Exact original-file source manifest](sources/LIBRARY-PUBLIC-RELEASES-2026-11-16.json). Protected original mathematical operators, private builds, commercial and customer data, and non-public pilot packets are excluded from this publication.
 

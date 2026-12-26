@@ -57,15 +57,17 @@ def validate(root=ROOT):
     provenance = manifest.get("sourceOriginalPdfSHA256Provenance", {})
     if provenance.get("publishedDigestCount") != len(expected_pdf):
         errors.append("Published original PDF digest count disagrees with source register")
-    if provenance.get("originalPDFCopiesPubliclyAttached") != len(expected_pdf) or manifest.get("originalSourcePdfCopiesInRepository") != len(expected_pdf):
+    if provenance.get("originalPDFCopiesPubliclyAttached", 0) + provenance.get("nameRedactedPDFCopiesPubliclyAttached", 0) != len(expected_pdf) or manifest.get("originalSourcePdfCopiesInRepository", 0) + manifest.get("nameRedactedSourcePdfCopiesInRepository", 0) != len(expected_pdf):
         errors.append("Attached public original PDF count disagrees with registered source inventory")
+    release = json.loads(read("proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json"))
+    current = {Path(e["file"]).name:e for e in release["documents"]}
     for name, expected_digest in expected_pdf.items():
         target = (root / "proofs/sources" / name).resolve()
         if not target.is_relative_to(root) or not target.is_file():
             errors.append(f"missing original PDF: {name}")
             continue
         original_bytes = target.read_bytes()
-        if hashlib.sha256(original_bytes).hexdigest() != expected_digest:
+        if hashlib.sha256(original_bytes).hexdigest() != current.get(name, {}).get("public_copy_sha256", expected_digest):
             errors.append(f"original PDF sha256 mismatch: {name}")
     try:
         original_release = json.loads(read("proofs/sources/ORIGINAL-PUBLIC-PDF-MANIFEST.json"))
@@ -86,10 +88,10 @@ def validate(root=ROOT):
             target = (root / rel).resolve()
             if target.is_relative_to(root) and target.is_file():
                 data = target.read_bytes()
-                if item.get("size_bytes") != len(data):
+                if item.get("public_copy_size_bytes", item.get("size_bytes")) != len(data):
                     errors.append(f"Original release PDF size mismatch: {name}")
                 git_sha = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
-                if item.get("github_blob_sha") != git_sha:
+                if item.get("public_copy_git_blob_sha", item.get("github_blob_sha")) != git_sha:
                     errors.append(f"Original release Git blob digest mismatch: {name}")
     except (ValueError, AttributeError, TypeError) as exc:
         errors.append(f"Original PDF release manifest cannot be parsed: {exc}")

@@ -25,9 +25,9 @@
     },
     "harmonic_edge_public_companion": {
       "parent_zip_sha256": "e120794f8597b9e0c3622729e7f63727e66f202378fbb95f66594fa505eb1187",
-      "source_sha256": "baad535857070231eabcadcbb13b5b44f365fee2568fb2cbf75a4eaf1ad167e8",
+      "source_sha256": "35dbf31909ebc6be8ab4a10a08e7e46e411ea47d1722736bd7e8f530c275e538",
       "input_sha256": "9ed1612238f7685cdf250fe2e79191279d84974665c37120b52dccf8f1fa9692",
-      "archived_output_sha256": "3be2cad99b8b66441b9ca62a3db7dfec53a59bc56201f8636556076282496258",
+      "archived_output_sha256": "b19a720944f9e2b5ba837ce306e8c92c3d86a3665832485583f96418870d01bd",
       "byte_identical_replay": true,
       "modes": 6,
       "edges": 30,

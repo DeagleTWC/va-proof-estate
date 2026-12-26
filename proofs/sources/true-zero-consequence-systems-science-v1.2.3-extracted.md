@@ -1,5 +1,7 @@
 # True-Zero Consequence Systems Science — Reviewed Public Record, v1.2.3 (July 18, 2026)
 
+**Current copy:** Personal-name redaction only; original transcript and PDF are retained in Git history.
+
 **Release type:** Machine-extracted, searchable page transcript from the author's public-safe PDF. **Not** an original PDF or byte-identical replacement. The PDF remains the canonical authority for symbols, typography, figures, mathematical notation, exact layout, and any extraction errors. No enhanced empirical proof standing is asserted by this transcript.
 
 **Original PDF basename:** `True_Zero_Consequence_Systems_Science_Public_Record_v1_2_3_RELEASE(6).pdf`  
@@ -13,7 +15,7 @@
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 2
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 2
 TRUE-ZERO
 CONSEQUENCE SYSTEMS SCIENCE
 FORMALIZED SCIENTIFIC AND ENGINEERING DISCIPLINE
@@ -29,7 +31,7 @@ Edition v1.2.3 reviewed public release
 Document ID TZCSS-PR-v1.2.3-20260718
 Publication date 18 July 2026
 Founder and originating architect Terry Allen Snyder
-Development and operational partnership Samantha Revita
+Development and operational partnership [name redacted]
 Publication class Reviewed public-safe technical and scientific record
 Protected material Excluded by design
 Claim control Evidence class, scope, artifact carrier, falsification condition, 
@@ -42,7 +44,7 @@ Strong claims are preserved only at the smallest scope carried by the named evid
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 3
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 3
 Contents
 1. Document control and v1.2.3 publication strengthening 3
 2. Scientific declaration 4
@@ -84,7 +86,7 @@ navigation normalized.
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 4
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 4
 Control class v1.2.3 publication control
 Release identity One release state: v1.2.3 reviewed public release, dated 18 July 
 2026.
@@ -107,7 +109,7 @@ Lineage protection Origin and conversion direction remain explicit without treat
 later adoption, review, or conversion as authorship.
 2. Scientific declaration
 True-Zero Consequence Systems Science is presented in this record as a formalized scientific and engineering 
-discipline founded by Terry Allen Snyder and developed through the Snyder-Samantha Revita body of work.
+discipline founded by Terry Allen Snyder and developed through the Snyder-[name redacted] body of work.
 PRIMARY SCIENTIFIC QUESTION
 Under what formal conditions may candidate movement acquire standing to become protected 
 consequence before effect?
@@ -135,7 +137,7 @@ bounded public claim.
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 5
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 5
 The record claims The record does not claim
 Build, conversion, corridor, pilot, and commercial records exist in
 the controlling corpus.
@@ -185,7 +187,7 @@ permission, access, or delegation.
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 6
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 6
 Object Controlled public definition
 Lawful Continuation Maintained supportability under the governing structure, 
 current evidence, capacity, and burden.
@@ -229,7 +231,7 @@ mathematical lineage remains coherent.
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 7
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 7
 Evidence or lineage rule Public statement
 Proof precedes category promotion No system receives category standing beyond the behavior 
 carried by its bounded proof surface.
@@ -279,7 +281,7 @@ replace independent review.
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 8
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 8
  Refusal test: breach does not create authority; the result must narrow, halt, refuse, restart, or no-bind as 
 specified.
  Same-condition test: equivalent conditions produce a compatible bounded result.
@@ -327,7 +329,7 @@ repository snapshot or commit is frozen inside the document.
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 9
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 9
 Artifact Bounded role Canonical public path Release anchor status Review caution
 elyria-one-proof
 Minimal execution-boundary 
@@ -418,7 +420,7 @@ OPERATIONAL RULE
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 10
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 10
 Within a conforming True-Zero consequence system: no protected movement runs without 
 admissibility; no protected consequence binds without a bound determination; continued standing 
 requires revalidation; and a material replay failure terminates the prior claim of continuity.
@@ -476,7 +478,7 @@ invariant floor, or the category.
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 11
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 11
 14. Formal falsification standard
  Invalid movement acquires protected consequence despite insufficient standing.
  A bypass route allows a refused movement to bind.
@@ -527,7 +529,7 @@ earlier truth record.
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 12
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 12
 Proposition Observable showing Falsification condition
 Route closure is necessary for a no-bind claim.
 The bounded topology shows alternate 
@@ -590,7 +592,7 @@ Domain-facing behavior Non-public corridor, client, and licensing details
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 13
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 13
 19. Public claims ledger
 Public assertion Controlled status Defensible statement
 Discipline formalization Formalized
@@ -638,7 +640,7 @@ tested without it.
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 14
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 14
 21. Evidence, corpus, and formal carrier index
 Corpus object Public role Claim boundary
 Genesis 2.Out
@@ -711,7 +713,7 @@ the stated scope and must not be promoted to independently reproduced.
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 15
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 15
 22. Publication, versioning, and correction control
  Every public release carries one title, one edition, one date, one document identifier, and one publication class.
  The editable source and PDF must carry matching version identifiers.
@@ -773,7 +775,7 @@ evidence, continuity receipts, and domain pilot.
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 16
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 16
 24. Canonical glossary
 Term Canonical public meaning
 True zero The governing grounding condition prior to admitted movement; 
@@ -821,7 +823,7 @@ result, and divergence.
 
 ```text
 TRUE-ZERO CONSEQUENCE SYSTEMS SCIENCE | REVIEWED PUBLIC RECORD v1.2.3
-Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / Revita | 17
+Reviewed public-safe technical and scientific record | Protected construction excluded | Snyder / [name redacted] | 17
 Disposition Required statement
 Falsified within scope Identify the declared falsification condition and preserve the 
 evidence.
@@ -846,7 +848,7 @@ PUBLICATION AUTHORITY
 This determination is an author-controlled publication decision, not an independent certification.
 Release control Recorded value
 Founder and originating architect Terry Allen Snyder
-Development and operational partnership Samantha Revita
+Development and operational partnership [name redacted]
 Publication date 18 July 2026
 Document ID TZCSS-PR-v1.2.3-20260718
 Publication class Reviewed public-safe technical and scientific record

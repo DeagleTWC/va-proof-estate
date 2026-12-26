@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-26",
+  "scope": "Personal name redacted; attribution roles and original identities preserved. Original bytes remain in Git history; no mathematical or evidence-standing change intended.",
+  "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608",
+  "artifacts": {
+    "proofs/sources/Lawful_Movement_Geometry_v2_Formal_Public_Surface_Snyder_Contributor_Redacted.pdf": {
+      "kind": "PDF name redaction",
+      "original_sha256": "fce5ca58c5df6b0290e724b7c7d4d80beba3afbabbf1d801c02e11d40d5e92ff",
+      "original_git_blob_sha": "2c8ba2c32754064969850400ca2fcd5fb252c676",
+      "original_size_bytes": 67436,
+      "public_copy_sha256": "cfe059452dd5c9aa7ea763112c12747a11bbe96cd53dccb98c9d9801cb0b51d8",
+      "public_copy_git_blob_sha": "6c8912dd05695a4e8508a0ab0256d82fa73d705d",
+      "public_copy_size_bytes": 66417,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608"
+    },
+    "proofs/sources/SNYDER_CONTRIBUTOR_REDACTED_CONSEQUENCE_BOUNDARY_PUBLIC_BROCHURE_v1_1_PROFESSIONAL(2).pdf": {
+      "kind": "PDF name redaction",
+      "original_sha256": "6e1f49e7bd6d0a1cdffe77d24571226404217256129070785972161f8f84f806",
+      "original_git_blob_sha": "5c04de06f7d4b149b171c712f08ee927ddcb4e46",
+      "original_size_bytes": 16933,
+      "public_copy_sha256": "f0dbcd76c01b1515acaee47b5a1c22e95a7e46eab465cb775a3484669e8ab85d",
+      "public_copy_git_blob_sha": "62d7134238dfed38480ea1c93ba7dcdb7faecc7a",
+      "public_copy_size_bytes": 13971,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608"
+    },
+    "proofs/sources/True_Zero_Consequence_Systems_Science_FINAL_PUBLIC_RELEASE.pdf": {
+      "kind": "PDF name redaction",
+      "original_sha256": "5464e90e95a9c8152f53d3a5d642749f4e535e9ecaaf9fd73b7510f7900b9453",
+      "original_git_blob_sha": "551d3313f28470b45dda7493e76e04fdb6c15c14",
+      "original_size_bytes": 849529,
+      "public_copy_sha256": "f07f687962e11285810116bf11fd17449891fa34a1090d37d6a53eabd367d2c2",
+      "public_copy_git_blob_sha": "7f25be4969dab804d8f1746f1417e3e083bd2288",
+      "public_copy_size_bytes": 850288,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608"
+    },
+    "proofs/sources/True_Zero_Consequence_Systems_Science_Founding_Declaration.pdf": {
+      "kind": "PDF name redaction",
+      "original_sha256": "b125a8de83098a1cfd87b6eb3b50445546041fe2010ce6119e51bde9e98ca3fd",
+      "original_git_blob_sha": "997705db8dd7777c68a905f96f76b2cb6e081339",
+      "original_size_bytes": 218137,
+      "public_copy_sha256": "1b4a3533045a38f8181a842919c15596561c6780079ff30d8ca3d882a640753f",
+      "public_copy_git_blob_sha": "e5523ae6ce5af4a28770f7bf1ac3168a3c1c2d79",
+      "public_copy_size_bytes": 209275,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608"
+    },
+    "proofs/sources/True_Zero_Consequence_Systems_Science_Public_Record_v1_2_3_RELEASE(6).pdf": {
+      "kind": "PDF name redaction",
+      "original_sha256": "b629104cbcb541f26e5b78a3468f0621ac759ed1f46da2903ad95315fa4b759c",
+      "original_git_blob_sha": "8da7010f9725d9c6725a69cd536098cf0680def1",
+      "original_size_bytes": 460125,
+      "public_copy_sha256": "e595f6ff49bbd6ea9417ef7779e1bec1774ba2d5b76fb284530234a45a3a9c3d",
+      "public_copy_git_blob_sha": "c255f2531f9e0a4e878a825b512ca556dd775a0d",
+      "public_copy_size_bytes": 447325,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608"
+    },
+    "proofs/sources/history/True_Zero_Consequence_Systems_Science_Public_Record_v1_1_REVIEWED.pdf": {
+      "kind": "PDF name redaction",
+      "original_sha256": "c3d7903ad076714c1c44c972cb7c16195871abfb3c12579419665e787514855e",
+      "original_git_blob_sha": "e6fc6b0c85b2824c1bf1419c7c8eba3195c2a6e1",
+      "original_size_bytes": 313122,
+      "public_copy_sha256": "b6355238262c4ee858e50fa2cee0d2fc60a2c81a8f33c38c478881c1194e6c89",
+      "public_copy_git_blob_sha": "43bfd14b00a2c009fe27ab3370400209e5384e66",
+      "public_copy_size_bytes": 302675,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608"
+    },
+    "proofs/sources/history/True_Zero_Consequence_Systems_Science_Public_Record_v1_2_1_RELEASE.pdf": {
+      "kind": "PDF name redaction",
+      "original_sha256": "bdf14dbed2f644c3a92d1c174d742dc60e0df9533c7f6a9faae03c4fa4f0bad3",
+      "original_git_blob_sha": "69944805cab7701924f89c758cd4bb1cf88f7a94",
+      "original_size_bytes": 451974,
+      "public_copy_sha256": "f67d3874652a04afdcbaf596dada7f2398d456d012aa5d92511ac81264066be6",
+      "public_copy_git_blob_sha": "e00d6c308278c8c299f497f0712ee6ae810ae38f",
+      "public_copy_size_bytes": 439143,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608"
+    },
+    "proofs/sources/history/True_Zero_Consequence_Systems_Science_Public_Record_v1_2_2_RELEASE.pdf": {
+      "kind": "PDF name redaction",
+      "original_sha256": "8c5529c4d3a26bf5cc59f2e5179f3f9d4b225f8abba78a81be7e7f10dee3bf15",
+      "original_git_blob_sha": "87fff9f843ec84a457429aba367c5ea973d56626",
+      "original_size_bytes": 459167,
+      "public_copy_sha256": "c80b6f7c5203462cb7b876f6b7895a892c251d0053d90af00e6ffbad6baa933b",
+      "public_copy_git_blob_sha": "c2075a4a24fc0ec42d0d80248cda315c8ed043b7",
+      "public_copy_size_bytes": 445914,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608"
+    },
+    "proofs/sources/history/True_Zero_Consequence_Systems_Science_Public_Record_v1_2_REVIEWED.pdf": {
+      "kind": "PDF name redaction",
+      "original_sha256": "72170647f5657017281f3a5a97fd19c15df98460a39b9afc8409d51197885954",
+      "original_git_blob_sha": "babdc54204c580746e6aca5fd1b5ba6972583ec2",
+      "original_size_bytes": 408878,
+      "public_copy_sha256": "9a8fb1b3da516d3635b8a7cbb5381a4dba8019513119d4308f1017ff492b0acb",
+      "public_copy_git_blob_sha": "848556b057c61e026f5a3761d8b9da1c84dc0a05",
+      "public_copy_size_bytes": 397732,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608"
+    },
+    "proofs/sources/history/True_Zero_Consequence_Systems_Science_Public_Scientific_Record_v8.pdf": {
+      "kind": "PDF name redaction",
+      "original_sha256": "6e3a7d2b6fdc811f5096e8ff57871cf21d95e6f863ec38bdf90184385e470663",
+      "original_git_blob_sha": "d6c67b8d5e5211bf866dd940215738254c1a512e",
+      "original_size_bytes": 458174,
+      "public_copy_sha256": "ac9d4782f651f800f703cf55ebad458425b47f8256d7e3bc7d60a54e0a0e90c0",
+      "public_copy_git_blob_sha": "7db668787e46776af1b44d7d28cc6a233262e49c",
+      "public_copy_size_bytes": 437387,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608"
+    },
+    "research/navier-stokes/Snyder_Navier_Stokes_URK_Proof_Chain_Repair_v1.1_2026-11-11.zip": {
+      "kind": "ZIP name redaction and checksum refresh",
+      "original_sha256": "0a114227d6b41a9e39009e41c7708aa559af53e1e9093f8b03863b93f41591ca",
+      "original_git_blob_sha": "71b21db1702b35a4c7267573003ea4d0c9d1ab17",
+      "original_size_bytes": 96110,
+      "public_copy_sha256": "9322cb208572b43eab288d63f6dc2e8f89343f9defd9dbefd73930c50103280f",
+      "public_copy_git_blob_sha": "8966f9f25b19d19522cac53951c21ee039a76250",
+      "public_copy_size_bytes": 96210,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608"
+    }
+  }
+}

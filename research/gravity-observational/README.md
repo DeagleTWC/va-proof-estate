@@ -3,7 +3,7 @@
 
 **Status: examiner candidate; no native prediction or physical conclusion yet.**
 
-The Snyder–Revita corpus proposes a Constraint Wave Array account of gravity and an Elements Basin interpretation of unseen structure. The aim here is to examine a measurable consequence of that account: galaxy rotation speeds. The public examiner does not implement, approximate, reconstruct or run protected NEW K mathematics. It performs only numerical comparisons of publicly released data. This is an observational study, not a physical experiment or an authorization to manipulate a field.
+The Snyder–[name redacted] corpus proposes a Constraint Wave Array account of gravity and an Elements Basin interpretation of unseen structure. The aim here is to examine a measurable consequence of that account: galaxy rotation speeds. The public examiner does not implement, approximate, reconstruct or run protected NEW K mathematics. It performs only numerical comparisons of publicly released data. This is an observational study, not a physical experiment or an authorization to manipulate a field.
 
 ### Scientific question
 Can a fixed, release-cleared native prediction reproduce observed rotation curves, including their radial structure, on the same declared input and scoring scope as published reference models? A poor result narrows the claim under examination. A close result alone does not distinguish a physical mechanism, establish that dark matter is absent, or prove universal gravity.

@@ -17,26 +17,41 @@
     {
       "path": "proofs/sources/True_Zero_Consequence_Systems_Science_FINAL_PUBLIC_RELEASE.pdf",
       "title": "True-Zero Consequence Systems Science — final public release (July 2026)",
-      "original_attribution": "Terry Allen Snyder and Samantha Revita, as identified in original",
+      "original_attribution": "Terry Allen Snyder and [name redacted], as identified in original",
       "sha256": "5464e90e95a9c8152f53d3a5d642749f4e535e9ecaaf9fd73b7510f7900b9453",
       "github_blob_sha": "551d3313f28470b45dda7493e76e04fdb6c15c14",
-      "size_bytes": 849529
+      "size_bytes": 849529,
+      "public_copy_sha256": "f07f687962e11285810116bf11fd17449891fa34a1090d37d6a53eabd367d2c2",
+      "public_copy_git_blob_sha": "7f25be4969dab804d8f1746f1417e3e083bd2288",
+      "public_copy_size_bytes": 850288,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608",
+      "public_copy_status": "NAME_REDACTED"
     },
     {
       "path": "proofs/sources/True_Zero_Consequence_Systems_Science_Founding_Declaration.pdf",
       "title": "True-Zero Consequence Systems Science — public-safe founding declaration",
-      "original_attribution": "Terry Allen Snyder; Samantha Revita development partnership, as identified in original",
+      "original_attribution": "Terry Allen Snyder; [name redacted] development partnership, as identified in original",
       "sha256": "b125a8de83098a1cfd87b6eb3b50445546041fe2010ce6119e51bde9e98ca3fd",
       "github_blob_sha": "997705db8dd7777c68a905f96f76b2cb6e081339",
-      "size_bytes": 218137
+      "size_bytes": 218137,
+      "public_copy_sha256": "1b4a3533045a38f8181a842919c15596561c6780079ff30d8ca3d882a640753f",
+      "public_copy_git_blob_sha": "e5523ae6ce5af4a28770f7bf1ac3168a3c1c2d79",
+      "public_copy_size_bytes": 209275,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608",
+      "public_copy_status": "NAME_REDACTED"
     },
     {
-      "path": "proofs/sources/SNYDER_REVITA_CONSEQUENCE_BOUNDARY_PUBLIC_BROCHURE_v1_1_PROFESSIONAL(2).pdf",
-      "title": "Snyder–Revita consequence-boundary public brochure v1.1",
-      "original_attribution": "Snyder–Revita public brochure",
+      "path": "proofs/sources/SNYDER_CONTRIBUTOR_REDACTED_CONSEQUENCE_BOUNDARY_PUBLIC_BROCHURE_v1_1_PROFESSIONAL(2).pdf",
+      "title": "Snyder–[name redacted] consequence-boundary public brochure v1.1",
+      "original_attribution": "Snyder–[name redacted] public brochure",
       "sha256": "6e1f49e7bd6d0a1cdffe77d24571226404217256129070785972161f8f84f806",
       "github_blob_sha": "5c04de06f7d4b149b171c712f08ee927ddcb4e46",
-      "size_bytes": 16933
+      "size_bytes": 16933,
+      "public_copy_sha256": "f0dbcd76c01b1515acaee47b5a1c22e95a7e46eab465cb775a3484669e8ab85d",
+      "public_copy_git_blob_sha": "62d7134238dfed38480ea1c93ba7dcdb7faecc7a",
+      "public_copy_size_bytes": 13971,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608",
+      "public_copy_status": "NAME_REDACTED"
     },
     {
       "path": "proofs/sources/The_Shift_Public_Proof_Path_Reviewer_Orientation_v1(1).pdf",
@@ -48,5 +63,6 @@
     }
   ],
   "protected_construction_released": false,
-  "native_runtime_proof_promoted": false
+  "native_runtime_proof_promoted": false,
+  "current_copy_note": "Original hashes and byte sizes identify the prior source; name-redacted current copies have separate identities in proofs/PUBLIC-NAME-REDACTION-REGISTER.json."
 }

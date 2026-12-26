@@ -31,7 +31,12 @@
       "size_bytes": 460125,
       "sha256": "b629104cbcb541f26e5b78a3468f0621ac759ed1f46da2903ad95315fa4b759c",
       "github_blob_sha": "8da7010f9725d9c6725a69cd536098cf0680def1",
-      "public_source_record": true
+      "public_source_record": true,
+      "public_copy_sha256": "e595f6ff49bbd6ea9417ef7779e1bec1774ba2d5b76fb284530234a45a3a9c3d",
+      "public_copy_git_blob_sha": "c255f2531f9e0a4e878a825b512ca556dd775a0d",
+      "public_copy_size_bytes": 447325,
+      "original_git_commit": "a22a35a87c4ae5d2422fcf79db0c486f0dbc0608",
+      "public_copy_status": "NAME_REDACTED"
     },
     {
       "file": "proofs/sources/Public_Independent_Reviewer_Qualification_Standard_v1.0(2).pdf",
@@ -44,5 +49,6 @@
     }
   ],
   "evidence_promotion": false,
-  "private_sources_included": false
+  "private_sources_included": false,
+  "current_copy_note": "Original hashes and byte sizes identify the prior source; name-redacted current copies have separate identities in proofs/PUBLIC-NAME-REDACTION-REGISTER.json."
 }

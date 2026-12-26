@@ -1,6 +1,6 @@
 # RSIF — public scientific and engineering record
 
-Terry Allen Snyder and Samantha Revita · Public exhibition summary · 16 December 2026
+Terry Allen Snyder and [name redacted] · Public exhibition summary · 16 December 2026
 
 ## Scientific identity
 

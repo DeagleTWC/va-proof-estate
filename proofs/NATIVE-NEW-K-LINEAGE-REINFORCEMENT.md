@@ -17,7 +17,7 @@ The custodian's privately held *Veritas Aegis National Cyber Boundary / Critical
 | `veritas_aegis_cyber/reality_kernel.py` | `49ddb8f413db045be617f36c0a6a70c2b5347728` |
 | `veritas_aegis_cyber/thermo_gate.py` | `6879359604324795ef82188b00c8d2be7b71c84e` |
 
-This is **proof of matching bytes**, not proof of author, copying direction, legal provenance, a native V.A. operator, the configured eight-corridor runtime, or a tested protected effect. The archive's `samantha-grade` filename does not independently authenticate authorship. The external repository keeps its own published rights and attribution.
+This is **proof of matching bytes**, not proof of author, copying direction, legal provenance, a native V.A. operator, the configured eight-corridor runtime, or a tested protected effect. The archive's `redacted-name-grade` filename does not independently authenticate authorship. The external repository keeps its own published rights and attribution.
 
 The R19 package openly describes itself as a **visible derivative cybersecurity branch** for one bounded critical-access corridor. Its 23/23 existing tests passed during the controlled local inspection. Separate adversarial inputs showed that the sample interface accepts an unexpected corridor or self-declared standing and can call a malformed EFFECT receipt `VALID` on replay. Those are **interface observations only**, not penetration of a native True-Zero/NEW-K kernel or measurement of an external cyber effect. This original private ZIP is preserved unchanged; its bytes have **not** been placed in this public hub.
 

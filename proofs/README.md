@@ -55,7 +55,7 @@ The DeagleTWC publication is the canonical **public reading and examination loca
 | **Examine a result now** | [VA-AD-001](VA-AD-001/README.md) | Python-only, local synthetic test; before/after mock effect, authority change, receipt hashes, replay and [independent verifier script](VA-AD-001/verify.py) |
 | **Inspect all public standing** | [Machine-readable claim-to-carrier ledger](CLAIM-TO-CARRIER.json) | 17 precisely identified objects, each with status, carrier/absence and bounded scope |
 | **Apply the evidence bar** | [Seven-part examination standard](EXAMINATION-STANDARD.md) | Claim, carrier, conditions, controls, change/replay, route/witness |
-| **Find the original source record** | [Hashed public source estate](SOURCE-ESTATE.md) | Four exact original public PDFs attached with registered byte sizes and SHA-256 digests; searchable transcripts remain separate |
+| **Find the original source record** | [Hashed public source estate](SOURCE-ESTATE.md) | Four historically registered public PDFs available (one name-redacted) with registered byte sizes and SHA-256 digests; searchable transcripts remain separate |
 | **Review pilot evidence correctly** | [Pilot release and custody standard](PILOT-EVIDENCE-RELEASE.md) | January 2026 and other historical pilot evidence intake; publication-permission boundaries |
 
 ## Independent examination without proprietary access
@@ -69,7 +69,7 @@ Nine further originals are available at the [Source Estate](SOURCE-ESTATE.md): f
 
 ## Additional original public-release editions
 
-Five further public-safe, author-attributed PDF originals are now attached under [the public source estate](SOURCE-ESTATE.md): the July 2026 final public scientific record, founding declaration, category packet, reviewer orientation and Snyder–Revita brochure. Their original files, fixed SHA-256 digests, dates and source credits remain unchanged. They are not replacements for the four canonical reviewed/public proof-standard PDFs or evidence of new native execution.
+See the [current name-redaction register](PUBLIC-NAME-REDACTION-REGISTER.json). Five further public-safe PDF source editions are available under [the public source estate](SOURCE-ESTATE.md): the July 2026 final public scientific record, founding declaration, category packet, reviewer orientation and Snyder–[name redacted] brochure. Their original files, fixed SHA-256 digests, dates and source credits remain unchanged. They are not replacements for the four canonical reviewed/public proof-standard PDFs or evidence of new native execution.
 
 ## Primary public text now present
 

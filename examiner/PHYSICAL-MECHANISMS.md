@@ -6,8 +6,8 @@
 
 ## Controlling original-source lineage
 
-- **KCD Unified Mechanism and Application Architecture v2.0** — the corrected, controlling internal mechanism statement, Snyder / Revita; distinguishes the protected-interior/surrounding-relation design inversion from any one apparatus, and separately categorizes candidate field carriers.
-- **KCD-A1 Phase 0B Complete Formalization v1.0** — a bounded electromagnetic apparatus engineering-control record, Snyder / Revita; explicitly leaves numerical freeze, energization, laboratory measurement, qualification, independent witnesses and other hardware release gates open.
+- **KCD Unified Mechanism and Application Architecture v2.0** — the corrected, controlling internal mechanism statement, Snyder / [name redacted]; distinguishes the protected-interior/surrounding-relation design inversion from any one apparatus, and separately categorizes candidate field carriers.
+- **KCD-A1 Phase 0B Complete Formalization v1.0** — a bounded electromagnetic apparatus engineering-control record, Snyder / [name redacted]; explicitly leaves numerical freeze, energization, laboratory measurement, qualification, independent witnesses and other hardware release gates open.
 - **KCD-A1 Preliminary Engineering Blueprint Package (P0, 14 July 2026)** — controlled candidate construction documentation for *one* possible low-energy electromagnetic test face, not the complete KCD architecture and not a certified fabrication release.
 
 These originals are **identified, not reproduced or attached here**. The full private records require their own release approval. A document title is provenance, not proof of a completed physical test.

@@ -95,14 +95,14 @@ def validate(data,atlas,home):
     classifications=Counter(x.get("relationship") for x in sources)
     require(dict(classifications)==EXPECTED_GROUPS,
             "Core, enterprise, domain and adjacent source groups changed")
-    require("Samantha-Revita-Elyria-Systems" in names
+    require("Elyria-Systems-name-redacted" in names
             and "invisible-middle-intelligence-layer" in names,
             "Distinct independently authored/adjacent public sources hidden rather than attributed")
     for entry in sources:
         name=entry.get("name")
         require(isinstance(name,str) and re.fullmatch(r"[A-Za-z0-9_.-]{3,125}",name),
                 "Source name not safe")
-        require(entry.get("url")==EXPECTED_KAMANAKA_BASE+name,
+        require(entry.get("url")==("https://github.com/repositories/1140488549" if name=="Elyria-Systems-name-redacted" else EXPECTED_KAMANAKA_BASE+name),
                 "Public source owner or original URL substituted")
         require(entry.get("publicAtSnapshot") is True
                 and entry.get("originalOwner")=="Kamanaka5502"
@@ -113,7 +113,7 @@ def validate(data,atlas,home):
                 "Kamanaka HEAD description became native proof or original historical freeze")
         require(isinstance(entry.get("description"),str) and len(entry["description"])>5,
                 "Original source description absent")
-    for independent in ("Samantha-Revita-Elyria-Systems",
+    for independent in ("Elyria-Systems-name-redacted",
                         "invisible-middle-intelligence-layer",
                         "creative-ops-ai-specialist-evaluation"):
         row=next((v for v in sources if v["name"]==independent),None)
