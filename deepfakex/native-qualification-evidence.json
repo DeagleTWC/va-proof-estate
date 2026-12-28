@@ -1,0 +1,111 @@
+{
+  "qualification": {
+    "archive_bytes": 115130,
+    "archive_sha256": "0f5501db9404c07e022ef1917a5a888c48b80cf612cf77b3cf1990771193a7a1",
+    "deployment": "NOT AUTHORIZED BY THIS REPORT",
+    "examiner_instruments": {
+      "runs": [
+        {
+          "elapsed_ns": 96814892,
+          "executed_tests": 11,
+          "exit_code": 0,
+          "expected_tests": 11,
+          "name": "verifier",
+          "status": "PASS",
+          "transcript_sha256": "f6bbcee6a473e10f7ebb4391c739f35071bf8a434aa7f54de756b93336f39185"
+        },
+        {
+          "elapsed_ns": 624205869,
+          "executed_tests": 10,
+          "exit_code": 0,
+          "expected_tests": 10,
+          "name": "observer",
+          "status": "PASS",
+          "transcript_sha256": "ca3734b841d5bb70c34e51e68dfba1b2c22e5227224d60485feaa8ced95c8849"
+        },
+        {
+          "elapsed_ns": 3258035540,
+          "executed_tests": 6,
+          "exit_code": 0,
+          "expected_tests": 6,
+          "name": "transport",
+          "status": "PASS",
+          "transcript_sha256": "1d11a02b9b5eb7a8a2662e2565d59e30ddc2981be5718fea4b1c931d42bfebee"
+        },
+        {
+          "elapsed_ns": 215448464,
+          "executed_tests": 6,
+          "exit_code": 0,
+          "expected_tests": 6,
+          "name": "qualification",
+          "status": "PASS",
+          "transcript_sha256": "892572db7d0e9d97e77d8a2eb8ac0ffaec9efa8f56d2ff2cf74007ffd6437edf"
+        }
+      ],
+      "status": "PASS"
+    },
+    "external_independent_reproduction": "NOT ESTABLISHED",
+    "identity_formation": {
+      "executed_cases": 0,
+      "reason": "authenticated native identity-to-effect seam not established",
+      "required_cases": 10,
+      "status": "HOLD"
+    },
+    "machine": "x86_64",
+    "modified_archive_rejection": "PASS",
+    "native_source": {
+      "runs": [
+        {
+          "elapsed_ns": 1839776687,
+          "executed_tests": 71,
+          "exit_code": 0,
+          "expected_tests": 71,
+          "name": "native-1",
+          "source_tree_sha256": "e07872b4c00577927b0caa45b1c2aaf6718f7b4f146eafe4ae6e09b49f161f56",
+          "source_tree_unchanged": true,
+          "status": "PASS",
+          "transcript_sha256": "a71aa315f33fadf47fa6728ed315fced1b9de7b197f3a5c9db1b3d24765d9878"
+        },
+        {
+          "elapsed_ns": 1715150891,
+          "executed_tests": 71,
+          "exit_code": 0,
+          "expected_tests": 71,
+          "name": "native-2",
+          "source_tree_sha256": "e07872b4c00577927b0caa45b1c2aaf6718f7b4f146eafe4ae6e09b49f161f56",
+          "source_tree_unchanged": true,
+          "status": "PASS",
+          "transcript_sha256": "a24fe54af679eeddffd583084f8aabf3cdba51be249083f0e1befc6e9d3a88de"
+        },
+        {
+          "elapsed_ns": 1602502586,
+          "executed_tests": 71,
+          "exit_code": 0,
+          "expected_tests": 71,
+          "name": "native-3",
+          "source_tree_sha256": "e07872b4c00577927b0caa45b1c2aaf6718f7b4f146eafe4ae6e09b49f161f56",
+          "source_tree_unchanged": true,
+          "status": "PASS",
+          "transcript_sha256": "5fa962aeb8666a395a9e9be46cd59e7f6b5e5e4c681ed8a75fccbd310f78b970"
+        }
+      ],
+      "scope": "original finite mathematical carrier suite",
+      "status": "PASS"
+    },
+    "overall": "HOLD",
+    "python": "3.12.16",
+    "receiver_observation": "NOT RUN AGAINST NATIVE IDENTITY CARRIER",
+    "recorded_utc": "2026-12-28T23:53:21.236816+00:00",
+    "schema": "VA-DX-001/native-source-qualification/1"
+  },
+  "qualification_sha256": "5ad375418a2caa499e3141fc43e2661e891cdec9d506497b208f5635415b5a83",
+  "transcripts": {
+    "native-1": "----------------------------------------------------------------------\nRan 71 tests in 1.638s\n\nOK\n",
+    "native-2": "----------------------------------------------------------------------\nRan 71 tests in 1.541s\n\nOK\n",
+    "native-3": "----------------------------------------------------------------------\nRan 71 tests in 1.450s\n\nOK\n",
+    "observer": "test_complete_actual_receiver (__main__.ReceiverTests.test_complete_actual_receiver) ... ok\ntest_duplicate_replay (__main__.ReceiverTests.test_duplicate_replay) ... ok\ntest_malformed (__main__.ReceiverTests.test_malformed) ... ok\ntest_missing_positive (__main__.ReceiverTests.test_missing_positive) ... ok\ntest_refusal_effect (__main__.ReceiverTests.test_refusal_effect) ... ok\ntest_tamper (__main__.ReceiverTests.test_tamper) ... ok\ntest_truncated (__main__.ReceiverTests.test_truncated) ... ok\ntest_unclosed (__main__.ReceiverTests.test_unclosed) ... ok\ntest_wrong_route (__main__.ReceiverTests.test_wrong_route) ... ok\ntest_wrong_target (__main__.ReceiverTests.test_wrong_target) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.523s\n\nOK\n",
+    "qualification": "test_exit_zero_without_expected_count_is_failure (__main__.QualificationTests.test_exit_zero_without_expected_count_is_failure) ... ok\ntest_malformed_suite_count_is_failure (__main__.QualificationTests.test_malformed_suite_count_is_failure) ... ok\ntest_single_byte_change_refused (__main__.QualificationTests.test_single_byte_change_refused) ... ok\ntest_source_tree_detects_mutation (__main__.QualificationTests.test_source_tree_detects_mutation) ... ok\ntest_traversal_and_wrong_root_refused (__main__.QualificationTests.test_traversal_and_wrong_root_refused) ... ok\ntest_unpinned_artifact_refused (__main__.QualificationTests.test_unpinned_artifact_refused) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.034s\n\nOK\n",
+    "transport": "test_actual_transport (__main__.HandoffTests.test_actual_transport) ... ok\ntest_duplicate_actual_transport (__main__.HandoffTests.test_duplicate_actual_transport) ... ok\ntest_incomplete_carrier (__main__.HandoffTests.test_incomplete_carrier) ... ok\ntest_wrong_artifact (__main__.HandoffTests.test_wrong_artifact) ... ok\ntest_wrong_route (__main__.HandoffTests.test_wrong_route) ... ok\ntest_wrong_target (__main__.HandoffTests.test_wrong_target) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 3.161s\n\nOK\n",
+    "verifier": "test_changed_oracle (__main__.Tests.test_changed_oracle) ... ok\ntest_changed_receipt (__main__.Tests.test_changed_receipt) ... ok\ntest_consistent (__main__.Tests.test_consistent) ... ok\ntest_duplicate (__main__.Tests.test_duplicate) ... ok\ntest_missing_case (__main__.Tests.test_missing_case) ... ok\ntest_missing_route (__main__.Tests.test_missing_route) ... ok\ntest_refusal_with_effect (__main__.Tests.test_refusal_with_effect) ... ok\ntest_replay_effect (__main__.Tests.test_replay_effect) ... ok\ntest_same_origin (__main__.Tests.test_same_origin) ... ok\ntest_wrong_build (__main__.Tests.test_wrong_build) ... ok\ntest_wrong_target (__main__.Tests.test_wrong_target) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.009s\n\nOK\n"
+  }
+}
