@@ -1,0 +1,15 @@
+test_complete_actual_receiver (__main__.ReceiverTests.test_complete_actual_receiver) ... ok
+test_duplicate_replay (__main__.ReceiverTests.test_duplicate_replay) ... ok
+test_malformed (__main__.ReceiverTests.test_malformed) ... ok
+test_missing_positive (__main__.ReceiverTests.test_missing_positive) ... ok
+test_refusal_effect (__main__.ReceiverTests.test_refusal_effect) ... ok
+test_tamper (__main__.ReceiverTests.test_tamper) ... ok
+test_truncated (__main__.ReceiverTests.test_truncated) ... ok
+test_unclosed (__main__.ReceiverTests.test_unclosed) ... ok
+test_wrong_route (__main__.ReceiverTests.test_wrong_route) ... ok
+test_wrong_target (__main__.ReceiverTests.test_wrong_target) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.589s
+
+OK
