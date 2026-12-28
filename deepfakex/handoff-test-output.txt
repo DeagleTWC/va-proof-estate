@@ -1,0 +1,11 @@
+test_actual_transport (__main__.HandoffTests.test_actual_transport) ... ok
+test_duplicate_actual_transport (__main__.HandoffTests.test_duplicate_actual_transport) ... ok
+test_incomplete_carrier (__main__.HandoffTests.test_incomplete_carrier) ... ok
+test_wrong_artifact (__main__.HandoffTests.test_wrong_artifact) ... ok
+test_wrong_route (__main__.HandoffTests.test_wrong_route) ... ok
+test_wrong_target (__main__.HandoffTests.test_wrong_target) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.126s
+
+OK
