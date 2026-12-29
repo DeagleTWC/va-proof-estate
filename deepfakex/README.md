@@ -9,6 +9,10 @@ Public benchmark for digital identity protection. An apparent identity, even one
 [Open the public HTML exhibit](https://deagletwc.github.io/va-proof-estate/deepfakex/).
 
 
+## Expanded independent Stage Two examination
+
+[Open the supplemental examiner contract](STAGE-TWO-INDEPENDENT.md): 13 randomized synthetic controls with separate signed runtime and destination evidence, 12/12 local verifier tests passed. This is an additional qualification instrument; expanded native results are pending. The fixed-suite history below is unchanged.
+
 ## Remote examiner — deployment handoff
 
 [Download/run the remote harness and read the verification instructions](REMOTE-EXAMINATION.md). The fresh-nonce native interface has passed local integration testing; Windows hosting and a verified public HTTPS origin are pending. The private implementation is not distributed. [Local v2 receipt](remote-interface-local-receipt.json).

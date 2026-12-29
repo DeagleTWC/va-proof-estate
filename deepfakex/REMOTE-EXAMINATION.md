@@ -16,6 +16,10 @@ python deepfakex/remote_examiner.py --verify my-receipt.json --nonce YOUR-PRINTE
 
 A 429 means busy; wait at least 60 seconds and retry with a fresh nonce. HOLD or other failure is not a pass. There is no arbitrary payload support: only a fresh 64-character lowercase hex nonce is accepted. No real media, identity recognition, external destinations or production effects.
 
+## Expanded independent qualification (29 December)
+
+The [supplemental examiner contract](STAGE-TWO-INDEPENDENT.md) adds randomized controls and separately authenticated evidence for the next authorized native qualification. It is not yet connected to this fixed-nonce interface.
+
 ## Local v2 transport evidence
 [Locally captured public receipt](remote-interface-local-receipt.json): 10/10 fixed controls, 3 authorized mock effects, 0 refused mock effects, 10 host-reported native replays. Five HTTP negative controls rejected duplicate nonce, cooldown violation, additional fields, traversal nonce and private artifact path. Tested through loopback using the recovered frozen native executable on Linux. Not a result obtained from Dan's server.
 

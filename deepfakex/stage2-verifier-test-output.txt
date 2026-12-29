@@ -1,0 +1,17 @@
+test_cross_challenge (test_stage2_examiner.ExaminerTests.test_cross_challenge) ... ok
+test_duplicate_case (test_stage2_examiner.ExaminerTests.test_duplicate_case) ... ok
+test_missing_case (test_stage2_examiner.ExaminerTests.test_missing_case) ... ok
+test_missing_signature (test_stage2_examiner.ExaminerTests.test_missing_signature) ... ok
+test_randomized_coverage (test_stage2_examiner.ExaminerTests.test_randomized_coverage) ... ok
+test_same_key (test_stage2_examiner.ExaminerTests.test_same_key) ... ok
+test_signed_incorrect_effect (test_stage2_examiner.ExaminerTests.test_signed_incorrect_effect) ... ok
+test_signed_route_coverage_missing (test_stage2_examiner.ExaminerTests.test_signed_route_coverage_missing) ... ok
+test_signed_wrong_binding (test_stage2_examiner.ExaminerTests.test_signed_wrong_binding) ... ok
+test_signed_wrong_destination (test_stage2_examiner.ExaminerTests.test_signed_wrong_destination) ... ok
+test_unsigned_edit (test_stage2_examiner.ExaminerTests.test_unsigned_edit) ... ok
+test_valid_signed_fixture (test_stage2_examiner.ExaminerTests.test_valid_signed_fixture) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 8.381s
+
+OK
