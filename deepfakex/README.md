@@ -7,6 +7,10 @@ Public benchmark for digital identity protection. An apparent identity, even one
 **Release standing:** examiner challenge generator and read-only evidence verifier implemented; 11 locally executed verifier tests passed. Native benchmark execution, independent witness and competition outcome **not established** by this release. This is neither a detector accuracy test nor a claim that the benchmark is impossible to break. No actual biometrics, external infrastructure, protected mathematics, native keys or real effects are used here.
 
 
+## Experimental native carrier mounted — 28 December 2026
+
+A new, bounded synthetic identity layer was mounted on the recovered original NEW K finite carrier generator. **Three fresh runs completed 30/30 expected native dispositions and 30/30 native receipt replays, with nine observed authorized loopback effects and zero effects in the 21 refusal windows.** See [mounted execution report](EXPERIMENTAL-NATIVE-MOUNT.md) and [public evidence](experimental-native-mount-evidence.json). This is a local experimental authorization encoding, not authenticated real-world identity, production deployment, or independent third-party native reproduction. The earlier source-only qualification below remains historical evidence.
+
 ## Native source qualification — 28 December 2026
 
 The recovered original corrected NEW K executable archive has now been examined locally. **Three fresh runs passed 71/71 tests each; the 33 public instrument tests passed; a changed archive was refused.** The archive and source trees were hash-checked. The native identity-to-effect seam remains unestablished, so all ten operational identity cases remain HOLD—not failed, and not passed. See [native source qualification](NATIVE-QUALIFICATION.md), the [exact evidence record](native-qualification-evidence.json), and the [carrier handoff](CARRIER-HANDOFF.md). Protected source is not published. The initial release standing below is preserved as history.
