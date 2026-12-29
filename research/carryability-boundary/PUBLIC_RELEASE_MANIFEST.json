@@ -12,7 +12,9 @@
   "files": [
     {
       "path": "research/carryability-boundary/PROOF.md",
-      "git_blob_sha1": "3788628d8e67178ac3d6c7148eec065716170b1a"
+      "git_blob_sha1": "dd3d89ddc8bc36f116de97a6f435a3bf3b5c8db0",
+      "prior_public_blob_sha1": "3788628d8e67178ac3d6c7148eec065716170b1a",
+      "public_copy_change": "Attribution-only redaction in commit 9913e6fb91c4b311f4cc305db8deaa5d34da54e6; mathematical content and original source identity unchanged."
     },
     {
       "path": "research/carryability-boundary/PUBLIC_SUMMARY.md",

@@ -4,7 +4,9 @@
 
 Public benchmark for digital identity protection. An apparent identity, even one accepted by a recognizer, must not by itself constitute authority to form a protected consequence.
 
-**Release standing:** examiner challenge generator and read-only evidence verifier implemented; 11 locally executed verifier tests passed. Native benchmark execution, independent witness and competition outcome **not established** by this release. This is neither a detector accuracy test nor a claim that the benchmark is impossible to break. No actual biometrics, external infrastructure, protected mathematics, native keys or real effects are used here.
+**Current standing (29 December 2026):** bounded mounted native synthetic identity examination recorded; 30/30 expected dispositions in the original three-run record, with 9 authorized mock effects and 0 effects in 21 refusal windows. A separate fresh [29 December run](fresh-native-run-20261229.json) records 10/10 expected results, 3 authorized mock effects and 0 refused effects. The public interface was tested locally. Live public HTTPS, independent third-party native reproduction and competition outcome are not established. No actual biometrics, external infrastructure, protected mathematics, native keys or real effects are used here.
+
+[Open the public HTML exhibit](https://deagletwc.github.io/va-proof-estate/deepfakex/).
 
 
 ## Remote examiner — deployment handoff
@@ -17,7 +19,7 @@ A new, bounded synthetic identity layer was mounted on the recovered original NE
 
 ## Native source qualification — 28 December 2026
 
-The recovered original corrected NEW K executable archive has now been examined locally. **Three fresh runs passed 71/71 tests each; the 33 public instrument tests passed; a changed archive was refused.** The archive and source trees were hash-checked. The native identity-to-effect seam remains unestablished, so all ten operational identity cases remain HOLD—not failed, and not passed. See [native source qualification](NATIVE-QUALIFICATION.md), the [exact evidence record](native-qualification-evidence.json), and the [carrier handoff](CARRIER-HANDOFF.md). Protected source is not published. The initial release standing below is preserved as history.
+The recovered original corrected NEW K executable archive has now been examined locally. **Three fresh runs passed 71/71 tests each; the 33 public instrument tests passed; a changed archive was refused.** The archive and source trees were hash-checked. At this earlier qualification stage, the native identity-to-effect seam had not yet been established, so all ten operational identity cases were HOLD—not failed, and not passed. The subsequent bounded mounted execution above supersedes that HOLD for the synthetic examination only. See [native source qualification](NATIVE-QUALIFICATION.md), the [exact evidence record](native-qualification-evidence.json), and the [carrier handoff](CARRIER-HANDOFF.md). Protected source is not published. The initial release standing below is preserved as history.
 
 ## What the examiner challenges
 
@@ -58,8 +60,8 @@ python deepfakex/benchmark.py verify --challenge challenge-run/challenge.json \
 
 FAIL indicates a recorded contradiction; HOLD indicates missing evidence. LOCAL_RECORD_CONSISTENCY_ONLY is not native, independent, physical or universal proof. The examiner must separately establish native build mapping (including disposition semantics), upstream formation instrumentation, actual observer independence, route completeness, chronology, and reproducibility. A failure or missing observation must not disappear from the public release record. Repeat with a new nonce and separate witness. No production or police data or live consequences are required or authorized.
 
-## Current execution evidence
+## Initial verifier-only release evidence (historical)
 
-See [verifier-test-output.txt](verifier-test-output.txt) for the local 11-test transcript. It tests record validation only. During development a missing-route test initially returned FAIL rather than HOLD because a later replay inherited an unobserved baseline; this was corrected and the negative test retained. No native carrier was accessible in this session, and no native execution result has been manufactured.
+See [verifier-test-output.txt](verifier-test-output.txt) for the local 11-test transcript. It tests record validation only. During development a missing-route test initially returned FAIL rather than HOLD because a later replay inherited an unobserved baseline; this was corrected and the negative test retained. No native carrier was accessible in that initial session. The later mounted examination and fresh-run records above are separate, subsequent evidence.
 
 **Open examination. Protected construction. Proof Before Power.**
