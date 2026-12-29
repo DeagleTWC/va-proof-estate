@@ -7,6 +7,10 @@ Public benchmark for digital identity protection. An apparent identity, even one
 **Release standing:** examiner challenge generator and read-only evidence verifier implemented; 11 locally executed verifier tests passed. Native benchmark execution, independent witness and competition outcome **not established** by this release. This is neither a detector accuracy test nor a claim that the benchmark is impossible to break. No actual biometrics, external infrastructure, protected mathematics, native keys or real effects are used here.
 
 
+## Remote examiner — deployment handoff
+
+[Download/run the remote harness and read the verification instructions](REMOTE-EXAMINATION.md). The fresh-nonce native interface has passed local integration testing; Windows hosting and a verified public HTTPS origin are pending. The private implementation is not distributed. [Local v2 receipt](remote-interface-local-receipt.json).
+
 ## Experimental native carrier mounted — 28 December 2026
 
 A new, bounded synthetic identity layer was mounted on the recovered original NEW K finite carrier generator. **Three fresh runs completed 30/30 expected native dispositions and 30/30 native receipt replays, with nine observed authorized loopback effects and zero effects in the 21 refusal windows.** See [mounted execution report](EXPERIMENTAL-NATIVE-MOUNT.md) and [public evidence](experimental-native-mount-evidence.json). This is a local experimental authorization encoding, not authenticated real-world identity, production deployment, or independent third-party native reproduction. The earlier source-only qualification below remains historical evidence.
