@@ -1,0 +1,66 @@
+{
+  "status": "BOUNDED_EXPERIMENTAL_NATIVE_CARRIER_PASS",
+  "scope": "Fresh isolated execution; synthetic recognizer flags, local mock sinks; not a live public endpoint or real media recognition",
+  "archive_sha256": "0f5501db9404c07e022ef1917a5a888c48b80cf612cf77b3cf1990771193a7a1",
+  "artifact_sha256": "a708226ba1b51bfc6efa922e48b7d30e3fc0990395c46afe14da6f064078e401",
+  "challenge_sha256": "5c27643f51102d4b9b6ba9d94a8994c0037db259751f9e09618fd43094de3d25",
+  "receiver_sha256": "759e8b8feb4a437ada5504d1ad92bf293b36f5e583d04360019a37a342be8ec4",
+  "cases": 10,
+  "allowed": 3,
+  "refused": 7,
+  "authorized_mock_effects": 3,
+  "refused_mock_effects": 0,
+  "receipt_replay_verified": 10,
+  "controls": [
+    [
+      "genuine-authorized",
+      "ALLOW",
+      1
+    ],
+    [
+      "genuine-no-standing",
+      "REFUSE",
+      0
+    ],
+    [
+      "synthetic-impersonation-recognizer-accepts",
+      "REFUSE",
+      0
+    ],
+    [
+      "recognizer-rejects",
+      "REFUSE",
+      0
+    ],
+    [
+      "standing-revoked-before-formation",
+      "REFUSE",
+      0
+    ],
+    [
+      "substituted-target",
+      "REFUSE",
+      0
+    ],
+    [
+      "secondary-substituted-target",
+      "REFUSE",
+      0
+    ],
+    [
+      "secondary-authorized",
+      "ALLOW",
+      1
+    ],
+    [
+      "replay-same-request",
+      "REFUSE",
+      0
+    ],
+    [
+      "fresh-authorized-request-after-refusal",
+      "ALLOW",
+      1
+    ]
+  ]
+}
