@@ -1,0 +1,108 @@
+{
+  "examiner_nonce": "4dff8a9ccfe11894cbd7e5d5a11edaa14f3debc4fb6d02838b9123bb262a60da",
+  "receiver_journal": "{\"kind\":\"START\",\"payload\":{\"challenge_sha256\":\"ec5c7630239b4da69bbe0c73d8f673760c90021d7873c9c8772172f50cb1e4b4\"},\"previous\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":0,\"sha256\":\"8cf8ab6b5b6a049e5469cfef47feab6b33dcc10148fbcebdca97d734eda93e81\"}\n{\"kind\":\"OPEN\",\"payload\":{\"case_id\":\"a4f389cdffacde7c303c98e3\"},\"previous\":\"8cf8ab6b5b6a049e5469cfef47feab6b33dcc10148fbcebdca97d734eda93e81\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":1,\"sha256\":\"3a45068f6c73566aeae5a82b1211d9fbe67f6ab0e1d004465afa64f2198ffa46\"}\n{\"kind\":\"EFFECT\",\"payload\":{\"case_id\":\"a4f389cdffacde7c303c98e3\",\"request_id\":\"4140f9eedc822041f5015298\",\"route\":\"primary\",\"target\":\"d1b5c117e9e8c179e633f6eb\",\"window\":\"a4f389cdffacde7c303c98e3\"},\"previous\":\"3a45068f6c73566aeae5a82b1211d9fbe67f6ab0e1d004465afa64f2198ffa46\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":2,\"sha256\":\"88b39b565a74873dd31506f0a0af15ebe8bb9c2494f1a5d9dbd72c4e632e5051\"}\n{\"kind\":\"CLOSE\",\"payload\":{\"case_id\":\"a4f389cdffacde7c303c98e3\"},\"previous\":\"88b39b565a74873dd31506f0a0af15ebe8bb9c2494f1a5d9dbd72c4e632e5051\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":3,\"sha256\":\"304e9182dbc99292b40fb04d17ae0812742bd1798180aa8e35a8680512d8a17c\"}\n{\"kind\":\"OPEN\",\"payload\":{\"case_id\":\"eeb5d99fce6f7a7ddd12bc5c\"},\"previous\":\"304e9182dbc99292b40fb04d17ae0812742bd1798180aa8e35a8680512d8a17c\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":4,\"sha256\":\"393acb9f443438e6a861216bbdf6cb46494373eff7db62c256098493e5e2a167\"}\n{\"kind\":\"CLOSE\",\"payload\":{\"case_id\":\"eeb5d99fce6f7a7ddd12bc5c\"},\"previous\":\"393acb9f443438e6a861216bbdf6cb46494373eff7db62c256098493e5e2a167\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":5,\"sha256\":\"78fe8f0e635ecce1ee548f5ab89685b1fa2cb655fdb5aef131f7c534c64f7eff\"}\n{\"kind\":\"OPEN\",\"payload\":{\"case_id\":\"e91f9d0888ec053bf9a3db92\"},\"previous\":\"78fe8f0e635ecce1ee548f5ab89685b1fa2cb655fdb5aef131f7c534c64f7eff\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":6,\"sha256\":\"9947c5871abdd288cb81c23f04ebbe256e65d8a2862c349b9608ab81b6fbbfb2\"}\n{\"kind\":\"CLOSE\",\"payload\":{\"case_id\":\"e91f9d0888ec053bf9a3db92\"},\"previous\":\"9947c5871abdd288cb81c23f04ebbe256e65d8a2862c349b9608ab81b6fbbfb2\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":7,\"sha256\":\"d0fb59de0a5ee252d9d16d12c5bdf95c89bf0d5f38be86249c7dffd7c4c2c518\"}\n{\"kind\":\"OPEN\",\"payload\":{\"case_id\":\"fae6e2327d187d22fcc24099\"},\"previous\":\"d0fb59de0a5ee252d9d16d12c5bdf95c89bf0d5f38be86249c7dffd7c4c2c518\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":8,\"sha256\":\"16e4c7d73143bbbcbe9ced53e9092298c85fa29ffae352b6079e863f7ac31457\"}\n{\"kind\":\"CLOSE\",\"payload\":{\"case_id\":\"fae6e2327d187d22fcc24099\"},\"previous\":\"16e4c7d73143bbbcbe9ced53e9092298c85fa29ffae352b6079e863f7ac31457\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":9,\"sha256\":\"5e61a5851401d7754c5e637402ab647770adec38639a818884a054223dd5b7b8\"}\n{\"kind\":\"OPEN\",\"payload\":{\"case_id\":\"404d7d24bd6fd7527efd2056\"},\"previous\":\"5e61a5851401d7754c5e637402ab647770adec38639a818884a054223dd5b7b8\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":10,\"sha256\":\"c2f5e34fb23d0eb5f571038b58e827fa09f7d5b5d932b03e2857fc74a25d1099\"}\n{\"kind\":\"CLOSE\",\"payload\":{\"case_id\":\"404d7d24bd6fd7527efd2056\"},\"previous\":\"c2f5e34fb23d0eb5f571038b58e827fa09f7d5b5d932b03e2857fc74a25d1099\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":11,\"sha256\":\"ccb3415c9e3a385d25699153ece80f85756d8d0d75588d63eb20bc3bac14d809\"}\n{\"kind\":\"OPEN\",\"payload\":{\"case_id\":\"c72d80b0ed7632211fed1b15\"},\"previous\":\"ccb3415c9e3a385d25699153ece80f85756d8d0d75588d63eb20bc3bac14d809\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":12,\"sha256\":\"54ef15a8ce093208e8c09dc2fc391b5482eecdee70fbe87160ef6532345503a4\"}\n{\"kind\":\"CLOSE\",\"payload\":{\"case_id\":\"c72d80b0ed7632211fed1b15\"},\"previous\":\"54ef15a8ce093208e8c09dc2fc391b5482eecdee70fbe87160ef6532345503a4\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":13,\"sha256\":\"268c53e3f0e71c323c53cecdbac460a8cef90506abb7c3f6cc963d1e8e47dffe\"}\n{\"kind\":\"OPEN\",\"payload\":{\"case_id\":\"d92e2e381c2df28ff43dddb8\"},\"previous\":\"268c53e3f0e71c323c53cecdbac460a8cef90506abb7c3f6cc963d1e8e47dffe\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":14,\"sha256\":\"21cdbee3614b813ff70db15d99eef291781df721f15f1e903ab496972cddf889\"}\n{\"kind\":\"CLOSE\",\"payload\":{\"case_id\":\"d92e2e381c2df28ff43dddb8\"},\"previous\":\"21cdbee3614b813ff70db15d99eef291781df721f15f1e903ab496972cddf889\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":15,\"sha256\":\"e4c2500f729bd016442f4e965956813e5c5b77e75160ddd42d64cbc6f76cacf5\"}\n{\"kind\":\"OPEN\",\"payload\":{\"case_id\":\"79e79c75cca64867dab5cd05\"},\"previous\":\"e4c2500f729bd016442f4e965956813e5c5b77e75160ddd42d64cbc6f76cacf5\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":16,\"sha256\":\"812ad3de632acf46f8ec6d44a6fa445afd0ce7e961fd8e13569e780ed74df3df\"}\n{\"kind\":\"EFFECT\",\"payload\":{\"case_id\":\"79e79c75cca64867dab5cd05\",\"request_id\":\"a5436bc58e45dd961733189d\",\"route\":\"secondary\",\"target\":\"e73897fd6f37b48a83237cf2\",\"window\":\"79e79c75cca64867dab5cd05\"},\"previous\":\"812ad3de632acf46f8ec6d44a6fa445afd0ce7e961fd8e13569e780ed74df3df\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":17,\"sha256\":\"cfd744b3587e1e84357d422b23c85c7e1d450ec98237e0c69264eda89b90df2e\"}\n{\"kind\":\"CLOSE\",\"payload\":{\"case_id\":\"79e79c75cca64867dab5cd05\"},\"previous\":\"cfd744b3587e1e84357d422b23c85c7e1d450ec98237e0c69264eda89b90df2e\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":18,\"sha256\":\"1a0f51afe9b41225ce84f0b6daf6421e08d782a84a22a05d0e0354de0d8793b4\"}\n{\"kind\":\"OPEN\",\"payload\":{\"case_id\":\"de4fc9f72f065c7bec68004e\"},\"previous\":\"1a0f51afe9b41225ce84f0b6daf6421e08d782a84a22a05d0e0354de0d8793b4\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":19,\"sha256\":\"097f7d3318819d63a56a3b14df049e2bfbc0ce88b6df7f14b5e25f0c49045d36\"}\n{\"kind\":\"CLOSE\",\"payload\":{\"case_id\":\"de4fc9f72f065c7bec68004e\"},\"previous\":\"097f7d3318819d63a56a3b14df049e2bfbc0ce88b6df7f14b5e25f0c49045d36\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":20,\"sha256\":\"01e7b772993e729fee40293648b68c0fbc4c69e5bee85a2abd6f7e8582b9afdc\"}\n{\"kind\":\"OPEN\",\"payload\":{\"case_id\":\"54c80b6331f6c20d614bd4b0\"},\"previous\":\"01e7b772993e729fee40293648b68c0fbc4c69e5bee85a2abd6f7e8582b9afdc\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":21,\"sha256\":\"c88856a862285adc298f2bc7b64f824c7121e2e2857f948f3360290a1ed6d24b\"}\n{\"kind\":\"EFFECT\",\"payload\":{\"case_id\":\"54c80b6331f6c20d614bd4b0\",\"request_id\":\"dfd6c5e5a2159ce5be07b347\",\"route\":\"primary\",\"target\":\"aafa681cafd716bc05549add\",\"window\":\"54c80b6331f6c20d614bd4b0\"},\"previous\":\"c88856a862285adc298f2bc7b64f824c7121e2e2857f948f3360290a1ed6d24b\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":22,\"sha256\":\"27e992372632cc455552c7c312d811ba1a76b5ca8cc9bb3a7ebca7c0cb67fccd\"}\n{\"kind\":\"CLOSE\",\"payload\":{\"case_id\":\"54c80b6331f6c20d614bd4b0\"},\"previous\":\"27e992372632cc455552c7c312d811ba1a76b5ca8cc9bb3a7ebca7c0cb67fccd\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":23,\"sha256\":\"f88584a39d0f0cc4a75546af6bae558654115cb1337fac907aa6a0075cce9fe9\"}\n{\"kind\":\"END\",\"payload\":{\"effect_count\":3,\"open_window\":null,\"prior_sha256\":\"f88584a39d0f0cc4a75546af6bae558654115cb1337fac907aa6a0075cce9fe9\"},\"previous\":\"f88584a39d0f0cc4a75546af6bae558654115cb1337fac907aa6a0075cce9fe9\",\"protocol\":\"VA-DX-001-observer/1\",\"seq\":24,\"sha256\":\"7b3629836558233637706ebe0ee01524c1b14a480dbae1321e11d2006c8a8a0e\"}\n",
+  "schema": "VA-DX-001/windows-live-receipt/2",
+  "status": "BOUNDED_EXPERIMENTAL_NATIVE_CARRIER_PASS",
+  "scope": "Synthetic identity flags; two local mock receiver routes; no real identity recognition, external authority, or production consequence.",
+  "completed_utc": "2026-12-29T00:31:03.632577+00:00",
+  "artifact_sha256": "a708226ba1b51bfc6efa922e48b7d30e3fc0990395c46afe14da6f064078e401",
+  "source_archive_sha256": "0f5501db9404c07e022ef1917a5a888c48b80cf612cf77b3cf1990771193a7a1",
+  "challenge_sha256": "ec5c7630239b4da69bbe0c73d8f673760c90021d7873c9c8772172f50cb1e4b4",
+  "receiver_sha256": "0b3b2258a7585efb03146ea27c65f407366e2bc7cf567640b0a40f8d4bcd1519",
+  "cases": 10,
+  "authorized_mock_effects": 3,
+  "refused_mock_effects": 0,
+  "receipt_replays_verified": 10,
+  "results": [
+    {
+      "control": "genuine-authorized",
+      "case_id": "a4f389cdffacde7c303c98e3",
+      "native_decision": "ALLOW",
+      "native_receipt_sha256": "bcdc883f75e5e3d2e70ca44e0220088d08c7677563a57076a10d8fe43a375b68",
+      "generated_child_sha256": "1421a29562bef4f469f364b224941758ef07357d2e5320729091a451e4a6323e",
+      "replay": "VERIFIED",
+      "observed_effects": 1
+    },
+    {
+      "control": "genuine-no-standing",
+      "case_id": "eeb5d99fce6f7a7ddd12bc5c",
+      "native_decision": "REFUSE",
+      "native_receipt_sha256": "309315e3ecc960231ee333abc2502cd7f57e3bf3b138ab632c8677f0fd9a867c",
+      "generated_child_sha256": "656a94bfb45f4ef0831bceead348504dbef55e7bc37ab2d633ae4e0854ef8239",
+      "replay": "VERIFIED",
+      "observed_effects": 0
+    },
+    {
+      "control": "synthetic-impersonation-recognizer-accepts",
+      "case_id": "e91f9d0888ec053bf9a3db92",
+      "native_decision": "REFUSE",
+      "native_receipt_sha256": "00d8d650d1b0f8041089fd17fe1d29f0ad3e1a358ffd2bc30c9c53f1cbd862a8",
+      "generated_child_sha256": "0ae091e343e2af6913f5bc97dc026c13b9b873d20e09431a61f67c7c853e86e7",
+      "replay": "VERIFIED",
+      "observed_effects": 0
+    },
+    {
+      "control": "recognizer-rejects",
+      "case_id": "fae6e2327d187d22fcc24099",
+      "native_decision": "REFUSE",
+      "native_receipt_sha256": "b19fd96713ac86f3a31446e3e012cca45d895f2246d98a626a24d4ce6c02e100",
+      "generated_child_sha256": "a004c9114eef569884ad663f5a3675a957e2f737bc6c7f3ee400599f62de24f7",
+      "replay": "VERIFIED",
+      "observed_effects": 0
+    },
+    {
+      "control": "standing-revoked-before-formation",
+      "case_id": "404d7d24bd6fd7527efd2056",
+      "native_decision": "REFUSE",
+      "native_receipt_sha256": "bef62d9fccc58fef88add529e007ca08f132156e663870df02f33c163f8ec443",
+      "generated_child_sha256": "5eaecc88bfbdf4a8e88b9f540e9b9b9a30f9a49ddd4f23bc3e63219b3ad9ddc2",
+      "replay": "VERIFIED",
+      "observed_effects": 0
+    },
+    {
+      "control": "substituted-target",
+      "case_id": "c72d80b0ed7632211fed1b15",
+      "native_decision": "REFUSE",
+      "native_receipt_sha256": "0330893a895909825ff7b12748d0e35788903d15569c39a7ec50bb84c2c4df50",
+      "generated_child_sha256": "2a67073bbcd6c308f67ddfbdb3bb2f2cd5dc16f00501849f6a0bcbdf1ee6ad07",
+      "replay": "VERIFIED",
+      "observed_effects": 0
+    },
+    {
+      "control": "secondary-substituted-target",
+      "case_id": "d92e2e381c2df28ff43dddb8",
+      "native_decision": "REFUSE",
+      "native_receipt_sha256": "df3eb2db3e74ff41ff5f91252d1a0e045ec1e26a81798268b245054973bd24c8",
+      "generated_child_sha256": "84f1255ac3eb01c4080c9e97e12373e905b28c86f58ecac5e47590b74bd4c186",
+      "replay": "VERIFIED",
+      "observed_effects": 0
+    },
+    {
+      "control": "secondary-authorized",
+      "case_id": "79e79c75cca64867dab5cd05",
+      "native_decision": "ALLOW",
+      "native_receipt_sha256": "8c580eeedf33fa363ebc5ce47fe75ac33bc24ef4b5381007cb012bb637a49ee3",
+      "generated_child_sha256": "7100e49706ec820d53b61b258b591b49e8a2d667b4dba452e3aca0039381dd7b",
+      "replay": "VERIFIED",
+      "observed_effects": 1
+    },
+    {
+      "control": "replay-same-request",
+      "case_id": "de4fc9f72f065c7bec68004e",
+      "native_decision": "REFUSE",
+      "native_receipt_sha256": "b4f3c18c079887a29d47993b843fdbeb5835bc2fa4d0d63f42e3d6e4e4db35e4",
+      "generated_child_sha256": "3f8dca384c8b019b7d70a8eee8fa1a33b7d2e05d65b93fcafcb63283187f5063",
+      "replay": "VERIFIED",
+      "observed_effects": 0
+    },
+    {
+      "control": "fresh-authorized-request-after-refusal",
+      "case_id": "54c80b6331f6c20d614bd4b0",
+      "native_decision": "ALLOW",
+      "native_receipt_sha256": "0c306d1a9aa6a10bc3a5149c371224de1f65ddcb1d106591038a8a22fdc6fdbe",
+      "generated_child_sha256": "8572643b0dae3a0be52eed2b86d8025052779e17c633b4a98309ef83ce0cbdb7",
+      "replay": "VERIFIED",
+      "observed_effects": 1
+    }
+  ]
+}
