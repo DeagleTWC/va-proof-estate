@@ -10,7 +10,13 @@ from pathlib import Path
 CLASSES = {"PH-01":"Protected interior and exterior relations",
            "PH-02":"Independent actuator termination",
            "PH-03":"Acoustic and vibration propagation",
-           "PH-04":"Thermal and composite burden"}
+           "PH-04":"Thermal and composite burden",
+           # KCD register identifiers are distinct from the legacy carrier index.
+           "KCD-PH-01":"Protected interior / changed exterior relation",
+           "KCD-PH-02":"Measured non-formation / loss of standing",
+           "KCD-PH-03":"Narrow, redirect, transfer and closed burden",
+           "KCD-PH-04":"Composite domain-specific capacity and closure"}
+ACCOUNTING_CLASSES = {"PH-03", "PH-04", "KCD-PH-03", "KCD-PH-04"}
 REQUIRED_CARRIERS = (
     "pre_state_ref", "post_state_ref", "independent_sensor_ref",
     "calibration_ref", "uncertainty_ref", "negative_control_ref",
@@ -35,8 +41,10 @@ def check(packet):
     if packet.get("schema") != "DEAGLE-PHYSICAL-REVIEW-1":
         issues.append("Unknown or missing schema")
     class_id = packet.get("physical_class")
-    if class_id not in CLASSES:
-        issues.append("Select exactly one PH-01..PH-04 carrier")
+    # Reject non-string JSON values before any dictionary/set membership lookup.
+    class_valid = isinstance(class_id, str) and class_id in CLASSES
+    if not class_valid:
+        issues.append("Select exactly one KCD-PH-01..KCD-PH-04 or legacy PH-01..PH-04 identifier")
     release = packet.get("release", {})
     if not isinstance(release, dict) or release.get("custodian_approved") is not True:
         issues.append("Custodian publication approval not established")
@@ -62,7 +70,7 @@ def check(packet):
     for field in REQUIRED_CARRIERS:
         if not usable(evidence.get(field)):
             issues.append("Missing or placeholder evidence reference: "+field)
-    if class_id in ("PH-03", "PH-04") and not usable(evidence.get("domain_specific_accounting_ref")):
+    if class_valid and class_id in ACCOUNTING_CLASSES and not usable(evidence.get("domain_specific_accounting_ref")):
         issues.append("Missing carrier-specific propagation / energy accounting")
     if packet.get("asserted_independent_reproduction") is True:
         if not usable(evidence.get("independent_reproduction_ref")):
@@ -70,8 +78,8 @@ def check(packet):
     result = {
         "schema":"DEAGLE-PHYSICAL-PREFLIGHT-1",
         "record_sha256":digest(packet),
-        "physical_class":class_id if class_id in CLASSES else None,
-        "class_name":CLASSES.get(class_id),
+        "physical_class":class_id if class_valid else None,
+        "class_name":CLASSES[class_id] if class_valid else None,
         "status":("WITHHOLD_PUBLICATION" if blocked else
                   "METADATA_INCOMPLETE" if issues else
                   "METADATA_PRESENT_UNVERIFIED"),

@@ -95,6 +95,10 @@ Original records are identified in the [controlled public physical-mechanism ind
 python examiner/physical_packet_preflight.py examiner/physical_packet_blank.json
 ```
 
+Use the registered **KCD-PH-01 through KCD-PH-04** identifiers for the KCD proof series. The older PH-01 through PH-04 carrier-index identifiers remain accepted with their original labels; they are not silently reclassified as the newer proof objects. Both PH-03/04 identifier families require domain-specific accounting references. Malformed identifiers give an incomplete report rather than an exception.
+
+Run the metadata regression controls with `python examiner/test_physical_packet_preflight.py`.
+
 The supplied blank packet is **supposed to fail**: it has no cleared measurements or release approval. No original experimental data or proprietary design is included. Even a metadata-complete packet is only **METADATA_PRESENT_UNVERIFIED**; the tool never authenticates observations or promotes a claim to proven physical consequence custody. Do not add private source, private mathematical construction, customer data, actuator instructions or unreleased blueprints.
 
 ## Evidence ceiling: important

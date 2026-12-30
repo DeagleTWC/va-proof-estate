@@ -71,6 +71,8 @@ jobs:
             exit 1
           fi
           python -c 'import json; x=json.load(open("/tmp/physical-preflight.json")); assert x["status"]=="WITHHOLD_PUBLICATION"; assert not x["physical_outcome_verified"]; assert len(x["issues"])>5'
+      - name: Physical metadata identifier and evidence-ceiling regression
+        run: python examiner/test_physical_packet_preflight.py
       - name: Do not promote synthetic result to physical or native V.A. proof
         run: |
           python -c 'import json; r=json.load(open("/tmp/positive.json")); assert "NOT NATIVE V.A." in r["examiner_scope"]'

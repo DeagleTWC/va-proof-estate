@@ -1,0 +1,24 @@
+test_accounting_required_both_families (__main__.PhysicalMetadataTests.test_accounting_required_both_families) ... ok
+test_asserted_reproduction_missing_reference (__main__.PhysicalMetadataTests.test_asserted_reproduction_missing_reference) ... ok
+test_asserted_reproduction_ref_is_not_verification (__main__.PhysicalMetadataTests.test_asserted_reproduction_ref_is_not_verification) ... ok
+test_bad_artifact_hash (__main__.PhysicalMetadataTests.test_bad_artifact_hash) ... ok
+test_blank_packet_blocked (__main__.PhysicalMetadataTests.test_blank_packet_blocked) ... ok
+test_confidential_data_blocked (__main__.PhysicalMetadataTests.test_confidential_data_blocked) ... ok
+test_legacy_ids_preserved (__main__.PhysicalMetadataTests.test_legacy_ids_preserved) ... ok
+test_malformed_id_cli_emits_json_and_nonzero (__main__.PhysicalMetadataTests.test_malformed_id_cli_emits_json_and_nonzero) ... ok
+test_malformed_json_identifier_types (__main__.PhysicalMetadataTests.test_malformed_json_identifier_types) ... ok
+test_missing_calibration (__main__.PhysicalMetadataTests.test_missing_calibration) ... ok
+test_missing_id (__main__.PhysicalMetadataTests.test_missing_id) ... ok
+test_protected_construction_blocked (__main__.PhysicalMetadataTests.test_protected_construction_blocked) ... ok
+test_register_ids_and_exact_titles (__main__.PhysicalMetadataTests.test_register_ids_and_exact_titles) ... ok
+test_release_approval_required (__main__.PhysicalMetadataTests.test_release_approval_required) ... ok
+test_release_block_overrides_malformed_identifier (__main__.PhysicalMetadataTests.test_release_block_overrides_malformed_identifier) ... ok
+test_reused_references_remain_unverified (__main__.PhysicalMetadataTests.test_reused_references_remain_unverified) ... ok
+test_unfrozen_artifact (__main__.PhysicalMetadataTests.test_unfrozen_artifact) ... ok
+test_unknown_id (__main__.PhysicalMetadataTests.test_unknown_id) ... ok
+test_unverified_references_remain_unverified (__main__.PhysicalMetadataTests.test_unverified_references_remain_unverified) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.078s
+
+OK
