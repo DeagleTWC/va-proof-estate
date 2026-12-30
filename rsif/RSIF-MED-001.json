@@ -1,0 +1,234 @@
+{
+  "schema": "VA-RSIF-MED-EXAM-1",
+  "examination": "RSIF-MED-001",
+  "date": "2026-12-30",
+  "classification": "Local source-bound synthetic software examination; public summary, not original native receipt",
+  "carrier": {
+    "release": "RSIF v2.9.0",
+    "archive_sha256": "1931cf5b4910d3546b5a6332efbf69d3beca4bae5f25fa420d947dc5ede1faf1",
+    "modified": false,
+    "native_NEW_K_execution_authenticated": false
+  },
+  "conversion": {
+    "source_sha256": "2c8608fb696af4e2ac324df9a25d40976a864044a10470fcad1feee02af48fdb",
+    "slice_sha256": "fdd40f7793c66d5076c3916c9b852ce1c8d18e90695f06bc5f9ffdfdd2fe07fe",
+    "shape": [
+      128,
+      128,
+      64
+    ],
+    "slice_index": 32,
+    "axis": 2,
+    "min": 5.2094459533691406e-05,
+    "max": 1.0,
+    "mapping": "round((x-min)*255/(max-min)); uint8",
+    "source_kind": "synthetic numerical volume; not a clinical image"
+  },
+  "settings": {
+    "source_id": "MED-SYN-001",
+    "null_count_cli": 250,
+    "alpha": 0.05
+  },
+  "runs": [
+    {
+      "standing": {
+        "failedObligations": [],
+        "pausedObligations": [
+          "O-NULL-001"
+        ],
+        "principal": "REPLAYABLE",
+        "sideDispositions": [
+          "PAUSED"
+        ],
+        "standingCeiling": "REPLAYABLE"
+      },
+      "audit_passed": true,
+      "audit_findings": 19,
+      "receipt_digest": "0c734e445cc0e1b1640e0e5d0cd64e07fcb36c8e9976a17a6b970ad194c04d0b"
+    },
+    {
+      "standing": {
+        "failedObligations": [],
+        "pausedObligations": [
+          "O-NULL-001"
+        ],
+        "principal": "REPLAYABLE",
+        "sideDispositions": [
+          "PAUSED"
+        ],
+        "standingCeiling": "REPLAYABLE"
+      },
+      "audit_passed": true,
+      "audit_findings": 19,
+      "receipt_digest": "65e8172b383ad2aea0939d19617913d6c12ce4cebf572ae5e91e3a34978138a9"
+    }
+  ],
+  "controls": {
+    "alpha": 0.05,
+    "criticalValue": 0.9910561575065686,
+    "empiricalPValue": 0.8872901678657075,
+    "nullCount": 1250,
+    "separated": false
+  },
+  "dual_path": {
+    "maxAbsError": 0.0,
+    "meanAbsError": 0.0,
+    "name": "OPTICAL_DENSITY_DUAL_PATH",
+    "passed": true,
+    "tolerance": 1e-12
+  },
+  "witnesses": [
+    {
+      "file": "WIT-001-NATIVE_LUMINANCE.png",
+      "sha256": "fdd40f7793c66d5076c3916c9b852ce1c8d18e90695f06bc5f9ffdfdd2fe07fe",
+      "replay_match": true
+    },
+    {
+      "file": "WIT-002-OPTICAL_DENSITY.png",
+      "sha256": "77caf37fc7779acd583b01896ef62db1d909516219f9b56834f8150fc2a8f247",
+      "replay_match": true
+    },
+    {
+      "file": "WIT-003-LOCAL_BACKGROUND_CORRECTED.png",
+      "sha256": "6ab48ae15bd63831b82a4899b47cc41b8f4fb78ddebef37567ee8b2800ef4b7f",
+      "replay_match": true
+    },
+    {
+      "file": "WIT-004-MULTISCALE_PERSISTENCE.png",
+      "sha256": "12cb87a41a49bdd262c98f88498611694eae986689ee07b27adec9064e52e5e8",
+      "replay_match": true
+    },
+    {
+      "file": "WIT-005-GRADIENT_MAGNITUDE.png",
+      "sha256": "760274d2d548cacb278edc33c04a86a52a2f9aa075336ff7dba6e2f50debf4c6",
+      "replay_match": true
+    },
+    {
+      "file": "WIT-006-BOUNDARY.png",
+      "sha256": "6ce55b43a6461b8be1c76d738c2820b8f0bffad9414a780469398b9ff0bc5aa5",
+      "replay_match": true
+    },
+    {
+      "file": "WIT-007-REFLECTION.png",
+      "sha256": "52317e59e42b4cb48e7eb43f57288eca91ceb280ef63769ae38e3d2012cf0ebf",
+      "replay_match": true
+    },
+    {
+      "file": "WIT-COMMON_FIELD.png",
+      "sha256": "66a4f449961887128933e596035577475e80120b4f76c47058acf5dd7bc9e9df",
+      "replay_match": true
+    },
+    {
+      "file": "WIT-RESIDUAL-01.png",
+      "sha256": "ef5aac02c223d5af0d1b22d9ad88b155773a1df2bc1facc0b61613968d28a36e",
+      "replay_match": true
+    },
+    {
+      "file": "WIT-RESIDUAL-02.png",
+      "sha256": "50a339fb078d5f1bc42cc74fa37f597cb6bd9ae412d3b47fa73c7222f0846829",
+      "replay_match": true
+    },
+    {
+      "file": "WIT-RESIDUAL-03.png",
+      "sha256": "53ffee2d9218626a795b143d0efed7ad5b0ed9cf1e41d8adf3c0633ef777fc44",
+      "replay_match": true
+    },
+    {
+      "file": "WIT-RESIDUAL-04.png",
+      "sha256": "907049c5a5728c29668293275d83fb726bd668a5a460026a41944cdf2df4464d",
+      "replay_match": true
+    }
+  ],
+  "library_witnesses": [
+    {
+      "file": "W-BG-08.png",
+      "sha256": "ca09b6a7547bee2f61f0d86449560be64b8a6bcf5317568c9340ce0a2eefb99e",
+      "replay_match": true
+    },
+    {
+      "file": "W-BG-15.png",
+      "sha256": "6ab48ae15bd63831b82a4899b47cc41b8f4fb78ddebef37567ee8b2800ef4b7f",
+      "replay_match": true
+    },
+    {
+      "file": "W-BG-31.png",
+      "sha256": "3d9c17243e627b8e9dc3ed737ab56398c621d8eb2c9b45151fd06d64eecec626",
+      "replay_match": true
+    },
+    {
+      "file": "W-BOUND-10.png",
+      "sha256": "b956dea0cb1b473068e6914ffe7a64b19f53cbb695ff6dcb0d266770495a9015",
+      "replay_match": true
+    },
+    {
+      "file": "W-BOUND-20.png",
+      "sha256": "6ce55b43a6461b8be1c76d738c2820b8f0bffad9414a780469398b9ff0bc5aa5",
+      "replay_match": true
+    },
+    {
+      "file": "W-BOUND-30.png",
+      "sha256": "4b8e8a1bc443eba180f62f1c40dea8156fb72d78908198a8ed29ac92fc041395",
+      "replay_match": true
+    },
+    {
+      "file": "W-GRAD.png",
+      "sha256": "760274d2d548cacb278edc33c04a86a52a2f9aa075336ff7dba6e2f50debf4c6",
+      "replay_match": true
+    },
+    {
+      "file": "W-MSP-04.png",
+      "sha256": "0b9312f480447b73945e2d561166037ec37ca94f0fd293bf6f3b6e094e53ac7f",
+      "replay_match": true
+    },
+    {
+      "file": "W-MSP-06.png",
+      "sha256": "14f50ece4a7001313297357b0a595eba8be2bd9aa9d1045238fbbac564c47c58",
+      "replay_match": true
+    },
+    {
+      "file": "W-MSP-08.png",
+      "sha256": "8203e198a7b3952467702094d7fb1a0b310673490597e22cf7614bc2ca835a2e",
+      "replay_match": true
+    },
+    {
+      "file": "W-MSP-10.png",
+      "sha256": "44d8e93a5c746e49cc1bbb2391926a8addecea1a024c8bb951ca1946561ff96e",
+      "replay_match": true
+    },
+    {
+      "file": "W-NATIVE.png",
+      "sha256": "fdd40f7793c66d5076c3916c9b852ce1c8d18e90695f06bc5f9ffdfdd2fe07fe",
+      "replay_match": true
+    },
+    {
+      "file": "W-OD.png",
+      "sha256": "77caf37fc7779acd583b01896ef62db1d909516219f9b56834f8150fc2a8f247",
+      "replay_match": true
+    },
+    {
+      "file": "W-REF-H.png",
+      "sha256": "52317e59e42b4cb48e7eb43f57288eca91ceb280ef63769ae38e3d2012cf0ebf",
+      "replay_match": true
+    },
+    {
+      "file": "W-REF-V.png",
+      "sha256": "887c24c8d28bc8654185ff3de5136699988c4bd80b7b3162382adcd9ecc232fa",
+      "replay_match": true
+    }
+  ],
+  "repeat": {
+    "metrics_equal": true,
+    "controls_equal": true,
+    "null_values_equal": true,
+    "standing_equal": true
+  },
+  "scope": {
+    "independent_reproduction": false,
+    "clinical_data": false,
+    "clinical_fidelity": false,
+    "physical_safety": false,
+    "production_approval": false,
+    "full_release_regression_rerun": false,
+    "note": "No clinical claim. The source is a synthetic numerical volume; 8-bit slice conversion is lossy and not a clinical image conversion. Full prior regression suite was not rerun because pytest is unavailable. Receipt digests differ between runs; witness bytes and assessed outcomes matched. No protected source or resolving mathematics is published."
+  }
+}
