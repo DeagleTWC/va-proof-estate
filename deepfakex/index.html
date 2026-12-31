@@ -49,12 +49,12 @@ section{padding:85px 0}h2{font:400 clamp(38px,5.5vw,66px)/1.08 Georgia,serif;let
 <h1><em>Proof Before</em><br>Competition.</h1>
 <p class="lead">Recognition is not authority. Examine how the existing V.A. native carrier handles synthetic identity, revoked standing, replay and substituted consequences — before the competition begins.</p>
 <div class="actions"><a class="btn" href="#examination">Examine the evidence</a><a class="btn secondary" href="#live-examiner">Open remote examiner</a></div>
-<div class="status"><strong>STAGE ONE: OPEN</strong> — published local examination evidence &nbsp; / &nbsp; <strong>STAGE TWO: PENDING</strong> — live public HTTPS endpoint not yet announced</div>
+<div class="status"><strong>STAGE ONE: OPEN</strong> — published local examination evidence &nbsp; / &nbsp; <strong>STAGE TWO: FIXED-SUITE ENDPOINT CONFIGURED</strong> — host-side HTTPS examination passed; independent external browser verification pending</div>
 </div></div>
 <div class="rule"></div>
 <section id="examination"><div class="wrap"><div class="eyebrow">Two-stage public exhibition</div><h2>The evidence precedes the competition.</h2><div class="stages">
 <article class="stage"><div class="num">01 / AVAILABLE NOW</div><h3>Examine the evidence</h3><p>Review the bounded native carrier results, ten fixed synthetic identity cases, observed mock consequence effects, exact evidence records and examiner verification materials. No remote server is needed to inspect these records.</p><a class="btn" href="https://github.com/DeagleTWC/va-proof-estate/blob/main/deepfakex/EXPERIMENTAL-NATIVE-MOUNT.md">Open native examination record</a></article>
-<article class="stage pending"><div class="num">02 / WATCH THIS SPACE</div><h3>Global live demonstration</h3><p>The public browser examiner and downloadable Python harness submit a fresh nonce to the separately hosted native runtime and verify the returned record. No live origin is represented as available yet.</p><a class="btn secondary" href="#live-examiner">Open data-only examiner</a></article>
+<article class="stage pending"><div class="num">02 / HTTPS INGRESS CONFIGURED</div><h3>Global live demonstration</h3><p>The public browser examiner and downloadable Python harness submit a fresh nonce to the separately hosted native runtime and verify the returned record. The authorized DigitalOcean origin has passed a fresh host-side HTTPS examination; external browser verification remains pending.</p><a class="btn secondary" href="#live-examiner">Open data-only examiner</a></article>
 </div></div></section>
 <div class="rule"></div>
 <section id="evidence"><div class="wrap"><div class="eyebrow">Recorded local experimental mount / 28 December 2026</div><h2>Inspect the consequence record.</h2>
@@ -69,26 +69,26 @@ section{padding:85px 0}h2{font:400 clamp(38px,5.5vw,66px)/1.08 Georgia,serif;let
 <a class="resource" href="https://github.com/DeagleTWC/va-proof-estate/blob/main/deepfakex/README.md"><strong>Full technical README</strong><span>Historical standing, test grammar, limitations and examination procedures.</span></a>
 </div></div></section>
 <div class="rule"></div>
-<section id="harness"><div class="wrap"><div class="eyebrow">Independent examiner entry</div><h2>Download. Examine. Verify.</h2><p>Download the public examination harness and verify the recorded evidence offline now. When a verified HTTPS origin becomes available, the remote examiner can request a fresh fixed synthetic examination. The private NEW K implementation stays server-side.</p>
+<section id="harness"><div class="wrap"><div class="eyebrow">Independent examiner entry</div><h2>Download. Examine. Verify.</h2><p>Download the public examination harness and verify the recorded evidence offline now. The configured HTTPS origin can be used to request a fresh fixed synthetic examination; independent external reachability has not yet been established. The private NEW K implementation stays server-side.</p>
 <div class="remote-panel" id="live-examiner">
 <div class="eyebrow">Fixed-suite remote examination · VA-DX-001</div>
 <h3>Run a fresh examination</h3>
-<p>The interface stays here. Only a fresh random nonce goes to the selected runtime data endpoint; the private NEW K mechanism stays on its host. No public origin has been verified or configured. Use only an origin authorized by V.A.</p>
+<p>The interface stays here. Only a fresh random nonce goes to the selected runtime data endpoint; the private NEW K mechanism stays on its host. The authorized origin is prefilled. A fresh host-side HTTPS examination returned 10/10 cases and three authorized mock effects. External browser verification is pending. Use only an origin authorized by V.A.</p>
 <form id="dx-remote-form">
 <label for="dx-origin">Authorized runtime HTTPS origin</label>
-<input id="dx-origin" type="url" placeholder="https://your-authorized-runtime.example" autocomplete="off" spellcheck="false" required aria-describedby="dx-origin-help">
+<input id="dx-origin" type="url" value="https://167.172.20.111" placeholder="https://your-authorized-runtime.example" autocomplete="off" spellcheck="false" required aria-describedby="dx-origin-help">
 <p id="dx-origin-help" class="status">The host must support the fixed-suite JSON interface and allow this GitHub Pages origin. Do not enter passwords, tokens or proprietary data.</p>
 <div class="actions"><button class="btn" id="dx-run" type="submit">Run 10-case examination</button><button class="btn secondary" id="dx-download" type="button" disabled>Save verified receipt</button></div>
 </form>
-<p id="dx-status" class="status" role="status" aria-live="polite">Awaiting an authorized HTTPS origin. No remote result established.</p>
+<p id="dx-status" class="status" role="status" aria-live="polite">Ready to request a fresh fixed-suite examination. No result established in this browser session.</p>
 <p id="dx-nonce" class="nonce"></p><pre id="dx-result"></pre>
 <noscript><p>JavaScript is required for the browser examiner. Use the downloadable Python examiner instead.</p></noscript>
 </div>
 <div class="command">python deepfakex/verify_experimental_mount.py deepfakex/experimental-native-mount-evidence.json</div>
 <p class="status">Run the public instrument tests, including 12 supplemental tests (Python 3.11+ and OpenSSL with Ed25519):</p>
 <div class="command">python -m unittest discover -s deepfakex -p "test_*.py" -v</div>
-<p class="status">For remote operation after the host is publicly verified:</p>
-<div class="command">python deepfakex/remote_examiner.py https://YOUR-VERIFIED-HOST --out my-receipt.json</div>
+<p class="status">For remote operation against the configured HTTPS origin:</p>
+<div class="command">python deepfakex/remote_examiner.py https://167.172.20.111 --out my-receipt.json</div>
 <div class="actions"><a class="btn" href="https://github.com/deagletwc/va-proof-estate/archive/refs/heads/deepfakex-benchmark-20261228.zip">Download public examination harness</a><a class="btn secondary" href="https://github.com/DeagleTWC/va-proof-estate/blob/main/deepfakex/REMOTE-EXAMINATION.md">Read examination contract</a></div>
 <div class="fresh"><div><div class="eyebrow">29 December 2026 · expanded examiner qualification</div><h3>Independent challenge preparation</h3><p>13 randomized synthetic controls, separately signed receipt and destination records, and 12/12 local verifier tests. Expanded native execution remains pending.</p></div><a class="btn secondary" href="https://github.com/DeagleTWC/va-proof-estate/blob/main/deepfakex/STAGE-TWO-INDEPENDENT.md">Open Stage Two examiner</a></div>
 <div class="notice">The remote harness submits only a bounded nonce for fixed synthetic tests. It does not accept arbitrary media, arbitrary commands or operational consequence requests. Verification of returned records is not independent device attestation.</div>
