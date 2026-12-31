@@ -26,7 +26,7 @@ curl -fsSL https://raw.githubusercontent.com/DeagleTWC/va-proof-estate/main/rsif
 /opt/va-medical/venv/bin/python /tmp/rsif_github_queue_v2.py --once
 ```
 
-The queue needs **GitHub Issue comment write authorization on the V.A. host** for automatic receipt posting. It checks `GH_TOKEN`, `GITHUB_TOKEN`, or an existing private `gh auth token`. Never paste tokens or passwords in a public issue or into a chat.
+**No GitHub credentials are required on V.A. to execute examinations.** The queue reads public requests. Without write authorization, it prints a bounded `RSIF_RESULT_V2` result for handoff by the operator or connected GitHub account; the HTML will display it after that result is published to the matching issue. Optional existing write authorization allows automatic posting, but is not required for native RSIF execution. Never paste private credentials.
 
 After a successful one-poll test, run the same Python command without `--once` in a terminal/session intended to stay active. Continuous operation or restart-on-reboot requires an operator-managed persistent service and verification; this file does not claim the worker is running permanently.
 
@@ -35,7 +35,7 @@ After a successful one-poll test, run the same Python command without `--once` i
 1. Open the live RSIF page and click *Create fresh examination request*.
 2. Sign into GitHub if necessary; submit the prefilled new issue unchanged.
 3. Return to the RSIF page; choose *Refresh examination register*, select that issue, then *Inspect selected receipt*.
-4. If the worker is operating and authorization is present, a distinct result is published on that issue. The V.A. worker may defer requests under rate limits.
+4. If the worker is operating, native execution proceeds without GitHub credentials. With no server-side write authorization, the result appears in the console for a public-safe handoff to the matching issue; then the public HTML can display it. The worker may defer requests under resource caps.
 5. Audit original native artifact bytes and independently repeat the examination before any promotion to independently reproduced standing.
 
 ## Evidence classification
@@ -47,7 +47,7 @@ After a successful one-poll test, run the same Python command without `--once` i
 
 ## Outstanding operator verification
 
-- Confirm GitHub write authorization on V.A. without revealing credentials.
-- Start the repeatable worker and submit a NEW V2 request.
+- Use existing ChatGPT-connected GitHub account or operator GitHub session to post manually returned public-safe results; do not create a server credential.
+- Start the repeatable worker and process a NEW V2 request (test request: issue #101).
 - Observe a fresh result comment and its corresponding display in the public site.
 - Verify native receipt SHA-256 against original bytes and perform independent replay.
