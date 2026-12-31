@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090807">
-<title>RSIF Live Synthetic Examination | Veritas Aegis</title>
+<title>RSIF Examination Station | Veritas Aegis Proof Estate</title><meta name="description" content="Start here: understand RSIF, inspect recorded synthetic evidence, and distinguish live runtime qualification from archived results."><link rel="canonical" href="https://deagletwc.github.io/va-proof-estate/rsif/live.html"><link rel="icon" href="../favicon.png"><link rel="stylesheet" href="../va-gold-design.css">
 <style>
 :root{color-scheme:dark;--bg:#090807;--gold:#f3cb80;--text:#f5ebdb;--edge:#70502e;--muted:#d9c8ac}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 system-ui,sans-serif}
@@ -12,26 +12,45 @@ label{display:block;margin:15px 0 5px}input{width:100%;padding:12px;background:#
 button{background:var(--gold);color:#130e08;border:0;border-radius:4px;padding:12px 18px;margin:16px 12px 0 0;font:600 16px system-ui;cursor:pointer}
 button:disabled{opacity:.5;cursor:wait}pre{background:#18120c;border:1px solid var(--edge);padding:18px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
 .warn{border-left:3px solid var(--gold);padding-left:15px}strong{color:var(--gold)}code{overflow-wrap:anywhere}
+.eyebrow{font-size:12px;color:var(--gold);text-transform:uppercase;letter-spacing:.16em;font-weight:700}.hero{padding:48px 0;background:radial-gradient(ellipse at 80% 10%,#392713,transparent 67%)}.lead{font-size:21px;max-width:800px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}.action{display:inline-block;border:1px solid var(--gold);border-radius:5px;padding:12px 17px;text-decoration:none;font-weight:700}.action.primary{background:var(--gold);color:#120d06}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:15px}.card{background:#18120c;border:1px solid var(--edge);border-radius:7px;padding:22px}.card h3{color:var(--gold);margin-top:0}.num{color:var(--gold);font:29px Georgia,serif}.muted{color:var(--muted)}.pill{display:inline-block;border:1px solid var(--edge);padding:5px 10px;border-radius:20px;font-size:13px;color:var(--gold)}details{border:1px solid var(--edge);border-radius:6px;background:#15110c;padding:16px;margin-top:18px}summary{cursor:pointer;color:var(--gold);font-weight:700}nav{display:flex;gap:16px;flex-wrap:wrap}header{border-bottom:1px solid var(--edge)}.record{overflow-wrap:anywhere}.reading{margin-top:18px}ul{padding-left:22px}li{margin:7px 0}@media(max-width:650px){.hero{padding:20px 0}main,header{padding:20px 16px}}
 </style></head><body>
-<header><a href="examination.html">← Recorded evidence</a> · <a href="medical.html">Medical research</a></header>
-<main><h1>RSIF Live Synthetic Examination</h1>
-<p>Public-safe authenticated connection to the existing native RSIF runtime. No patient data, uploads, arbitrary file paths or diagnostic claims.</p>
-<p class="warn"><strong>Deployment standing:</strong> <span id="standing">UNVERIFIED — no native live receipt observed</span></p>
-<section><h2>Connect</h2>
-<label for="endpoint">HTTPS bridge URL (supplied from the DigitalOcean console)</label>
-<input id="endpoint" type="url" placeholder="https://your-approved-tunnel.example" autocomplete="off" spellcheck="false">
-<label for="token">Temporary server access token (never share publicly)</label>
-<input id="token" type="password" placeholder="Token printed in the server console" autocomplete="off">
-<p class="small">Credentials remain in this browser tab. The token is not put in a URL or stored in the repository. Use only an HTTPS endpoint you control.</p>
-<button id="test">Test connection</button><button id="run">Run fresh synthetic examination</button>
+<header><nav aria-label="Site navigation"><a href="../index.html">V.A. — THE PROOF ESTATE</a><a href="index.html">RSIF overview</a><a href="medical.html">Medical research</a><a href="examination.html">Examination record</a></nav></header>
+<main id="main">
+<div class="hero"><p class="eyebrow">THE NATURAL ORDER · VERITAS AEGIS · RSIF 2.9.0</p>
+<h1>Examine the evidence.<br>See what stands.</h1>
+<p class="lead">RSIF — Redundant Structural Information Field — investigates whether observed structural relationships survive source-bound, repeatable examination. It separates a visible result from the evidence needed to support a claim.</p>
+<p><span class="pill">PUBLIC EVIDENCE: AVAILABLE</span> <span class="pill">LIVE REMOTE RUN: NOT YET VERIFIED</span></p>
+<div class="actions"><a class="action primary" href="examination.html">Inspect recorded native examination</a><a class="action" href="medical-volume.html">Examine synthetic medical volume</a></div>
+<p class="small">No account, token, server access or private source is needed to inspect the published evidence.</p></div>
+<section aria-labelledby="start-title"><p class="eyebrow">Start here</p><h2 id="start-title">Three questions for an independent examiner</h2>
+<div class="grid"><article class="card"><span class="num">01</span><h3>What was examined?</h3><p>A declared synthetic image with a recorded identity and hash. The exact source and processing lineage matter.</p><a href="examination.html">Inspect the input and run IDs</a></article>
+<article class="card"><span class="num">02</span><h3>What survived replay?</h3><p>The recorded native synthetic run reports deterministic recurrence and a <strong>REPLAYABLE</strong> standing ceiling, not independent clinical qualification.</p><a href="examination.html">Inspect standing and controls</a></article>
+<article class="card"><span class="num">03</span><h3>What remains unproven?</h3><p>Matched external nulls, independent acquisition replay, physical mechanism, and clinical performance are not established by the baseline.</p><a href="medical.html">Understand the research limits</a></article></div>
 </section>
-<section><h2>Native examination result</h2>
-<p id="status" aria-live="polite">Awaiting a verified connection.</p>
-<pre id="result">No execution result.</pre>
-<button id="copy" disabled>Copy receipt record</button>
+<section aria-labelledby="record-title"><p class="eyebrow">Published record · not a live result</p><h2 id="record-title">What the existing run actually reports</h2>
+<div class="grid"><div class="card"><div class="num">72 / 72</div><p>Native software tests reported passing in the prior examination.</p></div><div class="card"><div class="num">REPLAYABLE</div><p>Recorded synthetic standing; stronger promotion remains paused.</p></div><div class="card"><div class="num">0.0</div><p>Reported maximum absolute error across the recorded dual-path replay.</p></div></div>
+<p class="record"><strong>Original recorded receipt SHA-256:</strong><br><code>c7eae9063974739c325ddc4d41fcde34dd93f489f6bf05b28d3928e7bcdad319</code></p>
+<p class="small">This digest is from the previous native synthetic report; it is not a new browser-generated receipt or an independent reproduction.</p>
+<div class="actions"><a class="action primary" href="examination.html">Read the evidence and open obligations</a><a class="action" href="index.html">Learn the RSIF scientific foundation</a></div>
 </section>
-<p class="small">The displayed standing must come from native receipt evidence. A successful HTTP response alone does not authorize a deployment claim. The native result is bounded synthetic research, not clinical validation. Independent reproduction is a separate obligation.</p>
-</main><script>
+<section aria-labelledby="live-title"><p class="eyebrow">Stage two · controlled operation</p><h2 id="live-title">Fresh native examination</h2>
+<p>Deployment path: GitHub Pages displays the examination; the V.A. DigitalOcean host executes the native RSIF kernel; a new bounded JSON result and receipt must return to this page. The local server bridge has started, but a public browser-to-runtime round trip has not been verified.</p>
+<p class="warn"><strong>Current deployment standing:</strong> <span id="standing">NO-BIND — no verified live receipt observed</span></p>
+<p><strong>Public examiner access is not yet enabled.</strong> A first-time visitor should not be asked for an operator's private token. The controls below remain restricted to an authorized operator and do not demonstrate deployment success by themselves.</p>
+<details id="operator"><summary>Authorized operator only — connection and receipt controls</summary>
+<p class="small">Enter only an approved HTTPS bridge address and its temporary token. Do not publish or share credentials. This is a controlled development instrument, not an open examiner endpoint.</p>
+<label for="endpoint">Approved HTTPS bridge origin</label>
+<input id="endpoint" type="url" placeholder="https://approved-runtime-origin.example" autocomplete="off" spellcheck="false">
+<label for="token">Temporary server access token</label>
+<input id="token" type="password" placeholder="Enter privately" autocomplete="off">
+<button id="test">Test authenticated connection</button><button id="run">Request native synthetic run</button>
+<h3>Returned execution record</h3><p id="status" aria-live="polite">No live examination observed.</p>
+<pre id="result">No native receipt returned.</pre><button id="copy" disabled>Copy returned record</button>
+</details>
+<p class="small">No patient data, image uploads or clinical diagnosis. A returned receipt still requires independent verification of artifact hashes and replay before stronger claims.</p></section>
+<section><h2>For a serious review</h2><p>Start with the recorded input identity and native receipt; inspect positive and negative controls; distinguish source-bound recurrence from independently acquired evidence; then document any changed-condition or replay discrepancy. The examination may end with an unresolved standing.</p>
+<div class="actions"><a class="action" href="RSIF-PUBLIC-REGISTER.json">Source-bound evidence register</a><a class="action" href="medical-volume.html">Medical synthetic-volume examination</a></div>
+</section></main><script>
 'use strict';
 const endpoint = document.getElementById('endpoint'), token = document.getElementById('token');
 const standing = document.getElementById('standing'), status = document.getElementById('status'), result = document.getElementById('result');
