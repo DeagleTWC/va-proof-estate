@@ -199,7 +199,7 @@ def main():
     if not args.python.is_file():
         parser.error("native RSIF Python not found")
     try:
-        args.fixture = locate_fixture(args.app.parent, args.fixture)
+        args.fixture = locate_fixture(Path("/opt/va-medical"), args.fixture)
     except RuntimeError as error:
         parser.error(str(error))
     args.runs.mkdir(parents=True, exist_ok=True)
