@@ -12,9 +12,10 @@ def credential():
         p=subprocess.run(["gh","auth","token"],capture_output=True,text=True,timeout=8)
         if p.returncode==0 and p.stdout.strip(): return p.stdout.strip()
     except (OSError,subprocess.TimeoutExpired): pass
-    raise RuntimeError("GitHub write authentication missing: use gh auth login on server; never share token in chat")
+    return None
 def api(url,tok,data=None):
-    headers={"Accept":"application/vnd.github+json","User-Agent":"RSIF-v1","X-GitHub-Api-Version":"2022-11-28","Authorization":"Bearer "+tok}
+    headers={"Accept":"application/vnd.github+json","User-Agent":"RSIF-v1","X-GitHub-Api-Version":"2022-11-28"}
+    if tok: headers["Authorization"]="Bearer "+tok
     if data is not None:
         headers["Content-Type"]="application/json"
         data=json.dumps(data).encode("utf-8")
@@ -57,8 +58,12 @@ def run():
        "qualification":"SERVER_REPORTED_NATIVE_EXECUTION_NOT_INDEPENDENTLY_REPRODUCED",
        "replay_verified":False}
     comment=PREFIX+"\n"+"```json\n"+json.dumps(public,indent=2,sort_keys=True)+"\n```"
-    posted=api(API+"/comments",tok,{"body":comment})
-    print("Receipt published: "+posted.get("html_url","(URL unavailable)"),flush=True)
+    if tok:
+        posted=api(API+"/comments",tok,{"body":comment})
+        print("Receipt published: "+posted.get("html_url","(URL unavailable)"),flush=True)
+    else:
+        print("GITHUB_WRITE_ACCESS_NOT_CONFIGURED; PUBLIC_SAFE_RESULT_FOR_CHAT_HANDOFF",flush=True)
+        print(comment,flush=True)
     print("Result standing remains bounded; independently replayable status not asserted.",flush=True)
 if __name__=="__main__":
     try: run()
