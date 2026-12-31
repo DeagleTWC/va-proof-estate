@@ -173,8 +173,11 @@ def process(db, job, token):
         db.commit()
         deliver(db,job,token)
     except Exception as error:
-        db.execute("UPDATE jobs SET state='unknown' WHERE issue=?",(issue,))
-        db.commit()
+        current=db.execute("SELECT state FROM jobs WHERE issue=?",(issue,)).fetchone()
+        # An executed run with a saved result may retry publishing; never rerun it.
+        if current and current[0]=="running":
+            db.execute("UPDATE jobs SET state='unknown' WHERE issue=?",(issue,))
+            db.commit()
         print("NO-BIND issue",issue,type(error).__name__,str(error),file=sys.stderr,flush=True)
 
 def sweep(db, token):
