@@ -151,6 +151,11 @@ def deliver(db, job, token):
 def process(db, job, token):
     issue=job["issue"]
     row=db.execute("SELECT state FROM jobs WHERE issue=?",(issue,)).fetchone()
+    if not row:
+        duplicate=db.execute("SELECT issue FROM jobs WHERE nonce=? AND issue<>? LIMIT 1",(job["nonce"],issue)).fetchone()
+        if duplicate:
+            print("NO-BIND duplicate request nonce: issue",issue,"already used by",duplicate[0],flush=True)
+            return
     if row:
         if row[0] in ("pending_post","handoff_ready"):
             if published_comments(issue,token):
