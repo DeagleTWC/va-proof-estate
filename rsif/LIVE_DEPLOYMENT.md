@@ -1,33 +1,41 @@
-# RSIF native live examination — bounded deployment
+# RSIF examination: GitHub-to-native V.A. handoff
 
-This is a synthetic-only authenticated bridge between the GitHub Pages \`rsif/live.html\` interface and the existing RSIF v2.9.0 command-line application. It does not replace or modify RSIF, Nginx, operating-system ports, or the Frankie deployment.
+## Architecture
 
-## Preconditions
-- Existing RSIF source must be at \`/opt/va-medical/RSIF_v2_9_0_EXTERNAL_APPROVAL_CAMPAIGN_OPERATIONS/app/src/rsif/cli.py\`.
-- Existing Python is \`/opt/va-medical/venv/bin/python\`.
-- An authentic \`sample.png\` with SHA-256 \`6007542b1ea0bb2cc7cf04bb51232f4447b837049e7397a091397b97a442b4e1\` must be located under \`/opt/va-medical\` or supplied using \`--fixture\`.
-- A separately controlled HTTPS tunnel must carry requests to 127.0.0.1:8765. Never use the HTTP IP directly from GitHub Pages.
-- The tunnel is *not* a production security boundary. The bearer token is private and temporary. Use only the bounded synthetic fixture.
+GitHub Pages hosts the black-and-gold HTML and reads a public, bounded receipt from a GitHub Issue. The existing V.A. DigitalOcean host executes RSIF from its installed native source and returns the result to GitHub. The operator can perform the handoff without enabling any additional public runtime ingress.
 
-## Start on the DigitalOcean RSIF server
-\`\`\`sh
-curl -fsSL https://raw.githubusercontent.com/DeagleTWC/va-proof-estate/main/rsif/rsif_live_bridge.py -o /tmp/rsif_live_bridge.py
-/opt/va-medical/venv/bin/python /tmp/rsif_live_bridge.py
-\`\`\`
-The bridge verifies the fixture SHA-256 before listening, binds exclusively to localhost, and prints a one-session bearer token. It runs \`rsif.cli.main()\` through the existing venv with \`PYTHONPATH\` pointing to its existing source.
+## Current bounded evidence
 
-## HTTPS tunnel
-A preinstalled \`cloudflared\` can provide an *ephemeral, non-production* outbound tunnel without opening incoming ports or changing Nginx:
-\`\`\`sh
-cloudflared tunnel --url http://127.0.0.1:8765
-\`\`\`
-Record the printed \`https://...trycloudflare.com\` origin and the separately printed token. If cloudflared is absent, do not assume an HTTPS tunnel exists. Use an approved HTTPS method instead. Do not publish the token.
+- Authorized fixed synthetic request: [RSIF-LIVE-001 / issue #99](https://github.com/DeagleTWC/va-proof-estate/issues/99).
+- The December 31, 2026 operator-reported native run completed with exit code 0 and published receipt, standing-record, and witness-manifest SHA-256 digests.
+- Public machine-readable result: a comment on issue #99 prefixed `RSIF_RESULT_V1`.
+- The [examination interface](live.html) retrieves the public GitHub issue comments and displays the result. No secret is present in HTML.
+- Qualification remains `SERVER_REPORTED_NATIVE_EXECUTION_NOT_INDEPENDENTLY_REPRODUCED`; independent replay remains open; recorded native standing was not extracted (null).
 
-## Examination
-Open https://deagletwc.github.io/va-proof-estate/rsif/live.html, enter the HTTPS tunnel origin and temporary token, test connection, then run the approved fixture. Each request generates a new native output directory, native execution, and receipt. The user interface does not itself make a deployment-passed claim; replay is still required.
+## Operator-side single-examination execution (controlled, synthetic-only)
 
-## Evidence status and limits
-- The old published synthetic baseline is evidence of an earlier bounded run, not evidence that this bridge works.
-- This bridge is not validated on the target server until the operator completes the real end-to-end test.
-- The frontend can return the native receipt plus the SHA-256 of its exact on-disk JSON bytes. For independent verification, compare that hash against the output file on the server, then rerun native audits/replay according to the RSIF version actually installed.
-- No patient data. No external diagnostics. No claims of universal, clinical, or independent certification.
+Run this on the existing V.A. host; do not use the Frankie host:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/DeagleTWC/va-proof-estate/main/rsif/rsif_github_worker.py -o /tmp/rsif_github_worker.py
+/opt/va-medical/venv/bin/python /tmp/rsif_github_worker.py
+```
+
+The script validates the authorized issue, checks for an existing result to avoid duplicate execution, locates the verified fixture, calls existing `rsif.cli.main` through the existing environment, and posts a public-safe result to issue #99 if the server already has a GitHub credential with issue-comment write access. Without such server access it prints the public-safe result for manual handoff. Never paste private access tokens.
+
+**Important:** This worker processes issue #99 once. It is not a continuous public execution queue, and the web page cannot start new examinations autonomously. A new authorized request and bounded worker procedure are needed for subsequent runs. Publishing a result does not independently reproduce it.
+
+## Visitor examination
+
+1. Open https://deagletwc.github.io/va-proof-estate/rsif/live.html.
+2. Read the synthetic fixture, standing limits and original evidence.
+3. Under *Native examination on the V.A. runtime*, select *Read latest GitHub receipt* to inspect the returned server-reported result.
+4. Verify the run ID and the SHA-256 of `receipt.json` against the original bytes on the V.A. host; then repeat native audit/replay before claiming independent reproduction.
+
+No patient data or clinical diagnostic claims. Preserve proprietary mathematics and private native files. The source bridge is a local execution utility, not an independently accessible public API.
+
+## Outstanding completion criteria
+
+- Outside-browser observation that the public page displays issue #99's authentic result.
+- Verify published receipt hash against native artifact bytes.
+- Independently replay and record the resulting standing. No automatic promotion.
