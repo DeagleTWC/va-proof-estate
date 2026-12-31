@@ -34,53 +34,115 @@ button:disabled{opacity:.5;cursor:wait}pre{background:#18120c;border:1px solid v
 <div class="actions"><a class="action primary" href="examination.html">Read the evidence and open obligations</a><a class="action" href="index.html">Learn the RSIF scientific foundation</a></div>
 </section>
 
-<section aria-labelledby="live-title"><p class="eyebrow">Stage two · GitHub-to-runtime examination</p><h2 id="live-title">Native examination on the V.A. runtime</h2>
-<p>GitHub hosts this page and the authorized examination request. The V.A. DigitalOcean droplet runs the existing native RSIF source and publishes a bounded receipt back to GitHub. Your browser reads the public result here. No visitor tokens, tunnels, or secondary HTML server.</p>
-<p class="warn"><strong>Deployment standing:</strong> <span id="standing">NO-BIND — live result not yet observed</span></p>
-<div class="actions"><a class="action primary" href="https://github.com/DeagleTWC/va-proof-estate/issues/99" rel="noopener noreferrer">View examination request RSIF-LIVE-001</a><button id="check-result" type="button">Read latest GitHub receipt</button></div>
-<p id="result-status" aria-live="polite">Request #99 created. Awaiting the native runtime's reported result.</p>
-<pre id="result" style="display:none" aria-label="Returned native examination result"></pre>
-<button id="copy-result" style="display:none" type="button">Copy recorded result</button>
-<p class="small">A posted result is server-reported evidence, not independent native reproduction. If no receipt is returned, the standing remains NO-BIND. Fixed synthetic fixture only; no patient data or clinical diagnostic claims.</p>
+<section aria-labelledby="live-title"><p class="eyebrow">Stage two · Repeatable native examinations</p>
+<h2 id="live-title">Run a fresh V.A. / RSIF examination</h2>
+<p>GitHub hosts the examiner page and the request register. A controlled worker on V.A. retrieves authorized-format requests, executes the fixed synthetic fixture through native RSIF, and returns a distinct receipt to that GitHub issue. Your browser reads the receipt here. Nothing is submitted from this page directly to the kernel.</p>
+<p class="warn"><strong>Current selected examination:</strong> <span id="standing">NO-BIND — select a request to inspect</span></p>
+<div class="actions"><button type="button" id="new-examination">Create fresh examination request</button><button type="button" id="refresh-examinations">Refresh examination register</button></div>
+<p class="small">A new request opens GitHub with a fresh 64-character challenge nonce and the approved synthetic fixture. Sign in to GitHub and submit the prefilled issue. No private credentials or patient images are required. Requests are subject to a bounded per-user and global execution budget.</p>
+<p id="request-status" aria-live="polite">Loading GitHub examination register…</p>
+<label for="exam-issues">Examination request</label><select id="exam-issues" aria-label="Choose examination request"><option value="99">#99 — Initial native synthetic examination</option></select>
+<div class="actions"><button id="check-result" type="button">Inspect selected receipt</button><a id="open-exam" class="action" href="https://github.com/DeagleTWC/va-proof-estate/issues/99" rel="noopener noreferrer" target="_blank">Open source issue</a></div>
+<p id="result-status" aria-live="polite">Reading the selected request and native return…</p>
+<pre id="result" style="display:none" aria-label="Native examination receipt returned from GitHub"></pre>
+<button id="copy-result" style="display:none" type="button">Copy examination record</button>
+<p class="small">A posted server receipt supports only the bounded, recorded native execution. Independent replay, medical validation and stronger standing require separate evidence. A missing or malformed receipt remains NO-BIND.</p>
 </section>
 <section><h2>For a serious review</h2><p>Start with the recorded input identity and native receipt; inspect positive and negative controls; distinguish source-bound recurrence from independently acquired evidence; then document any changed-condition or replay discrepancy. The examination may end with an unresolved standing.</p>
 <div class="actions"><a class="action" href="RSIF-PUBLIC-REGISTER.json">Source-bound evidence register</a><a class="action" href="medical-volume.html">Medical synthetic-volume examination</a></div>
 </section></main><script>
 'use strict';
-(function(){
-const button=document.getElementById('check-result'),status=document.getElementById('result-status'),result=document.getElementById('result'),standing=document.getElementById('standing'),copy=document.getElementById('copy-result');
-const endpoint='https://api.github.com/repos/DeagleTWC/va-proof-estate/issues/99/comments?per_page=100';
-async function load(){
- button.disabled=true; status.textContent='Reading published issue comments…';
+(()=>{
+const base='https://api.github.com/repos/DeagleTWC/va-proof-estate', fixture='6007542b1ea0bb2cc7cf04bb51232f4447b837049e7397a091397b97a442b4e1';
+const choose=document.getElementById('exam-issues'), newButton=document.getElementById('new-examination'), refresh=document.getElementById('refresh-examinations'), check=document.getElementById('check-result');
+const status=document.getElementById('result-status'), requestStatus=document.getElementById('request-status'), result=document.getElementById('result'), standing=document.getElementById('standing'), copy=document.getElementById('copy-result'), issueLink=document.getElementById('open-exam');
+const requestBody=/^RSIF_REQUEST_V2\nfixture_id=RSIF-SYNTHETIC-001\nnonce=([a-f0-9]{64})\n?$/;
+const resultFrame=(kind,body)=>new RegExp('^'+kind+'\\n'+'\x60\x60\x60json\\n([\\s\\S]*?)\\n'+'\x60\x60\x60');
+let records=new Map();
+function reset(message){
+ result.textContent='';result.style.display='none';copy.style.display='none';
+ standing.textContent='NO-BIND — '+message;
+}
+async function github(path){
+ const r=await fetch(base+path,{headers:{Accept:'application/vnd.github+json'},cache:'no-store'});
+ if(!r.ok)throw Error('GitHub returned HTTP '+r.status);
+ return r.json();
+}
+newButton.onclick=()=>{
+ const random=new Uint8Array(32);crypto.getRandomValues(random);
+ const nonce=Array.from(random,byte=>byte.toString(16).padStart(2,'0')).join('');
+ const title='RSIF examination: '+nonce.slice(0,12);
+ const body='RSIF_REQUEST_V2\nfixture_id=RSIF-SYNTHETIC-001\nnonce='+nonce;
+ const url='https://github.com/DeagleTWC/va-proof-estate/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body);
+ window.open(url,'_blank','noopener,noreferrer');
+ requestStatus.textContent='GitHub issue form opened. Submit the issue there, then choose Refresh examination register.';
+};
+async function list(){
+ refresh.disabled=true;
+ requestStatus.textContent='Reading GitHub requests…';
  try{
-  const response=await fetch(endpoint,{headers:{'Accept':'application/vnd.github+json'},cache:'no-store'});
-  if(!response.ok)throw new Error('GitHub returned HTTP '+response.status);
-  const comments=await response.json();
-  if(!Array.isArray(comments))throw new Error('Unexpected GitHub response');
-  const valid=comments.filter(item=>item.user?.login?.toLowerCase()==='deagletwc'&&typeof item.body==='string'&&item.body.startsWith('RSIF_RESULT_V1\n'));
-  if(!valid.length){
-   standing.textContent='NO-BIND — no native runtime receipt published';
-   status.textContent='Examination request is recorded; native result has not been returned to GitHub.';
+  const issues=await github('/issues?state=all&per_page=100&sort=created&direction=desc');
+  records=new Map([[99,{number:99,title:'Initial native synthetic examination',legacy:true}]]);
+  for(const item of issues){
+   if(item.pull_request)continue;
+   const match=(item.body||'').match(requestBody);
+   if(!match || !item.title?.startsWith('RSIF examination:'))continue;
+   records.set(item.number,{number:item.number,title:item.title,nonce:match[1],author:item.user?.login||'',legacy:false});
+  }
+  const old=Number(choose.value)||99;
+  choose.replaceChildren();
+  const sorted=[...records.values()].sort((a,b)=>b.number-a.number);
+  for(const item of sorted){
+   const option=document.createElement('option');
+   option.value=String(item.number);
+   option.textContent='#'+item.number+' — '+item.title;
+   choose.append(option);
+  }
+  choose.value=records.has(old)?String(old):String(sorted[0].number);
+  requestStatus.textContent=sorted.length+' recorded request(s) visible. New requests may take a short time to appear on GitHub.';
+  issueLink.href='https://github.com/DeagleTWC/va-proof-estate/issues/'+choose.value;
+  await inspect();
+ }catch(error){requestStatus.textContent='Examination register unresolved: '+error.message;}
+ finally{refresh.disabled=false;}
+}
+async function inspect(){
+ check.disabled=true;
+ const number=Number(choose.value),item=records.get(number);
+ issueLink.href='https://github.com/DeagleTWC/va-proof-estate/issues/'+number;
+ reset('no verifiable result for selected request');
+ status.textContent='Reading receipt for issue #'+number+'…';
+ try{
+  const comments=await github('/issues/'+number+'/comments?per_page=100');
+  const type=item?.legacy?'RSIF_RESULT_V1':'RSIF_RESULT_V2';
+  const pattern=resultFrame(type);
+  const matches=comments.filter(c=>c.user?.login?.toLowerCase()==='deagletwc'&&typeof c.body==='string'&&c.body.startsWith(type+'\n'));
+  if(matches.length===0){
+   status.textContent='Request #'+number+' is registered; native examination result has not yet been returned.';
    return;
   }
-  const latest=valid[valid.length-1],match=latest.body.match(/^RSIF_RESULT_V1\n```json\n([\s\S]*?)\n```/);
-  if(!match)throw new Error('Receipt structure cannot be parsed');
+  const match=matches[matches.length-1].body.match(pattern);
+  if(!match)throw Error('Malformed receipt envelope');
   const data=JSON.parse(match[1]);
-  if(data.protocol!=='RSIF_RESULT_V1'||data.request_issue!==99||data.fixture_sha256!=='6007542b1ea0bb2cc7cf04bb51232f4447b837049e7397a091397b97a442b4e1')throw new Error('Receipt identity mismatch');
-  result.textContent=JSON.stringify(data,null,2);
-  result.style.display='block';copy.style.display='inline-block';
-  if(data.status==='completed'&&data.native_exit_code===0&&typeof data.artifact_sha256?.['receipt.json']==='string'&&/^[a-f0-9]{64}$/.test(data.artifact_sha256['receipt.json'])){
+  if(data.protocol!==type || data.request_issue!==number || data.fixture_sha256!==fixture)throw Error('Receipt identity mismatch');
+  if(!item?.legacy && (data.request_nonce!==item.nonce||data.request_author?.toLowerCase()!==item.author.toLowerCase()))throw Error('Challenge nonce or examiner identity mismatch');
+  result.textContent=JSON.stringify(data,null,2);result.style.display='block';copy.style.display='inline-block';
+  const hash=data.artifact_sha256?.['receipt.json'];
+  if(data.status==='completed'&&data.native_exit_code===0&&typeof hash==='string'&&/^[a-f0-9]{64}$/.test(hash)){
    standing.textContent='SERVER-REPORTED RECEIPT — independent replay not established';
-   status.textContent='A native run and receipt were reported by the V.A. worker. The receipt hash and recorded standing are available below.';
+   status.textContent='Native RSIF execution returned for issue #'+number+'. Receipt identity and reported hash fields are structurally consistent.';
   }else{
-   standing.textContent='NO-BIND — native examination incomplete or unresolved';
-   status.textContent='A result was returned, but it does not satisfy the bounded success condition.';
+   standing.textContent='NO-BIND — incomplete native examination';
+   status.textContent='A result was returned but did not satisfy the recorded execution conditions.';
   }
- }catch(err){standing.textContent='NO-BIND — could not verify a GitHub receipt';status.textContent='Result retrieval unresolved: '+err.message;}
- finally{button.disabled=false;}
+ }catch(error){
+  reset('receipt verification unresolved');
+  status.textContent='Cannot authenticate selected receipt: '+error.message;
+ }finally{check.disabled=false;}
 }
-button.addEventListener('click',load);
+choose.addEventListener('change',inspect);
+check.addEventListener('click',inspect);
+refresh.addEventListener('click',list);
 copy.addEventListener('click',()=>navigator.clipboard.writeText(result.textContent));
-load();
+list();
 })();
 </script></body></html>
