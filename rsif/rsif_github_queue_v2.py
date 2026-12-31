@@ -23,7 +23,7 @@ import urllib.request
 API = "https://api.github.com/repos/DeagleTWC/va-proof-estate"
 FIXTURE_ID = "RSIF-SYNTHETIC-001"
 FIXTURE_SHA = "6007542b1ea0bb2cc7cf04bb51232f4447b837049e7397a091397b97a442b4e1"
-REQUEST_RE = re.compile(r"\\ARSIF_REQUEST_V2\\nfixture_id=RSIF-SYNTHETIC-001\\nnonce=([a-f0-9]{64})\\n?\\Z")
+REQUEST_RE = re.compile(r"\ARSIF_REQUEST_V2\nfixture_id=RSIF-SYNTHETIC-001\nnonce=([a-f0-9]{64})\n?\Z")
 APP = Path("/opt/va-medical/RSIF_v2_9_0_EXTERNAL_APPROVAL_CAMPAIGN_OPERATIONS/app")
 PYTHON = Path("/opt/va-medical/venv/bin/python")
 BRIDGE = Path("/tmp/rsif_live_bridge.py")
@@ -95,7 +95,7 @@ def load_bridge():
 
 def published_comments(issue, token):
     comments = api(API+"/issues/"+str(issue)+"/comments?per_page=100",token)
-    return [item for item in comments if (item.get("body") or "").startswith("RSIF_RESULT_V2\\n")
+    return [item for item in comments if (item.get("body") or "").startswith("RSIF_RESULT_V2\n")
             and (item.get("user") or {}).get("login","").lower()=="deagletwc"]
 
 def public_result(native, job):
@@ -120,7 +120,7 @@ def public_result(native, job):
     }
 
 def comment_body(data):
-    return "RSIF_RESULT_V2\\n" + "```json\\n" + json.dumps(data,sort_keys=True,indent=2) + "\\n```"
+    return "RSIF_RESULT_V2\n" + "```json\n" + json.dumps(data,sort_keys=True,indent=2) + "\n```"
 
 def deliver(db, job, token):
     issue=job["issue"]
