@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090807">
+<title>RSIF Live Synthetic Examination | Veritas Aegis</title>
+<style>
+:root{color-scheme:dark;--bg:#090807;--gold:#f3cb80;--text:#f5ebdb;--edge:#70502e;--muted:#d9c8ac}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 system-ui,sans-serif}
+main,header{max-width:900px;margin:auto;padding:28px 20px}a{color:var(--gold)}
+h1,h2{font-family:Georgia,serif;color:var(--gold);font-weight:400}h1{font-size:clamp(32px,6vw,62px)}
+section{border-top:1px solid var(--edge);padding:22px 0}.small{font-size:14px;color:var(--muted)}
+label{display:block;margin:15px 0 5px}input{width:100%;padding:12px;background:#1a1510;border:1px solid var(--edge);border-radius:4px;color:var(--text);font:inherit}
+button{background:var(--gold);color:#130e08;border:0;border-radius:4px;padding:12px 18px;margin:16px 12px 0 0;font:600 16px system-ui;cursor:pointer}
+button:disabled{opacity:.5;cursor:wait}pre{background:#18120c;border:1px solid var(--edge);padding:18px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+.warn{border-left:3px solid var(--gold);padding-left:15px}strong{color:var(--gold)}code{overflow-wrap:anywhere}
+</style></head><body>
+<header><a href="examination.html">← Recorded evidence</a> · <a href="medical.html">Medical research</a></header>
+<main><h1>RSIF Live Synthetic Examination</h1>
+<p>Public-safe authenticated connection to the existing native RSIF runtime. No patient data, uploads, arbitrary file paths or diagnostic claims.</p>
+<p class="warn"><strong>Deployment standing:</strong> <span id="standing">UNVERIFIED — no native live receipt observed</span></p>
+<section><h2>Connect</h2>
+<label for="endpoint">HTTPS bridge URL (supplied from the DigitalOcean console)</label>
+<input id="endpoint" type="url" placeholder="https://your-approved-tunnel.example" autocomplete="off" spellcheck="false">
+<label for="token">Temporary server access token (never share publicly)</label>
+<input id="token" type="password" placeholder="Token printed in the server console" autocomplete="off">
+<p class="small">Credentials remain in this browser tab. The token is not put in a URL or stored in the repository. Use only an HTTPS endpoint you control.</p>
+<button id="test">Test connection</button><button id="run">Run fresh synthetic examination</button>
+</section>
+<section><h2>Native examination result</h2>
+<p id="status" aria-live="polite">Awaiting a verified connection.</p>
+<pre id="result">No execution result.</pre>
+<button id="copy" disabled>Copy receipt record</button>
+</section>
+<p class="small">The displayed standing must come from native receipt evidence. A successful HTTP response alone does not authorize a deployment claim. The native result is bounded synthetic research, not clinical validation. Independent reproduction is a separate obligation.</p>
+</main><script>
+'use strict';
+const endpoint = document.getElementById('endpoint'), token = document.getElementById('token');
+const standing = document.getElementById('standing'), status = document.getElementById('status'), result = document.getElementById('result');
+const test = document.getElementById('test'), run = document.getElementById('run'), copy = document.getElementById('copy');
+const allowed = /^https:\/\/[A-Za-z0-9.-]+(?::443)?\/?$/;
+const setStatus = (msg)=>{status.textContent=msg;};
+function base(){
+  const val=endpoint.value.trim();
+  if(!allowed.test(val)) throw Error('Enter a valid HTTPS bridge origin, without a path or query.');
+  return val.replace(/\/$/,'');
+}
+async function request(path, options={}){
+  const root=base();
+  const ctrl=new AbortController();
+  const timer=setTimeout(()=>ctrl.abort(), 250000);
+  try {
+    const response=await fetch(root+path,{...options, signal:ctrl.signal, cache:'no-store',
+      headers:{...(options.headers||{}),...(token.value?{'Authorization':'Bearer '+token.value}:{})}});
+    const body=await response.json();
+    if(!response.ok) throw Error('HTTP '+response.status+': '+(body.error||'unresolved'));
+    return body;
+  } finally {clearTimeout(timer);}
+}
+test.onclick=async()=>{
+  test.disabled=true;setStatus('Checking bridge identity…');
+  try{
+    const health=await request('/health');
+    if(health.status!=='bridge_online'||health.mode!=='synthetic_only')throw Error('Unexpected bridge response');
+    setStatus('Authenticated bridge identity not yet established. Bridge health reachable; execution still unverified.');
+    standing.textContent='NO-BIND — bridge reachable, native execution not verified';
+    if(token.value){
+      await request('/api/examinations');
+      setStatus('Authenticated bridge reachable. Ready for bounded synthetic execution.');
+    }
+  }catch(err){setStatus('Connection unresolved: '+err.message);}
+  finally{test.disabled=false;}
+};
+run.onclick=async()=>{
+  run.disabled=true;test.disabled=true;copy.disabled=true;
+  standing.textContent='NO-BIND — executing, not yet established';
+  setStatus('Executing approved synthetic fixture through native RSIF. This may take time…');
+  try{
+    if(!token.value)throw Error('Enter the temporary token from the server console.');
+    const value=await request('/api/examinations',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({fixture_id:'RSIF-SYNTHETIC-001'})});
+    result.textContent=JSON.stringify(value,null,2);
+    copy.disabled=false;
+    const receipt=value.receipt, hash=value.artifact_sha256?.['receipt.json'];
+    if(value.status==='completed'&&value.native_exit_code===0&&receipt&&hash){
+      standing.textContent='RECEIPT RETURNED — native standing is recorded in the receipt; independent replay remains open';
+      setStatus('A fresh native receipt was returned. Inspect the standing record and reproduce independently before broader promotion.');
+    }else{
+      standing.textContent='NO-BIND — native receipt incomplete or execution unresolved';
+      setStatus('Execution did not satisfy the native receipt condition.');
+    }
+  }catch(err){standing.textContent='NO-BIND — execution unresolved';setStatus('Examination unresolved: '+err.message);}
+  finally{run.disabled=false;test.disabled=false;}
+};
+copy.onclick=()=>navigator.clipboard.writeText(result.textContent);
+</script></body></html>
