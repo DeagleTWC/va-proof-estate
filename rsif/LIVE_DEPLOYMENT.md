@@ -1,41 +1,53 @@
-# RSIF examination: GitHub-to-native V.A. handoff
+# RSIF repeatable native examination — GitHub ↔ V.A.
 
-## Architecture
+## Identity and boundaries
 
-GitHub Pages hosts the black-and-gold HTML and reads a public, bounded receipt from a GitHub Issue. The existing V.A. DigitalOcean host executes RSIF from its installed native source and returns the result to GitHub. The operator can perform the handoff without enabling any additional public runtime ingress.
+- **Public HTML**: https://deagletwc.github.io/va-proof-estate/rsif/live.html
+- **Native execution**: existing V.A. DigitalOcean droplet, existing RSIF v2.9.0 source, fixed synthetic fixture.
+- **Public request/receipt registry**: GitHub issues in `DeagleTWC/va-proof-estate`. Issue #99 and its V1 receipt remain frozen historical evidence.
+- **New requests**: `RSIF_REQUEST_V2` with fixed `fixture_id=RSIF-SYNTHETIC-001` and a unique 64-character lowercase hex nonce. Each distinct GitHub issue is one examination.
+- **Native execution**: `rsif_github_queue_v2.py` scans for new requests, executes the existing native `rsif.cli.main()`, stores execution custody in a persistent SQLite register, and posts `RSIF_RESULT_V2` to the matching issue.
+- **Displayed receipt**: the public HTML retrieves issue comments from GitHub and checks issue ID, nonce, author, fixture digest and receipt format before displaying.
+- **No new public runtime entrance** is required: only outbound HTTPS from the V.A. host to GitHub. No extra hosting service.
 
-## Current bounded evidence
+## Bounded public operation
 
-- Authorized fixed synthetic request: [RSIF-LIVE-001 / issue #99](https://github.com/DeagleTWC/va-proof-estate/issues/99).
-- The December 31, 2026 operator-reported native run completed with exit code 0 and published receipt, standing-record, and witness-manifest SHA-256 digests.
-- Public machine-readable result: a comment on issue #99 prefixed `RSIF_RESULT_V1`.
-- The [examination interface](live.html) retrieves the public GitHub issue comments and displays the result. No secret is present in HTML.
-- Qualification remains `SERVER_REPORTED_NATIVE_EXECUTION_NOT_INDEPENDENTLY_REPRODUCED`; independent replay remains open; recorded native standing was not extracted (null).
+The worker accepts ONLY the hardcoded synthetic fixture, no arbitrary uploads, commands, user-provided file paths or patient data. For cost and load protection it accepts at most 8 new runs per rolling 24 hours, 2 per GitHub author per 24 hours, and a minimum interval of 120 seconds between runs. Native execution has a 240-second subprocess limit. These are operator-configurable resource caps, not scientific proof limits.
 
-## Operator-side single-examination execution (controlled, synthetic-only)
+Run state is recorded before native execution. On interruption, the worker marks or retains an unresolved/unknown state; it does not automatically rerun an uncertain attempt. Each issue has at most one native attempt; new issues request new examinations. Receipt publication may be retried from locally recorded public-safe results without repeating native execution. The public site never stores write credentials.
 
-Run this on the existing V.A. host; do not use the Frankie host:
+## Install and start on the existing V.A. host
+
+The previously installed bridge script `/tmp/rsif_live_bridge.py` supplies the existing native execution helper, but its local HTTP listener is not needed for the GitHub queue.
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/DeagleTWC/va-proof-estate/main/rsif/rsif_github_worker.py -o /tmp/rsif_github_worker.py
-/opt/va-medical/venv/bin/python /tmp/rsif_github_worker.py
+curl -fsSL https://raw.githubusercontent.com/DeagleTWC/va-proof-estate/main/rsif/rsif_github_queue_v2.py -o /tmp/rsif_github_queue_v2.py
+/opt/va-medical/venv/bin/python -m py_compile /tmp/rsif_github_queue_v2.py
+/opt/va-medical/venv/bin/python /tmp/rsif_github_queue_v2.py --once
 ```
 
-The script validates the authorized issue, checks for an existing result to avoid duplicate execution, locates the verified fixture, calls existing `rsif.cli.main` through the existing environment, and posts a public-safe result to issue #99 if the server already has a GitHub credential with issue-comment write access. Without such server access it prints the public-safe result for manual handoff. Never paste private access tokens.
+The queue needs **GitHub Issue comment write authorization on the V.A. host** for automatic receipt posting. It checks `GH_TOKEN`, `GITHUB_TOKEN`, or an existing private `gh auth token`. Never paste tokens or passwords in a public issue or into a chat.
 
-**Important:** This worker processes issue #99 once. It is not a continuous public execution queue, and the web page cannot start new examinations autonomously. A new authorized request and bounded worker procedure are needed for subsequent runs. Publishing a result does not independently reproduce it.
+After a successful one-poll test, run the same Python command without `--once` in a terminal/session intended to stay active. Continuous operation or restart-on-reboot requires an operator-managed persistent service and verification; this file does not claim the worker is running permanently.
 
-## Visitor examination
+## Examiner procedure
 
-1. Open https://deagletwc.github.io/va-proof-estate/rsif/live.html.
-2. Read the synthetic fixture, standing limits and original evidence.
-3. Under *Native examination on the V.A. runtime*, select *Read latest GitHub receipt* to inspect the returned server-reported result.
-4. Verify the run ID and the SHA-256 of `receipt.json` against the original bytes on the V.A. host; then repeat native audit/replay before claiming independent reproduction.
+1. Open the live RSIF page and click *Create fresh examination request*.
+2. Sign into GitHub if necessary; submit the prefilled new issue unchanged.
+3. Return to the RSIF page; choose *Refresh examination register*, select that issue, then *Inspect selected receipt*.
+4. If the worker is operating and authorization is present, a distinct result is published on that issue. The V.A. worker may defer requests under rate limits.
+5. Audit original native artifact bytes and independently repeat the examination before any promotion to independently reproduced standing.
 
-No patient data or clinical diagnostic claims. Preserve proprietary mathematics and private native files. The source bridge is a local execution utility, not an independently accessible public API.
+## Evidence classification
 
-## Outstanding completion criteria
+- Issue #99 records an earlier operator-reported completed native synthetic run and three SHA-256 digests.
+- New V2 requests and receipt returns are separate examinations and must never inherit #99's result.
+- `SERVER_REPORTED_NATIVE_EXECUTION_NOT_INDEPENDENTLY_REPRODUCED` is the maximum standing of a bare V2 server receipt.
+- Independent replay, physical observations, clinical qualification and unrestricted real-world deployment are **not established** by this interface.
 
-- Outside-browser observation that the public page displays issue #99's authentic result.
-- Verify published receipt hash against native artifact bytes.
-- Independently replay and record the resulting standing. No automatic promotion.
+## Outstanding operator verification
+
+- Confirm GitHub write authorization on V.A. without revealing credentials.
+- Start the repeatable worker and submit a NEW V2 request.
+- Observe a fresh result comment and its corresponding display in the public site.
+- Verify native receipt SHA-256 against original bytes and perform independent replay.
