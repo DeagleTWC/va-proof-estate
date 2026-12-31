@@ -3,7 +3,7 @@
 
 GitHub hosts requests and receipts. The V.A. machine polls outbound; no inbound public service.
 Authorized input is always the pinned synthetic fixture. No arbitrary data, commands or paths.
-Requires existing GitHub write authorization for automatic receipt publication.
+With GitHub write authorization receipts are posted automatically. Without it, receipts are printed for an operator-mediated GitHub handoff.
 """
 import argparse
 import datetime as dt
@@ -44,11 +44,15 @@ def credential():
             return result.stdout.strip()
     except (OSError, subprocess.TimeoutExpired):
         pass
-    raise RuntimeError("GitHub write permission unavailable. Run 'gh auth login' privately on V.A. or configure GH_TOKEN on V.A.; do not paste credentials into chat.")
+    return None
 
 def api(url, token, payload=None):
     headers = {"Accept":"application/vnd.github+json", "User-Agent":"VA-RSIF-examination-v2",
-               "X-GitHub-Api-Version":"2022-11-28", "Authorization":"Bearer "+token}
+               "X-GitHub-Api-Version":"2022-11-28"}
+    if token:
+        headers["Authorization"]="Bearer "+token
+    if payload is not None and not token:
+        raise RuntimeError("Unauthenticated server may read public requests, but cannot post a GitHub comment")
     if payload is not None:
         headers["Content-Type"]="application/json"
         payload = json.dumps(payload).encode("utf-8")
@@ -132,6 +136,12 @@ def deliver(db, job, token):
     if not row or not row[0]:
         return
     data=json.loads(row[0])
+    if not token:
+        db.execute("UPDATE jobs SET state='handoff_ready' WHERE issue=?",(issue,))
+        db.commit()
+        print("PUBLIC_SAFE_RESULT_FOR_GITHUB_HANDOFF issue", issue, flush=True)
+        print(comment_body(data), flush=True)
+        return
     result=api(API+"/issues/"+str(issue)+"/comments",token,{"body":comment_body(data)})
     db.execute("UPDATE jobs SET state='posted', reported_comment=? WHERE issue=?",
                (result.get("html_url",""), issue))
@@ -142,12 +152,16 @@ def process(db, job, token):
     issue=job["issue"]
     row=db.execute("SELECT state FROM jobs WHERE issue=?",(issue,)).fetchone()
     if row:
-        if row[0]=="pending_post":
-            deliver(db,job,token)
+        if row[0] in ("pending_post","handoff_ready"):
+            if published_comments(issue,token):
+                db.execute("UPDATE jobs SET state='posted' WHERE issue=?",(issue,))
+                db.commit()
+            elif row[0]=="pending_post":
+                deliver(db,job,token)
         return
     now=int(time.time())
     day_start=now-86400
-    active=db.execute("SELECT count(*) FROM jobs WHERE created>=? AND state IN ('running','pending_post','posted','unknown')",(day_start,)).fetchone()[0]
+    active=db.execute("SELECT count(*) FROM jobs WHERE created>=? AND state IN ('running','pending_post','handoff_ready','posted','unknown')",(day_start,)).fetchone()[0]
     author_active=db.execute("SELECT count(*) FROM jobs WHERE created>=? AND lower(author)=lower(?) AND state IN ('running','pending_post','posted','unknown')",(day_start,job["author"])).fetchone()[0]
     last=db.execute("SELECT max(created) FROM jobs").fetchone()[0]
     if active>=MAX_DAILY or author_active>=MAX_AUTHOR_DAILY or (last and now-last<MIN_RUN_INTERVAL_SEC):
@@ -201,7 +215,9 @@ def main():
     args=parser.parse_args()
     token=credential()
     db=connect_db()
-    print("RSIF_QUEUE_V2_READY | GitHub outbound only | fixed synthetic fixture",flush=True)
+    print("RSIF_QUEUE_V2_READY | public GitHub read | fixed synthetic fixture",flush=True)
+    if not token:
+        print("MODE: PUBLIC_SAFE_MANUAL_RECEIPT_HANDOFF; no GitHub credentials required on V.A.",flush=True)
     while True:
         try:
             seen=sweep(db,token)
