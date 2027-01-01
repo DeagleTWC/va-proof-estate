@@ -19,7 +19,7 @@
   "files": [
     {
       "path": "native-silicon.html",
-      "git_blob_sha1": "19d569344628eefcfeb31852977a6975837f5edf"
+      "git_blob_sha1": "415dac6001614b3bf5b3412887f59a1ca940d67e"
     },
     {
       "path": "native-silicon.js",
@@ -112,5 +112,15 @@
         "git_blob_sha1": "8b03a48f489ce7d5bbf6781621358bdaa0927b2a"
       }
     ]
+  },
+  "retrofit_navigation_addendum": {
+    "date": "2027-01-01",
+    "scope": "Additive navigation link to separate recorded Native Silicon Reverse Retrofit exhibit only; original v0.32 educational exercise, private source and evidence standing unchanged.",
+    "prior_commit": "41320016137eea13e5761db35b65de24aeb777ab",
+    "prior_page": {
+      "path": "native-silicon.html",
+      "git_blob_sha1": "19d569344628eefcfeb31852977a6975837f5edf"
+    },
+    "new_exhibit": "native-silicon-retrofit/index.html"
   }
 }
